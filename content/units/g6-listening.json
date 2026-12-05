@@ -1,0 +1,348 @@
+[
+ {
+  "id": "listening-announcement",
+  "subject": "listening",
+  "title": {
+   "en": "School announcement",
+   "zh": "听力：学校广播"
+  },
+  "passage": {
+   "title": "Announcement",
+   "sentences": [
+    "Good morning, Grade 6.",
+    "Our field trip to the heritage park is this Thursday.",
+    "The bus leaves at 8:45, so please be in class by 8:30.",
+    "Bring a lunch and warm clothes, because part of our visit is outdoors.",
+    "Permission forms must be returned by Tuesday."
+   ],
+   "summary": {
+    "zh": "广播：周四去遗产公园，8:45 发车，带午餐和保暖衣物，周二前交表。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "la-1",
+    "type": "choice",
+    "prompt": "When is the field trip?",
+    "options": [
+     "Thursday",
+     "Tuesday",
+     "Friday",
+     "Monday"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Listen for the day of the trip.",
+     "zh": "注意出行日期。"
+    },
+    "level": 1
+   },
+   {
+    "id": "la-2",
+    "type": "choice",
+    "prompt": "What time does the bus leave?",
+    "options": [
+     "8:45",
+     "8:15",
+     "9:45",
+     "3:00"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The bus leaves at 8:45.",
+     "zh": "广播说 8:45。"
+    },
+    "level": 2
+   },
+   {
+    "id": "la-3",
+    "type": "choice",
+    "prompt": "What should students bring?",
+    "options": [
+     "a lunch and warm clothes",
+     "money for lunch",
+     "a laptop",
+     "skates"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Both are named.",
+     "zh": "点名带午餐和保暖衣物。"
+    },
+    "level": 2
+   },
+   {
+    "id": "la-4",
+    "type": "choice",
+    "prompt": "What must be returned by Tuesday?",
+    "options": [
+     "the permission form",
+     "a library book",
+     "the lunch",
+     "the bus pass"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The form is due Tuesday.",
+     "zh": "周二交同意书。"
+    },
+    "level": 2
+   },
+   {
+    "id": "la-5",
+    "type": "choice",
+    "prompt": "Why are warm clothes needed?",
+    "options": [
+     "Part of the visit is outdoors",
+     "The bus has no roof",
+     "The museum sells coats",
+     "It is summer"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "One activity is outside.",
+     "zh": "部分活动在户外。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "listening-directions",
+  "subject": "listening",
+  "title": {
+   "en": "Following oral directions",
+   "zh": "听力：按指示做"
+  },
+  "passage": {
+   "title": "Directions",
+   "sentences": [
+    "Listen carefully.",
+    "First, fold your paper in half.",
+    "Next, write your name in the top right corner.",
+    "Then draw three circles on the left half.",
+    "Finally, colour only the middle circle blue."
+   ],
+   "summary": {
+    "zh": "指示：对折、右上角写名字、左半画三个圆、中间涂蓝。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "ld-1",
+    "type": "choice",
+    "prompt": "What do you do first?",
+    "options": [
+     "fold the paper in half",
+     "cut the paper",
+     "draw a star",
+     "write your name"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“First” marks step one.",
+     "zh": "first 是第一步。"
+    },
+    "level": 1
+   },
+   {
+    "id": "ld-2",
+    "type": "choice",
+    "prompt": "Where do you write your name?",
+    "options": [
+     "in the top right corner",
+     "on the back",
+     "in the bottom left corner",
+     "in the middle"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Listen for the location.",
+     "zh": "右上角。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ld-3",
+    "type": "choice",
+    "prompt": "What do you draw on the left half?",
+    "options": [
+     "three circles",
+     "two squares",
+     "one star",
+     "three triangles"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Three circles go on the left.",
+     "zh": "左半边三个圆。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ld-4",
+    "type": "choice",
+    "prompt": "Which circle do you colour?",
+    "options": [
+     "the middle one",
+     "the first one",
+     "the last one",
+     "all of them"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Only the middle circle.",
+     "zh": "只涂中间那个。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ld-5",
+    "type": "order",
+    "prompt": "Put the steps in order.",
+    "tokens": [
+     "Fold the paper.",
+     "Write your name.",
+     "Draw three circles.",
+     "Colour the middle circle."
+    ],
+    "explain": {
+     "en": "Follow first, next, then, finally.",
+     "zh": "按信号词排序。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "listening-opinion",
+  "subject": "listening",
+  "title": {
+   "en": "Opinion talk: recess",
+   "zh": "听力：观点演讲"
+  },
+  "passage": {
+   "title": "A Longer Recess",
+   "sentences": [
+    "I believe our school should make afternoon recess ten minutes longer.",
+    "Many students find it hard to sit still late in the day.",
+    "After running and talking with friends, we focus better.",
+    "Some people worry that we would lose class time.",
+    "However, ten focused minutes can be worth more than twenty restless ones."
+   ],
+   "summary": {
+    "zh": "演讲：主张下午课间延长十分钟，理由是活动后更专注。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "lo-1",
+    "type": "choice",
+    "prompt": "What does the speaker want?",
+    "options": [
+     "a longer afternoon recess",
+     "no recess",
+     "a shorter lunch",
+     "more homework"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "This is the main opinion.",
+     "zh": "主要主张。"
+    },
+    "level": 1
+   },
+   {
+    "id": "lo-2",
+    "type": "choice",
+    "prompt": "How much longer?",
+    "options": [
+     "ten minutes",
+     "five minutes",
+     "one hour",
+     "twenty minutes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Ten extra minutes.",
+     "zh": "多十分钟。"
+    },
+    "level": 2
+   },
+   {
+    "id": "lo-3",
+    "type": "choice",
+    "prompt": "Which reason is given?",
+    "options": [
+     "Students focus better after moving",
+     "Teachers are tired",
+     "The gym is new",
+     "Snow is fun"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Movement helps focus.",
+     "zh": "活动后更专注。"
+    },
+    "level": 2
+   },
+   {
+    "id": "lo-4",
+    "type": "choice",
+    "prompt": "What concern does the speaker answer?",
+    "options": [
+     "losing class time",
+     "the cost of balls",
+     "noise at night",
+     "bus times"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The speaker admits it and replies.",
+     "zh": "回应占用课时的顾虑。"
+    },
+    "level": 3
+   },
+   {
+    "id": "lo-5",
+    "type": "choice",
+    "prompt": "Is “recess is the best part of any day” a fact or an opinion?",
+    "options": [
+     "an opinion",
+     "a fact",
+     "a number",
+     "a definition"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "People can disagree.",
+     "zh": "可以有不同看法。"
+    },
+    "level": 3
+   },
+   {
+    "id": "lo-6",
+    "type": "speak",
+    "prompt": "Say whether you agree with the speaker and give two reasons.",
+    "zh": {
+     "zh": "说说你是否同意，并给两个理由"
+    },
+    "selfCheck": [
+     {
+      "en": "I said agree or disagree.",
+      "zh": "表明立场"
+     },
+     {
+      "en": "I gave two reasons.",
+      "zh": "给了两个理由"
+     }
+    ],
+    "level": 2,
+    "frame": "I agree/disagree because… Another reason is…"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "g5-social-heritage",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Indigenous heritage",
+   "zh": "原住民传统"
+  },
+  "passage": {
+   "title": "First Peoples of Canada",
+   "sentences": [
+    "Indigenous peoples have lived on this land for thousands of years.",
+    "Today, Canada's Constitution recognizes three groups: First Nations, Inuit and Métis.",
+    "They are not one culture; there are many nations, languages and traditions.",
+    "The Métis are a distinct people with their own history and culture, including the Michif language.",
+    "Many Inuit communities are in the northern regions of Canada.",
+    "Indigenous cultures are living cultures today."
+   ],
+   "summary": {
+    "zh": "加拿大宪法承认三类原住民：第一民族、因纽特人、梅蒂人；各有众多语言与传统，且是当下仍在延续的文化。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5ih-1",
+    "type": "choice",
+    "prompt": "Which are the three groups named in the Constitution?",
+    "options": [
+     "First Nations, Inuit and Métis",
+     "English, French and Spanish",
+     "Cree, Dene and Dakota only",
+     "North, South and West"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "见第二句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ih-2",
+    "type": "choice",
+    "prompt": "Which language is linked with the Métis?",
+    "options": [
+     "Michif",
+     "Latin",
+     "Portuguese",
+     "Icelandic"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the fourth sentence.",
+     "zh": "米奇夫语。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ih-3",
+    "type": "choice",
+    "prompt": "Which statement is accurate?",
+    "options": [
+     "There are many different Indigenous cultures",
+     "All Indigenous people share one language",
+     "Indigenous cultures exist only in the past",
+     "Only one nation exists"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The text says they are not one culture.",
+     "zh": "并非单一文化。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ih-4",
+    "type": "write",
+    "prompt": "Find the name of an Indigenous nation or community connected to where you live, from a trusted source. What did you learn?",
+    "zh": {
+     "zh": "查找与居住地相关的原住民族群并写所学"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-multicultural",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "A multicultural country",
+   "zh": "多元文化国家"
+  },
+  "passage": {
+   "title": "Many Roots",
+   "sentences": [
+    "People have come to Canada from all over the world.",
+    "French and British people arrived centuries ago, joining lands where Indigenous peoples already lived.",
+    "Later, many others came to farm, work, study or find safety.",
+    "In 1971, Canada announced a policy of multiculturalism.",
+    "The Canadian Multiculturalism Act became law in 1988.",
+    "Newcomers can keep parts of their heritage while taking part in community life."
+   ],
+   "summary": {
+    "zh": "加拿大移民来源多元；1971 年宣布多元文化政策，1988 年通过《多元文化法》。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5mc-1",
+    "type": "choice",
+    "prompt": "When did the Multiculturalism Act become law?",
+    "options": [
+     "1988",
+     "1867",
+     "1905",
+     "1949"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the fifth sentence.",
+     "zh": "1988。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-2",
+    "type": "choice",
+    "prompt": "Who already lived on the land when Europeans arrived?",
+    "options": [
+     "Indigenous peoples",
+     "no one",
+     "only fur traders from Asia",
+     "astronauts"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "原住民。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5mc-3",
+    "type": "choice",
+    "prompt": "What can multiculturalism mean for a newcomer?",
+    "options": [
+     "keeping parts of heritage while joining community life",
+     "forgetting every tradition",
+     "never making friends",
+     "speaking only one language at home"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "末句。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-4",
+    "type": "write",
+    "prompt": "What is one tradition your family brought or keeps? How could you share it?",
+    "zh": {
+     "zh": "写一个家庭传统及如何分享"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-regions",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "People and the land",
+   "zh": "人与土地"
+  },
+  "passage": {
+   "title": "Regions of Canada",
+   "sentences": [
+    "Canada has ten provinces and three territories.",
+    "A physical map shows features such as mountains, rivers and plains, while a political map shows borders and capitals.",
+    "The Western Cordillera is a mountain region.",
+    "The Interior Plains include much farmland.",
+    "The Canadian Shield has very old rock, many lakes and forests.",
+    "A municipality, such as a city or town, is a smaller area with its own local government."
+   ],
+   "summary": {
+    "zh": "10 省 3 地区；自然地图与行政地图不同；主要地形区；市镇有地方政府。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5rg-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many provinces does Canada have?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "Ten provinces.",
+     "zh": "10 个省。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many territories does Canada have?",
+    "accept": [
+     "3"
+    ],
+    "explain": {
+     "en": "Three territories.",
+     "zh": "3 个地区。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-3",
+    "type": "choice",
+    "prompt": "Which map shows borders and capitals?",
+    "options": [
+     "a political map",
+     "a physical map",
+     "a weather poem",
+     "a recipe"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "行政地图。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5rg-4",
+    "type": "choice",
+    "prompt": "Which region has very old rock and many lakes?",
+    "options": [
+     "the Canadian Shield",
+     "the Western Cordillera",
+     "the Interior Plains",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "加拿大地盾。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5rg-5",
+    "type": "write",
+    "prompt": "Which region do you live in? Describe two things about the land.",
+    "zh": {
+     "zh": "你住在哪个地形区？描述两点"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-environment",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Environment and daily life",
+   "zh": "环境与生活"
+  },
+  "passage": {
+   "title": "Living with the Land",
+   "sentences": [
+    "The environment affects what people wear, build and do for work.",
+    "On the Prairies, farmers watch the weather because crops need sun and rain.",
+    "Near the oceans, some communities depend on fishing.",
+    "In the North, long cold winters affect travel and housing.",
+    "People adapt, which means they change what they do to suit conditions."
+   ],
+   "summary": {
+    "zh": "环境影响衣着、建筑和工作：草原务农、沿海捕鱼、北方适应严寒。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5ev-1",
+    "type": "choice",
+    "prompt": "Why do Prairie farmers watch the weather?",
+    "options": [
+     "crops need sun and rain",
+     "fish need nets",
+     "roads need paint",
+     "schools need bells"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "庄稼需要阳光雨水。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-2",
+    "type": "choice",
+    "prompt": "“Adapt” means…",
+    "options": [
+     "change to suit conditions",
+     "move to the moon",
+     "stop all work",
+     "ignore weather"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Defined in the last sentence.",
+     "zh": "适应。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ev-3",
+    "type": "choice",
+    "prompt": "Which job is most linked to the ocean?",
+    "options": [
+     "fishing",
+     "wheat farming",
+     "mountain guiding",
+     "desert herding"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "捕鱼。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-4",
+    "type": "write",
+    "prompt": "How does the weather where you live change what you do?",
+    "zh": {
+     "zh": "当地天气如何影响你的生活"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-europeans",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Europeans before Confederation",
+   "zh": "建国前的欧洲影响"
+  },
+  "passage": {
+   "title": "Fur, Farms and Change",
+   "sentences": [
+    "Europeans came to fish and later to trade for furs.",
+    "In 1608, Samuel de Champlain founded a settlement at Quebec.",
+    "The Hudson's Bay Company received its charter in 1670.",
+    "First Nations people were essential partners, sharing knowledge of travel and survival.",
+    "Contact also brought diseases and loss of land that caused great harm."
+   ],
+   "summary": {
+    "zh": "欧洲人来此捕鱼、毛皮贸易；1608 年尚普兰建魁北克；1670 年哈德逊湾公司获特许；原住民是重要伙伴，接触也带来疾病和土地丧失。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5eu-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year did Champlain found a settlement at Quebec?",
+    "accept": [
+     "1608"
+    ],
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "1608 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5eu-2",
+    "type": "choice",
+    "prompt": "What did the Hudson's Bay Company trade?",
+    "options": [
+     "furs",
+     "computers",
+     "oil pipelines",
+     "airplanes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It was part of the fur trade.",
+     "zh": "毛皮贸易。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5eu-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows harm caused by contact.",
+    "explain": {
+     "en": "It names diseases and land loss.",
+     "zh": "疾病与土地丧失。"
+    },
+    "level": 2,
+    "answer": 4
+   },
+   {
+    "id": "g5eu-4",
+    "type": "choice",
+    "prompt": "How did First Nations people help traders?",
+    "options": [
+     "by sharing knowledge of travel and survival",
+     "by building railways in 1608",
+     "by flying planes",
+     "they did not help"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "分享生存知识。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5eu-5",
+    "type": "write",
+    "prompt": "Name one change Europeans brought. Who was affected and how?",
+    "zh": {
+     "zh": "写一个欧洲人带来的变化及影响"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-evolution",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "How Canada grew",
+   "zh": "加拿大的政治演变"
+  },
+  "passage": {
+   "title": "From Colonies to Country",
+   "sentences": [
+    "In 1867, Confederation joined Ontario, Quebec, Nova Scotia and New Brunswick as the Dominion of Canada.",
+    "Manitoba joined in 1870, British Columbia in 1871 and Prince Edward Island in 1873.",
+    "Saskatchewan and Alberta became provinces in 1905.",
+    "Newfoundland joined in 1949, and Nunavut became a territory in 1999.",
+    "In 1982, Canada's Constitution was brought home, and the Charter of Rights and Freedoms was added."
+   ],
+   "summary": {
+    "zh": "1867 年四省联邦；之后各省陆续加入；1905 年萨省、阿省建省；1982 年宪法归国并加入权利与自由宪章。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5ep-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "When did Saskatchewan become a province?",
+    "accept": [
+     "1905"
+    ],
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "1905。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ep-2",
+    "type": "choice",
+    "prompt": "Which was one of the first four provinces in 1867?",
+    "options": [
+     "Nova Scotia",
+     "Manitoba",
+     "Alberta",
+     "Newfoundland"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "新斯科舍。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-3",
+    "type": "order",
+    "prompt": "Put these in time order.",
+    "tokens": [
+     "Confederation",
+     "Manitoba joins",
+     "Saskatchewan becomes a province",
+     "Newfoundland joins"
+    ],
+    "explain": {
+     "en": "1867, 1870, 1905, 1949.",
+     "zh": "按年份。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-4",
+    "type": "choice",
+    "prompt": "What was added in 1982?",
+    "options": [
+     "the Charter of Rights and Freedoms",
+     "the first railway",
+     "the fur trade",
+     "the Prairies"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "宪章。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-5",
+    "type": "write",
+    "prompt": "Make a short timeline of three events and explain why one matters.",
+    "zh": {
+     "zh": "三件事的时间线并说明其一的重要性"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-governance",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "How we are governed",
+   "zh": "治理结构"
+  },
+  "passage": {
+   "title": "Levels of Government",
+   "sentences": [
+    "Canada has federal, provincial or territorial, and municipal governments.",
+    "The federal government handles things such as national defence and money.",
+    "Provinces are responsible for areas such as education and health care.",
+    "Municipalities look after local services such as parks and garbage collection.",
+    "Canada's parliamentary system follows the Westminster model, and the Governor General represents the monarch.",
+    "Many First Nations have a chief and council, and some also follow traditional ways of making decisions."
+   ],
+   "summary": {
+    "zh": "联邦、省/地区、市三级政府各司其职；议会制源自威斯敏斯特模式；许多第一民族设酋长与议事会。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5gv2-1",
+    "type": "choice",
+    "prompt": "Which level is mainly responsible for education?",
+    "options": [
+     "provincial",
+     "federal",
+     "municipal",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "省级。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv2-2",
+    "type": "choice",
+    "prompt": "Who looks after garbage collection?",
+    "options": [
+     "the municipality",
+     "the federal government",
+     "the Governor General",
+     "the monarch"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "市级。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv2-3",
+    "type": "choice",
+    "prompt": "Who represents the monarch in Canada?",
+    "options": [
+     "the Governor General",
+     "the mayor",
+     "a referee",
+     "a school principal"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "总督。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv2-4",
+    "type": "choice",
+    "prompt": "Which describes many First Nations governments?",
+    "options": [
+     "a chief and council",
+     "a king and army only",
+     "no leaders",
+     "a mayor from another country"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "酋长与议事会。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv2-5",
+    "type": "write",
+    "prompt": "Which level of government would you contact about a broken park swing? Explain.",
+    "zh": {
+     "zh": "公园秋千坏了该找哪级政府？说明"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-treaties",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Treaty relationships",
+   "zh": "条约关系"
+  },
+  "passage": {
+   "title": "Promises That Continue",
+   "sentences": [
+    "A treaty is a formal agreement between nations.",
+    "Between 1871 and 1921, the Numbered Treaties, 1 to 11, were made between the Crown and First Nations.",
+    "Much of Saskatchewan is covered by treaties such as Treaty 4 and Treaty 6.",
+    "The written text and First Nations oral understandings have not always been the same.",
+    "Treaties are not just old papers; the relationship and responsibilities continue today."
+   ],
+   "summary": {
+    "zh": "编号条约 1–11 签于 1871–1921；萨省大部分在条约范围内（如 4 号、6 号）；书面与口头理解不尽一致；条约关系延续至今。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5tt-1",
+    "type": "choice",
+    "prompt": "What is a treaty?",
+    "options": [
+     "a formal agreement between nations",
+     "a type of map",
+     "a hockey rule",
+     "a weather report"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "正式协议。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5tt-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many Numbered Treaties are there?",
+    "accept": [
+     "11"
+    ],
+    "explain": {
+     "en": "They are numbered 1 to 11.",
+     "zh": "共 11 个。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5tt-3",
+    "type": "choice",
+    "prompt": "Which treaty covers part of Saskatchewan?",
+    "options": [
+     "Treaty 6",
+     "Treaty 100",
+     "the Treaty of Paris only",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "6 号条约。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5tt-4",
+    "type": "choice",
+    "prompt": "Which is accurate?",
+    "options": [
+     "Treaty responsibilities continue today",
+     "Treaties ended in 1921",
+     "Only First Nations are treaty partners",
+     "Treaties are stories with no effect"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "责任延续。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5tt-5",
+    "type": "write",
+    "prompt": "Why does keeping a promise matter, between people and between nations?",
+    "zh": {
+     "zh": "为什么信守承诺重要"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-sustain",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Caring for the environment",
+   "zh": "可持续管理"
+  },
+  "passage": {
+   "title": "For the Future",
+   "sentences": [
+    "Canada has large forests, much fresh water and many minerals.",
+    "Renewable resources, such as trees, can grow back if they are managed carefully.",
+    "Non-renewable resources, such as oil and potash deposits, cannot be replaced quickly.",
+    "Sustainable management means using resources wisely so that future generations also have them.",
+    "Replanting forests, saving water and reducing waste are examples."
+   ],
+   "summary": {
+    "zh": "可再生与不可再生资源；可持续管理是为后代着想的合理利用。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5sn-1",
+    "type": "choice",
+    "prompt": "Which is renewable if managed well?",
+    "options": [
+     "trees",
+     "oil",
+     "potash deposits",
+     "gold"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "树木。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sn-2",
+    "type": "choice",
+    "prompt": "Sustainable management means…",
+    "options": [
+     "using resources wisely for the future too",
+     "using everything now",
+     "never using anything",
+     "hiding resources"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "为未来合理利用。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sn-3",
+    "type": "choice",
+    "prompt": "Which action helps?",
+    "options": [
+     "replanting forests",
+     "leaving taps running",
+     "wasting paper",
+     "littering"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "植树。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sn-4",
+    "type": "write",
+    "prompt": "Name one resource used where you live and one way to use it more wisely.",
+    "zh": {
+     "zh": "当地一种资源及更合理的用法"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-social-economy",
+  "grade": 5,
+  "subject": "social",
+  "title": {
+   "en": "Work in the future",
+   "zh": "未来经济变化"
+  },
+  "passage": {
+   "title": "Changing Economies",
+   "sentences": [
+    "An economy is the way people produce, buy and sell goods and services.",
+    "Goods are things you can touch; services are work done for others.",
+    "Economies change when technology, resources or people's needs change.",
+    "Machines now do some tasks that people once did by hand, while new kinds of jobs appear.",
+    "A hypothesis about the future is an idea based on evidence that can be checked later."
+   ],
+   "summary": {
+    "zh": "经济即生产与买卖；技术和需求变化带来工作变化；假设应基于证据。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5ec-1",
+    "type": "choice",
+    "prompt": "Which is a service?",
+    "options": [
+     "cutting hair",
+     "a loaf of bread",
+     "a bicycle",
+     "a chair"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is work done for someone.",
+     "zh": "服务。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ec-2",
+    "type": "choice",
+    "prompt": "Which is a good?",
+    "options": [
+     "a bicycle",
+     "teaching a lesson",
+     "driving a bus",
+     "cleaning a window"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "You can touch it.",
+     "zh": "商品。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ec-3",
+    "type": "choice",
+    "prompt": "Why might a job change?",
+    "options": [
+     "new technology",
+     "the alphabet",
+     "a calendar colour",
+     "nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "技术变化。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ec-4",
+    "type": "choice",
+    "prompt": "A good hypothesis about the future is based on…",
+    "options": [
+     "evidence",
+     "a random wish",
+     "a coin toss only",
+     "a rumour"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "证据。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5ec-5",
+    "type": "write",
+    "prompt": "What job might be important when you are an adult? Give one piece of evidence.",
+    "zh": {
+     "zh": "预测未来重要的职业并给一个依据"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ }
+]

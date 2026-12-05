@@ -1,0 +1,738 @@
+[
+ {
+  "id": "grammar-tenses",
+  "subject": "grammar",
+  "title": {
+   "en": "Verb tenses",
+   "zh": "时态"
+  },
+  "items": [
+   {
+    "id": "gt-1",
+    "type": "choice",
+    "prompt": "Yesterday, Liam ___ his bike to school.",
+    "options": [
+     "rode",
+     "rides",
+     "ride",
+     "will ride"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Yesterday” needs the past tense.",
+     "zh": "yesterday 用过去式。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gt-2",
+    "type": "choice",
+    "prompt": "Look! The dog ___ across the yard right now.",
+    "options": [
+     "is running",
+     "ran",
+     "runs yesterday",
+     "will ran"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Right now” needs is + -ing.",
+     "zh": "正在发生用进行时。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gt-3",
+    "type": "choice",
+    "prompt": "Our class ___ the museum next Friday.",
+    "options": [
+     "will visit",
+     "visited",
+     "visiting",
+     "has visit"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Next Friday is in the future.",
+     "zh": "将来用 will。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gt-4",
+    "type": "choice",
+    "prompt": "She ___ in Saskatoon since 2024.",
+    "options": [
+     "has lived",
+     "lives",
+     "is living since",
+     "live"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Since” goes with has/have + past participle.",
+     "zh": "since 搭配现在完成时。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gt-5",
+    "type": "choice",
+    "prompt": "While I ___ dinner, the phone rang.",
+    "options": [
+     "was cooking",
+     "cook",
+     "am cooking",
+     "have cooked"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A longer past action was interrupted.",
+     "zh": "过去进行中被打断。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gt-6",
+    "type": "input",
+    "prompt": "Write the past tense of “bring”.",
+    "accept": [
+     "brought"
+    ],
+    "explain": {
+     "en": "bring → brought.",
+     "zh": "不规则动词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gt-7",
+    "type": "input",
+    "prompt": "Write the past tense of “teach”.",
+    "accept": [
+     "taught"
+    ],
+    "explain": {
+     "en": "teach → taught.",
+     "zh": "不规则动词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gt-8",
+    "type": "input",
+    "prompt": "Fill in with the past tense of “write”: He ___ a letter last night.",
+    "accept": [
+     "wrote"
+    ],
+    "explain": {
+     "en": "write → wrote.",
+     "zh": "不规则动词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gt-9",
+    "type": "input",
+    "prompt": "Fill in: I have already ___ my homework. (finish)",
+    "accept": [
+     "finished"
+    ],
+    "explain": {
+     "en": "have + finished.",
+     "zh": "have 后用过去分词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gt-10",
+    "type": "choice",
+    "prompt": "Which sentence keeps the same tense?",
+    "options": [
+     "We packed our bags and left early.",
+     "We packed our bags and leave early.",
+     "We pack our bags and left early.",
+     "We will pack and left early."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Both verbs are past.",
+     "zh": "两个动词时态一致。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gt-11",
+    "type": "order",
+    "prompt": "Build the sentence.",
+    "tokens": [
+     "Have",
+     "you",
+     "ever",
+     "seen",
+     "the",
+     "northern",
+     "lights?"
+    ],
+    "explain": {
+     "en": "Have + subject + ever + past participle.",
+     "zh": "现在完成时疑问句。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "grammar-agreement",
+  "subject": "grammar",
+  "title": {
+   "en": "Subjects, verbs and pronouns",
+   "zh": "主谓一致与代词"
+  },
+  "items": [
+   {
+    "id": "ga-1",
+    "type": "choice",
+    "prompt": "My brother ___ hockey on Mondays.",
+    "options": [
+     "plays",
+     "play",
+     "playing",
+     "are play"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "One brother takes plays.",
+     "zh": "单数主语加 s。"
+    },
+    "level": 1
+   },
+   {
+    "id": "ga-2",
+    "type": "choice",
+    "prompt": "The players ___ ready.",
+    "options": [
+     "are",
+     "is",
+     "am",
+     "be"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Players is plural.",
+     "zh": "复数用 are。"
+    },
+    "level": 1
+   },
+   {
+    "id": "ga-3",
+    "type": "choice",
+    "prompt": "Each of the students ___ a locker.",
+    "options": [
+     "has",
+     "have",
+     "are having",
+     "having"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Each” is singular.",
+     "zh": "each 视为单数。"
+    },
+    "level": 3
+   },
+   {
+    "id": "ga-4",
+    "type": "choice",
+    "prompt": "The box of crayons ___ on the desk.",
+    "options": [
+     "is",
+     "are",
+     "were being",
+     "be"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The subject is box, not crayons.",
+     "zh": "主语是 box。"
+    },
+    "level": 3
+   },
+   {
+    "id": "ga-5",
+    "type": "choice",
+    "prompt": "There ___ two reasons.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "be"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The subject “reasons” is plural.",
+     "zh": "主语是复数。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ga-6",
+    "type": "choice",
+    "prompt": "Maya and ___ went to the library.",
+    "options": [
+     "I",
+     "me",
+     "my",
+     "mine"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use I as part of the subject.",
+     "zh": "作主语用 I。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ga-7",
+    "type": "choice",
+    "prompt": "The coach gave the ball to Sam and ___.",
+    "options": [
+     "me",
+     "I",
+     "my",
+     "mine"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use me after “to”.",
+     "zh": "介词后用宾格。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ga-8",
+    "type": "choice",
+    "prompt": "The dog wagged ___ tail.",
+    "options": [
+     "its",
+     "it's",
+     "its'",
+     "it is"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Its” shows ownership; “it's” means it is.",
+     "zh": "its 表所属。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ga-9",
+    "type": "choice",
+    "prompt": "___ going to rain today.",
+    "options": [
+     "It's",
+     "Its",
+     "Its'",
+     "It"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It's = it is.",
+     "zh": "it's 是缩写。"
+    },
+    "level": 1
+   },
+   {
+    "id": "ga-10",
+    "type": "input",
+    "prompt": "Fill in with there, their or they're: The students put on ___ coats.",
+    "accept": [
+     "their"
+    ],
+    "explain": {
+     "en": "“Their” shows ownership.",
+     "zh": "their 表示他们的。"
+    },
+    "level": 2
+   },
+   {
+    "id": "ga-11",
+    "type": "input",
+    "prompt": "Fill in with there, their or they're: ___ going to be late.",
+    "accept": [
+     "they're"
+    ],
+    "explain": {
+     "en": "They're = they are.",
+     "zh": "缩写。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "grammar-sentences",
+  "subject": "grammar",
+  "title": {
+   "en": "Building sentences",
+   "zh": "句子结构"
+  },
+  "items": [
+   {
+    "id": "gs-1",
+    "type": "choice",
+    "prompt": "Which is a complete sentence?",
+    "options": [
+     "The river froze overnight.",
+     "Because the river froze.",
+     "Running along the river.",
+     "The frozen river near town."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It has a subject, a verb and a complete idea.",
+     "zh": "要有主语、动词、完整意思。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gs-2",
+    "type": "choice",
+    "prompt": "Which is a run-on sentence?",
+    "options": [
+     "I was tired I went to bed.",
+     "I was tired, so I went to bed.",
+     "Because I was tired, I went to bed.",
+     "I was tired. I went to bed."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Two sentences are joined with nothing.",
+     "zh": "两句没有连接。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gs-3",
+    "type": "choice",
+    "prompt": "Join: It was cold. We still played outside.",
+    "options": [
+     "It was cold, but we still played outside.",
+     "It was cold, we still played outside.",
+     "It was cold because we still played outside.",
+     "It was cold, or we still played outside."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“But” shows contrast.",
+     "zh": "对比用 but。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gs-4",
+    "type": "choice",
+    "prompt": "Choose the best word: We stayed in ___ it was storming.",
+    "options": [
+     "because",
+     "but",
+     "although",
+     "or"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It gives a reason.",
+     "zh": "表原因。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gs-5",
+    "type": "choice",
+    "prompt": "Which sentence has a dependent clause first?",
+    "options": [
+     "When the bell rang, we lined up.",
+     "We lined up when the bell rang.",
+     "The bell rang and we lined up.",
+     "We lined up quickly."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The “when” part cannot stand alone.",
+     "zh": "when 从句不能独立。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gs-6",
+    "type": "order",
+    "prompt": "Build the sentence.",
+    "tokens": [
+     "Although",
+     "she",
+     "was",
+     "nervous,",
+     "Ana",
+     "joined",
+     "the",
+     "team."
+    ],
+    "explain": {
+     "en": "The “although” clause comes first.",
+     "zh": "让步从句在前。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gs-7",
+    "type": "order",
+    "prompt": "Build the question.",
+    "tokens": [
+     "Where",
+     "did",
+     "you",
+     "put",
+     "my",
+     "notebook?"
+    ],
+    "explain": {
+     "en": "Question word + did + subject + verb.",
+     "zh": "特殊疑问句语序。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gs-8",
+    "type": "choice",
+    "prompt": "In “The tiny bird sang loudly”, which word is an adverb?",
+    "options": [
+     "loudly",
+     "tiny",
+     "bird",
+     "sang"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It tells how the bird sang.",
+     "zh": "副词说明怎样唱。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gs-9",
+    "type": "choice",
+    "prompt": "In “The tiny bird sang loudly”, which word is an adjective?",
+    "options": [
+     "tiny",
+     "loudly",
+     "sang",
+     "The bird"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It describes the noun bird.",
+     "zh": "形容名词。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gs-10",
+    "type": "choice",
+    "prompt": "Which is a compound sentence?",
+    "options": [
+     "I like soccer, and my sister likes art.",
+     "I like soccer and art.",
+     "My sister likes art.",
+     "Liking soccer and art."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Two complete sentences joined by “and”.",
+     "zh": "两个完整句并列。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gs-11",
+    "type": "write",
+    "prompt": "Write four sentences about your weekend. Use because, but, and when.",
+    "zh": {
+     "zh": "写四句周末生活，用上 because、but、when"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "Each sentence is complete.",
+      "zh": "每句完整"
+     },
+     {
+      "en": "I used because, but and when.",
+      "zh": "用了三个连接词"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grammar-punctuation",
+  "subject": "grammar",
+  "title": {
+   "en": "Capitals and punctuation",
+   "zh": "大写与标点"
+  },
+  "items": [
+   {
+    "id": "gp-1",
+    "type": "choice",
+    "prompt": "Which is written correctly?",
+    "options": [
+     "On Monday, we visited Regina.",
+     "on monday, we visited regina.",
+     "On monday, we visited Regina.",
+     "On Monday we visited regina,"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Days and cities take capitals.",
+     "zh": "星期和城市要大写。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gp-2",
+    "type": "choice",
+    "prompt": "Which uses commas in a list correctly?",
+    "options": [
+     "We bought apples, rice, and milk.",
+     "We bought, apples rice and milk.",
+     "We bought apples rice, and, milk.",
+     "We, bought apples rice and milk."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Commas separate items.",
+     "zh": "逗号分隔列举项。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gp-3",
+    "type": "choice",
+    "prompt": "Which shows that one girl owns the bag?",
+    "options": [
+     "the girl's bag",
+     "the girls bag",
+     "the girls' bag",
+     "the girl bag's"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Apostrophe before s for one owner.",
+     "zh": "单数所有格 's。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gp-4",
+    "type": "choice",
+    "prompt": "Which shows that many players own the room?",
+    "options": [
+     "the players' room",
+     "the player's room",
+     "the players room",
+     "the player room's"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Apostrophe after s for plural owners.",
+     "zh": "复数所有格 s'。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gp-5",
+    "type": "choice",
+    "prompt": "Which is punctuated correctly?",
+    "options": [
+     "“Wait for me,” said Omar.",
+     "“Wait for me” said, Omar.",
+     "Wait for me, “said Omar.”",
+     "“Wait for me, said Omar.”"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The comma goes inside the quotation marks.",
+     "zh": "逗号在引号内。"
+    },
+    "level": 3
+   },
+   {
+    "id": "gp-6",
+    "type": "choice",
+    "prompt": "Which needs a question mark?",
+    "options": [
+     "Can you help me",
+     "Please help me",
+     "You helped me",
+     "Help is here"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It asks something.",
+     "zh": "疑问句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gp-7",
+    "type": "choice",
+    "prompt": "Which uses a comma after an introductory part?",
+    "options": [
+     "After lunch, we read.",
+     "After, lunch we read.",
+     "After lunch we, read.",
+     "After lunch we read,"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Comma after the opening phrase.",
+     "zh": "引导短语后加逗号。"
+    },
+    "level": 2
+   },
+   {
+    "id": "gp-8",
+    "type": "input",
+    "prompt": "Type the contraction for “do not”.",
+    "accept": [
+     "don't",
+     "don’t"
+    ],
+    "explain": {
+     "en": "do not → don't.",
+     "zh": "缩写。"
+    },
+    "level": 1
+   },
+   {
+    "id": "gp-9",
+    "type": "input",
+    "prompt": "Type the contraction for “we are”.",
+    "accept": [
+     "we're",
+     "we’re"
+    ],
+    "explain": {
+     "en": "we are → we're.",
+     "zh": "缩写。"
+    },
+    "level": 1
+   }
+  ]
+ }
+]

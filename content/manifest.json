@@ -1,0 +1,54 @@
+{
+ "subjects": {
+  "math": {
+   "en": "Math",
+   "zh": "数学"
+  },
+  "vocab": {
+   "en": "Words",
+   "zh": "单词"
+  },
+  "grammar": {
+   "en": "Grammar",
+   "zh": "语法"
+  },
+  "reading": {
+   "en": "Reading",
+   "zh": "阅读"
+  },
+  "writing": {
+   "en": "Writing",
+   "zh": "写作"
+  },
+  "listening": {
+   "en": "Listening",
+   "zh": "听力"
+  },
+  "speaking": {
+   "en": "Speaking",
+   "zh": "口语"
+  },
+  "social": {
+   "en": "Social Studies",
+   "zh": "社会"
+  }
+ },
+ "units": [
+  "units/g6-math.json",
+  "units/g6-vocab.json",
+  "units/g6-reading.json",
+  "units/g6-writing.json",
+  "units/g6-social.json",
+  "units/g6-grammar.json",
+  "units/g6-listening.json",
+  "units/g6-speaking.json",
+  "units/g5-math.json",
+  "units/g5-vocab.json",
+  "units/g5-grammar.json",
+  "units/g5-reading.json",
+  "units/g5-writing.json",
+  "units/g5-listening.json",
+  "units/g5-speaking.json",
+  "units/g5-social.json"
+ ]
+}

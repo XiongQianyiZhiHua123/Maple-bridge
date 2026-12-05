@@ -1,0 +1,1785 @@
+[
+ {
+  "id": "vocab-instructions",
+  "subject": "vocab",
+  "title": {
+   "en": "Classroom instruction words",
+   "zh": "课堂指令词"
+  },
+  "words": [
+   {
+    "id": "vi-explain",
+    "word": "explain",
+    "zh": "解释",
+    "def": "to make something clear by telling how or why",
+    "example": "Please ___ how you got your answer.",
+    "zhExample": "请解释你是怎么得出答案的。",
+    "forms": [
+     "explains",
+     "explained",
+     "explaining",
+     "explanation"
+    ]
+   },
+   {
+    "id": "vi-compare",
+    "word": "compare",
+    "zh": "比较",
+    "def": "to tell how things are alike and different",
+    "example": "Use a Venn diagram to ___ frogs and toads.",
+    "zhExample": "用韦恩图比较青蛙和蟾蜍。",
+    "forms": [
+     "compares",
+     "compared",
+     "comparing",
+     "comparison"
+    ]
+   },
+   {
+    "id": "vi-describe",
+    "word": "describe",
+    "zh": "描述",
+    "def": "to tell what something is like",
+    "example": "Can you ___ what the main character looks like?",
+    "zhExample": "你能描述主角长什么样吗？",
+    "forms": [
+     "describes",
+     "described",
+     "describing",
+     "description"
+    ]
+   },
+   {
+    "id": "vi-justify",
+    "word": "justify",
+    "zh": "说明理由",
+    "def": "to give reasons that show your answer is right",
+    "example": "You must ___ your choice with two reasons.",
+    "zhExample": "你必须用两个理由说明你的选择。",
+    "forms": [
+     "justifies",
+     "justified",
+     "justifying",
+     "justification"
+    ]
+   },
+   {
+    "id": "vi-identify",
+    "word": "identify",
+    "zh": "找出；识别",
+    "def": "to find something and say what it is",
+    "example": "Read the paragraph and ___ the topic sentence.",
+    "zhExample": "读段落，找出主题句。",
+    "forms": [
+     "identifies",
+     "identified",
+     "identifying",
+     "identification"
+    ],
+    "synonyms": [
+     "find"
+    ]
+   },
+   {
+    "id": "vi-estimate",
+    "word": "estimate",
+    "zh": "估算",
+    "def": "to make a careful guess about a number or amount",
+    "example": "Do not measure yet. First ___ the length of the desk.",
+    "zhExample": "先别量，先估一下桌子的长度。",
+    "forms": [
+     "estimates",
+     "estimated",
+     "estimating",
+     "estimation"
+    ],
+    "synonyms": [
+     "guess"
+    ]
+   },
+   {
+    "id": "vi-summarize",
+    "word": "summarize",
+    "zh": "概括",
+    "def": "to tell only the most important points in a few words",
+    "example": "In three sentences, ___ the whole story.",
+    "zhExample": "用三句话概括整个故事。",
+    "forms": [
+     "summarizes",
+     "summarized",
+     "summarizing",
+     "summary"
+    ],
+    "spellings": [
+     "summarise"
+    ]
+   },
+   {
+    "id": "vi-predict",
+    "word": "predict",
+    "zh": "预测",
+    "def": "to say what you think will happen next",
+    "example": "Look at the title and ___ what the book is about.",
+    "zhExample": "看标题，预测这本书讲什么。",
+    "forms": [
+     "predicts",
+     "predicted",
+     "predicting",
+     "prediction"
+    ],
+    "synonyms": [
+     "guess"
+    ]
+   },
+   {
+    "id": "vi-label",
+    "word": "label",
+    "zh": "加标注",
+    "def": "to write names on the parts of a picture or diagram",
+    "example": "Draw a plant and ___ each part.",
+    "zhExample": "画一株植物，并给每个部分标名称。",
+    "forms": [
+     "labels",
+     "labelled",
+     "labelling",
+     "labeled",
+     "labeling"
+    ],
+    "synonyms": [
+     "name"
+    ]
+   },
+   {
+    "id": "vi-solve",
+    "word": "solve",
+    "zh": "解答",
+    "def": "to find the answer to a problem",
+    "example": "Show your work when you ___ the problem.",
+    "zhExample": "解题时写出步骤。",
+    "forms": [
+     "solves",
+     "solved",
+     "solving",
+     "solution"
+    ],
+    "synonyms": [
+     "answer"
+    ]
+   },
+   {
+    "id": "vi-organize",
+    "word": "organize",
+    "zh": "整理；组织",
+    "def": "to put things in a clear order",
+    "example": "Use a chart to ___ your information.",
+    "zhExample": "用表格整理你的信息。",
+    "forms": [
+     "organizes",
+     "organized",
+     "organizing",
+     "organization"
+    ],
+    "spellings": [
+     "organise"
+    ],
+    "synonyms": [
+     "arrange",
+     "sort"
+    ]
+   },
+   {
+    "id": "vi-support",
+    "word": "support",
+    "zh": "支持（观点）",
+    "def": "to give facts that show an idea is true",
+    "example": "Find a detail in the text to ___ your answer.",
+    "zhExample": "在原文中找一个细节支持你的答案。",
+    "forms": [
+     "supports",
+     "supported",
+     "supporting"
+    ],
+    "synonyms": [
+     "prove"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-daily",
+  "subject": "vocab",
+  "title": {
+   "en": "Talking with others",
+   "zh": "日常交流"
+  },
+  "words": [
+   {
+    "id": "vdy-borrow",
+    "word": "borrow",
+    "zh": "借入",
+    "def": "to use something and give it back later",
+    "example": "May I ___ your eraser?",
+    "zhExample": "我可以借一下你的橡皮吗？",
+    "forms": [
+     "borrows",
+     "borrowed",
+     "borrowing"
+    ]
+   },
+   {
+    "id": "vdy-lend",
+    "word": "lend",
+    "zh": "借出",
+    "def": "to let someone use your thing for a while",
+    "example": "Could you ___ me a pencil?",
+    "zhExample": "你能借我一支铅笔吗？",
+    "forms": [
+     "lends",
+     "lent",
+     "lending"
+    ]
+   },
+   {
+    "id": "vdy-apologize",
+    "word": "apologize",
+    "zh": "道歉",
+    "def": "to say you are sorry",
+    "example": "I want to ___ for being late.",
+    "zhExample": "迟到了我想道个歉。",
+    "forms": [
+     "apologizes",
+     "apologized",
+     "apology"
+    ]
+   },
+   {
+    "id": "vdy-invite",
+    "word": "invite",
+    "zh": "邀请",
+    "def": "to ask someone to come or join",
+    "example": "I will ___ you to my birthday party.",
+    "zhExample": "我会邀请你参加我的生日会。",
+    "forms": [
+     "invites",
+     "invited",
+     "invitation"
+    ]
+   },
+   {
+    "id": "vdy-agree",
+    "word": "agree",
+    "zh": "同意",
+    "def": "to have the same opinion",
+    "example": "I ___ with your idea.",
+    "zhExample": "我同意你的想法。",
+    "forms": [
+     "agrees",
+     "agreed",
+     "agreement"
+    ]
+   },
+   {
+    "id": "vdy-disagree",
+    "word": "disagree",
+    "zh": "不同意",
+    "def": "to have a different opinion",
+    "example": "It is okay to politely ___ with a friend.",
+    "zhExample": "礼貌地不同意朋友是可以的。",
+    "forms": [
+     "disagrees",
+     "disagreed",
+     "disagreement"
+    ]
+   },
+   {
+    "id": "vdy-repeat",
+    "word": "repeat",
+    "zh": "重复",
+    "def": "to say or do again",
+    "example": "Could you ___ the question, please?",
+    "zhExample": "请再说一遍问题好吗？",
+    "forms": [
+     "repeats",
+     "repeated",
+     "repetition"
+    ]
+   },
+   {
+    "id": "vdy-understand",
+    "word": "understand",
+    "zh": "理解",
+    "def": "to know what something means",
+    "example": "I do not ___ this word yet.",
+    "zhExample": "我还不懂这个词。",
+    "forms": [
+     "understands",
+     "understood",
+     "understanding"
+    ]
+   },
+   {
+    "id": "vdy-nervous",
+    "word": "nervous",
+    "zh": "紧张的",
+    "def": "feeling worried before something",
+    "example": "I felt ___ on my first day.",
+    "zhExample": "第一天我很紧张。",
+    "forms": [
+     "nervously"
+    ]
+   },
+   {
+    "id": "vdy-proud",
+    "word": "proud",
+    "zh": "自豪的",
+    "def": "very pleased about something you did",
+    "example": "She was ___ of her drawing.",
+    "zhExample": "她为自己的画感到自豪。",
+    "forms": [
+     "pride"
+    ]
+   },
+   {
+    "id": "vdy-polite",
+    "word": "polite",
+    "zh": "有礼貌的",
+    "def": "having good manners",
+    "example": "It is ___ to say thank you.",
+    "zhExample": "说谢谢是有礼貌的。",
+    "forms": [
+     "politely"
+    ]
+   },
+   {
+    "id": "vdy-include",
+    "word": "include",
+    "zh": "包括；接纳",
+    "def": "to let someone be part of a group",
+    "example": "Please ___ the new student in your game.",
+    "zhExample": "请让新同学一起玩。",
+    "forms": [
+     "includes",
+     "included",
+     "including"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-school",
+  "subject": "vocab",
+  "title": {
+   "en": "School life",
+   "zh": "学校生活"
+  },
+  "words": [
+   {
+    "id": "vsc-assignment",
+    "word": "assignment",
+    "zh": "作业；任务",
+    "def": "work that a teacher asks you to do",
+    "example": "The science ___ is due on Friday.",
+    "zhExample": "科学作业周五交。",
+    "forms": [
+     "assignments"
+    ]
+   },
+   {
+    "id": "vsc-schedule",
+    "word": "schedule",
+    "zh": "时间表",
+    "def": "a plan that shows when things happen",
+    "example": "Check the ___ to see when gym starts.",
+    "zhExample": "看时间表，了解体育课几点开始。",
+    "forms": [
+     "schedules"
+    ]
+   },
+   {
+    "id": "vsc-recess",
+    "word": "recess",
+    "zh": "课间休息",
+    "def": "a break for playing between classes",
+    "example": "We play tag outside at ___.",
+    "zhExample": "课间我们在外面玩抓人游戏。"
+   },
+   {
+    "id": "vsc-library",
+    "word": "library",
+    "zh": "图书馆",
+    "def": "a place where you can borrow books",
+    "example": "I borrowed two books from the ___.",
+    "zhExample": "我从图书馆借了两本书。",
+    "forms": [
+     "libraries"
+    ]
+   },
+   {
+    "id": "vsc-principal",
+    "word": "principal",
+    "zh": "校长",
+    "def": "the leader of a school",
+    "example": "The ___ spoke to the whole school.",
+    "zhExample": "校长对全校讲话。",
+    "forms": [
+     "principals"
+    ]
+   },
+   {
+    "id": "vsc-absent",
+    "word": "absent",
+    "zh": "缺席的",
+    "def": "not at school or not at an event",
+    "example": "He was ___ because he had a cold.",
+    "zhExample": "他因感冒缺课。",
+    "forms": [
+     "absence"
+    ]
+   },
+   {
+    "id": "vsc-permission",
+    "word": "permission",
+    "zh": "许可",
+    "def": "when someone says you are allowed to do something",
+    "example": "You need your parents' ___ to go on the trip.",
+    "zhExample": "参加旅行需要父母同意。",
+    "forms": [
+     "permit"
+    ]
+   },
+   {
+    "id": "vsc-dismissal",
+    "word": "dismissal",
+    "zh": "放学",
+    "def": "the time when students leave school",
+    "example": "My mom meets me at ___.",
+    "zhExample": "放学时妈妈接我。",
+    "forms": [
+     "dismiss"
+    ]
+   },
+   {
+    "id": "vsc-locker",
+    "word": "locker",
+    "zh": "储物柜",
+    "def": "a small cupboard for your things at school",
+    "example": "Put your backpack in your ___.",
+    "zhExample": "把书包放进储物柜。",
+    "forms": [
+     "lockers"
+    ]
+   },
+   {
+    "id": "vsc-supplies",
+    "word": "supplies",
+    "zh": "学习用品",
+    "def": "things you need for work, like pencils and paper",
+    "example": "Bring your school ___ on the first day.",
+    "zhExample": "第一天带上学习用品。",
+    "forms": [
+     "supply"
+    ]
+   },
+   {
+    "id": "vsc-review",
+    "word": "review",
+    "zh": "复习",
+    "def": "to study something again",
+    "example": "Let's ___ the lesson before the test.",
+    "zhExample": "考试前复习一下。",
+    "forms": [
+     "reviews",
+     "reviewed",
+     "reviewing"
+    ]
+   },
+   {
+    "id": "vsc-participate",
+    "word": "participate",
+    "zh": "参与",
+    "def": "to take part in an activity",
+    "example": "Try to ___ in the class discussion.",
+    "zhExample": "尽量参与课堂讨论。",
+    "forms": [
+     "participates",
+     "participated",
+     "participation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-math",
+  "subject": "vocab",
+  "title": {
+   "en": "Math words",
+   "zh": "数学术语"
+  },
+  "words": [
+   {
+    "id": "vm-sum",
+    "word": "sum",
+    "zh": "和",
+    "def": "the answer when you add",
+    "example": "The ___ of 4 and 5 is 9.",
+    "zhExample": "4 和 5 的和是 9。",
+    "forms": [
+     "sums"
+    ],
+    "synonyms": [
+     "total"
+    ]
+   },
+   {
+    "id": "vm-difference",
+    "word": "difference",
+    "zh": "差",
+    "def": "the answer when you subtract",
+    "example": "The ___ between 10 and 3 is 7.",
+    "zhExample": "10 和 3 的差是 7。",
+    "forms": [
+     "differences"
+    ]
+   },
+   {
+    "id": "vm-product",
+    "word": "product",
+    "zh": "积",
+    "def": "the answer when you multiply",
+    "example": "The ___ of 6 and 7 is 42.",
+    "zhExample": "6 和 7 的积是 42。",
+    "forms": [
+     "products"
+    ]
+   },
+   {
+    "id": "vm-quotient",
+    "word": "quotient",
+    "zh": "商",
+    "def": "the answer when you divide",
+    "example": "When you divide 20 by 5, the ___ is 4.",
+    "zhExample": "20 除以 5，商是 4。",
+    "forms": [
+     "quotients"
+    ]
+   },
+   {
+    "id": "vm-remainder",
+    "word": "remainder",
+    "zh": "余数",
+    "def": "the amount left over after dividing",
+    "example": "17 divided by 5 is 3 with a ___ of 2.",
+    "zhExample": "17 除以 5 等于 3 余 2。",
+    "forms": [
+     "remainders"
+    ]
+   },
+   {
+    "id": "vm-numerator",
+    "word": "numerator",
+    "zh": "分子",
+    "def": "the top number of a fraction",
+    "example": "In 3/8, the ___ is 3.",
+    "zhExample": "在 3/8 中，分子是 3。",
+    "forms": [
+     "numerators"
+    ]
+   },
+   {
+    "id": "vm-denominator",
+    "word": "denominator",
+    "zh": "分母",
+    "def": "the bottom number of a fraction",
+    "example": "In 3/8, the ___ is 8.",
+    "zhExample": "在 3/8 中，分母是 8。",
+    "forms": [
+     "denominators"
+    ]
+   },
+   {
+    "id": "vm-equivalent",
+    "word": "equivalent",
+    "zh": "相等的；等值的",
+    "def": "having the same value",
+    "example": "1/2 and 2/4 are ___ fractions.",
+    "zhExample": "1/2 和 2/4 是等值分数。",
+    "forms": [
+     "equivalence"
+    ],
+    "synonyms": [
+     "equal"
+    ]
+   },
+   {
+    "id": "vm-digit",
+    "word": "digit",
+    "zh": "数字（0–9）",
+    "def": "one of the symbols from 0 to 9",
+    "example": "In the number 583, the 8 is the middle ___.",
+    "zhExample": "在 583 中，8 是中间的数字。",
+    "forms": [
+     "digits"
+    ],
+    "synonyms": [
+     "number"
+    ]
+   },
+   {
+    "id": "vm-factor",
+    "word": "factor",
+    "zh": "因数",
+    "def": "a number that divides another number with nothing left over",
+    "example": "3 is a ___ of 12.",
+    "zhExample": "3 是 12 的因数。",
+    "forms": [
+     "factors"
+    ],
+    "synonyms": [
+     "divisor"
+    ]
+   },
+   {
+    "id": "vm-multiple",
+    "word": "multiple",
+    "zh": "倍数",
+    "def": "the result of multiplying a number by a whole number",
+    "example": "20 is a ___ of 5.",
+    "zhExample": "20 是 5 的倍数。",
+    "forms": [
+     "multiples"
+    ]
+   },
+   {
+    "id": "vm-decimal",
+    "word": "decimal",
+    "zh": "小数",
+    "def": "a number written with a point, such as 0.5",
+    "example": "Write one half as a ___: 0.5.",
+    "zhExample": "把二分之一写成小数：0.5。",
+    "forms": [
+     "decimals"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-geometry",
+  "subject": "vocab",
+  "title": {
+   "en": "Shapes and measurement",
+   "zh": "几何与测量"
+  },
+  "words": [
+   {
+    "id": "vgm-angle",
+    "word": "angle",
+    "zh": "角",
+    "def": "the space between two lines that meet",
+    "example": "A square corner makes a right ___.",
+    "zhExample": "方角构成直角。",
+    "forms": [
+     "angles"
+    ]
+   },
+   {
+    "id": "vgm-perimeter",
+    "word": "perimeter",
+    "zh": "周长",
+    "def": "the distance around a shape",
+    "example": "Add all the sides to find the ___.",
+    "zhExample": "把各边相加得周长。",
+    "forms": [
+     "perimeters"
+    ]
+   },
+   {
+    "id": "vgm-area",
+    "word": "area",
+    "zh": "面积",
+    "def": "the amount of space inside a flat shape",
+    "example": "The ___ of the rug is 6 square metres.",
+    "zhExample": "地毯面积是 6 平方米。",
+    "forms": [
+     "areas"
+    ]
+   },
+   {
+    "id": "vgm-volume",
+    "word": "volume",
+    "zh": "体积",
+    "def": "the amount of space inside a solid",
+    "example": "Find the ___ of the box in cubic centimetres.",
+    "zhExample": "用立方厘米求盒子的体积。",
+    "forms": [
+     "volumes"
+    ]
+   },
+   {
+    "id": "vgm-parallel",
+    "word": "parallel",
+    "zh": "平行的",
+    "def": "going the same way and never meeting",
+    "example": "Train tracks are ___ lines.",
+    "zhExample": "铁轨是平行线。"
+   },
+   {
+    "id": "vgm-perpendicular",
+    "word": "perpendicular",
+    "zh": "垂直的",
+    "def": "meeting at a right angle",
+    "example": "The wall is ___ to the floor.",
+    "zhExample": "墙与地面垂直。"
+   },
+   {
+    "id": "vgm-triangle",
+    "word": "triangle",
+    "zh": "三角形",
+    "def": "a shape with three sides",
+    "example": "A ___ has three corners.",
+    "zhExample": "三角形有三个角。",
+    "forms": [
+     "triangles"
+    ]
+   },
+   {
+    "id": "vgm-radius",
+    "word": "radius",
+    "zh": "半径",
+    "def": "the distance from the centre of a circle to its edge",
+    "example": "The ___ is half of the diameter.",
+    "zhExample": "半径是直径的一半。",
+    "forms": [
+     "radii"
+    ]
+   },
+   {
+    "id": "vgm-symmetry",
+    "word": "symmetry",
+    "zh": "对称",
+    "def": "when two halves match like a mirror",
+    "example": "A butterfly's wings show ___.",
+    "zhExample": "蝴蝶翅膀呈现对称。",
+    "forms": [
+     "symmetrical",
+     "symmetric"
+    ]
+   },
+   {
+    "id": "vgm-vertex",
+    "word": "vertex",
+    "zh": "顶点",
+    "def": "a corner point of a shape",
+    "example": "A cube has a ___ at each corner.",
+    "zhExample": "立方体每个角是一个顶点。",
+    "forms": [
+     "vertices"
+    ]
+   },
+   {
+    "id": "vgm-length",
+    "word": "length",
+    "zh": "长度",
+    "def": "how long something is",
+    "example": "Measure the ___ of the table.",
+    "zhExample": "量一下桌子的长度。",
+    "forms": [
+     "lengths",
+     "long"
+    ]
+   },
+   {
+    "id": "vgm-height",
+    "word": "height",
+    "zh": "高度",
+    "def": "how tall something is",
+    "example": "The ___ of the tree is eight metres.",
+    "zhExample": "树高八米。",
+    "forms": [
+     "heights",
+     "high"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-science",
+  "subject": "vocab",
+  "title": {
+   "en": "Science words",
+   "zh": "科学词汇"
+  },
+  "words": [
+   {
+    "id": "vsn-experiment",
+    "word": "experiment",
+    "zh": "实验",
+    "def": "a test to find out something",
+    "example": "We did an ___ with water and salt.",
+    "zhExample": "我们做了盐水实验。",
+    "forms": [
+     "experiments"
+    ]
+   },
+   {
+    "id": "vsn-observe",
+    "word": "observe",
+    "zh": "观察",
+    "def": "to watch carefully",
+    "example": "Use a lens to ___ the insect.",
+    "zhExample": "用放大镜观察昆虫。",
+    "forms": [
+     "observes",
+     "observed",
+     "observation"
+    ]
+   },
+   {
+    "id": "vsn-hypothesis",
+    "word": "hypothesis",
+    "zh": "假设",
+    "def": "an idea you can test",
+    "example": "My ___ is that plants need light.",
+    "zhExample": "我的假设是植物需要光。",
+    "forms": [
+     "hypotheses"
+    ]
+   },
+   {
+    "id": "vsn-energy",
+    "word": "energy",
+    "zh": "能量",
+    "def": "the power to do work or cause change",
+    "example": "The sun gives us light and heat ___.",
+    "zhExample": "太阳给我们光能和热能。",
+    "forms": [
+     "energies"
+    ]
+   },
+   {
+    "id": "vsn-electricity",
+    "word": "electricity",
+    "zh": "电",
+    "def": "a form of energy that powers lights and machines",
+    "example": "Turn off lights to save ___.",
+    "zhExample": "关灯省电。",
+    "forms": [
+     "electric",
+     "electrical"
+    ]
+   },
+   {
+    "id": "vsn-habitat",
+    "word": "habitat",
+    "zh": "栖息地",
+    "def": "the natural home of a living thing",
+    "example": "A pond is a frog's ___.",
+    "zhExample": "池塘是青蛙的栖息地。",
+    "forms": [
+     "habitats"
+    ]
+   },
+   {
+    "id": "vsn-species",
+    "word": "species",
+    "zh": "物种",
+    "def": "a group of living things of the same kind",
+    "example": "The polar bear is an Arctic ___.",
+    "zhExample": "北极熊是北极物种。"
+   },
+   {
+    "id": "vsn-planet",
+    "word": "planet",
+    "zh": "行星",
+    "def": "a large object that moves around a star",
+    "example": "Earth is the third ___ from the Sun.",
+    "zhExample": "地球是离太阳第三近的行星。",
+    "forms": [
+     "planets"
+    ]
+   },
+   {
+    "id": "vsn-gravity",
+    "word": "gravity",
+    "zh": "重力",
+    "def": "the force that pulls things toward each other",
+    "example": "___ pulls the ball back down.",
+    "zhExample": "重力把球拉回地面。"
+   },
+   {
+    "id": "vsn-orbit",
+    "word": "orbit",
+    "zh": "轨道",
+    "def": "the path of one object around another in space",
+    "example": "The Moon is in ___ around Earth.",
+    "zhExample": "月球在绕地轨道上。",
+    "forms": [
+     "orbits",
+     "orbited"
+    ]
+   },
+   {
+    "id": "vsn-mammal",
+    "word": "mammal",
+    "zh": "哺乳动物",
+    "def": "a warm-blooded animal that feeds its babies milk",
+    "example": "A whale is a ___, not a fish.",
+    "zhExample": "鲸是哺乳动物，不是鱼。",
+    "forms": [
+     "mammals"
+    ]
+   },
+   {
+    "id": "vsn-evidence",
+    "word": "evidence",
+    "zh": "证据",
+    "def": "facts that show something is true",
+    "example": "The data is ___ for our idea.",
+    "zhExample": "数据是我们想法的证据。"
+   }
+  ]
+ },
+ {
+  "id": "vocab-social",
+  "subject": "vocab",
+  "title": {
+   "en": "Social studies words",
+   "zh": "社会课词汇"
+  },
+  "words": [
+   {
+    "id": "vso-government",
+    "word": "government",
+    "zh": "政府",
+    "def": "the group that runs a country, province or city",
+    "example": "The federal ___ meets in Ottawa.",
+    "zhExample": "联邦政府在渥太华。",
+    "forms": [
+     "governments",
+     "govern"
+    ]
+   },
+   {
+    "id": "vso-citizen",
+    "word": "citizen",
+    "zh": "公民",
+    "def": "a person who belongs to a country",
+    "example": "A Canadian ___ can get a Canadian passport.",
+    "zhExample": "加拿大公民可以办加拿大护照。",
+    "forms": [
+     "citizens",
+     "citizenship"
+    ]
+   },
+   {
+    "id": "vso-election",
+    "word": "election",
+    "zh": "选举",
+    "def": "when people vote to choose leaders",
+    "example": "People vote in an ___.",
+    "zhExample": "人们在选举中投票。",
+    "forms": [
+     "elections",
+     "elect"
+    ]
+   },
+   {
+    "id": "vso-province",
+    "word": "province",
+    "zh": "省",
+    "def": "a large part of Canada with its own government",
+    "example": "Saskatchewan is a ___.",
+    "zhExample": "萨省是一个省。",
+    "forms": [
+     "provinces",
+     "provincial"
+    ]
+   },
+   {
+    "id": "vso-territory",
+    "word": "territory",
+    "zh": "地区",
+    "def": "a northern part of Canada that is not a province",
+    "example": "Nunavut is a ___.",
+    "zhExample": "努纳武特是一个地区。",
+    "forms": [
+     "territories"
+    ]
+   },
+   {
+    "id": "vso-treaty",
+    "word": "treaty",
+    "zh": "条约",
+    "def": "a formal agreement between nations",
+    "example": "Saskatoon is on ___ 6 land.",
+    "zhExample": "萨斯卡通位于六号条约土地上。",
+    "forms": [
+     "treaties"
+    ]
+   },
+   {
+    "id": "vso-rights",
+    "word": "rights",
+    "zh": "权利",
+    "def": "freedoms and protections that people have",
+    "example": "The Charter protects our ___.",
+    "zhExample": "宪章保护我们的权利。",
+    "forms": [
+     "right"
+    ]
+   },
+   {
+    "id": "vso-responsibility",
+    "word": "responsibility",
+    "zh": "责任",
+    "def": "something you should do",
+    "example": "Caring for your community is a ___.",
+    "zhExample": "关心社区是一项责任。",
+    "forms": [
+     "responsibilities",
+     "responsible"
+    ]
+   },
+   {
+    "id": "vso-culture",
+    "word": "culture",
+    "zh": "文化",
+    "def": "the way of life of a group of people",
+    "example": "Food and music are part of ___.",
+    "zhExample": "饮食和音乐是文化的一部分。",
+    "forms": [
+     "cultures",
+     "cultural"
+    ]
+   },
+   {
+    "id": "vso-immigrant",
+    "word": "immigrant",
+    "zh": "移民",
+    "def": "a person who moves to a new country to live",
+    "example": "An ___ may learn a new language.",
+    "zhExample": "移民可能要学新语言。",
+    "forms": [
+     "immigrants",
+     "immigrate",
+     "immigration"
+    ]
+   },
+   {
+    "id": "vso-trade",
+    "word": "trade",
+    "zh": "贸易",
+    "def": "buying and selling goods",
+    "example": "Canada does a lot of ___ with other countries.",
+    "zhExample": "加拿大与别国有大量贸易。",
+    "forms": [
+     "trades",
+     "traded",
+     "trading"
+    ]
+   },
+   {
+    "id": "vso-resource",
+    "word": "resource",
+    "zh": "资源",
+    "def": "something useful from nature or people",
+    "example": "Water is an important natural ___.",
+    "zhExample": "水是重要的自然资源。",
+    "forms": [
+     "resources"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-reading",
+  "subject": "vocab",
+  "title": {
+   "en": "Reading and writing words",
+   "zh": "阅读与写作术语"
+  },
+  "words": [
+   {
+    "id": "vrd-paragraph",
+    "word": "paragraph",
+    "zh": "段落",
+    "def": "a group of sentences about one idea",
+    "example": "Start a new ___ for a new idea.",
+    "zhExample": "新想法另起一段。",
+    "forms": [
+     "paragraphs"
+    ]
+   },
+   {
+    "id": "vrd-character",
+    "word": "character",
+    "zh": "人物",
+    "def": "a person or animal in a story",
+    "example": "The main ___ is a young girl.",
+    "zhExample": "主角是个小女孩。",
+    "forms": [
+     "characters"
+    ]
+   },
+   {
+    "id": "vrd-setting",
+    "word": "setting",
+    "zh": "背景（时间地点）",
+    "def": "where and when a story happens",
+    "example": "The ___ of the story is a farm in winter.",
+    "zhExample": "故事背景是冬天的农场。",
+    "forms": [
+     "settings"
+    ]
+   },
+   {
+    "id": "vrd-plot",
+    "word": "plot",
+    "zh": "情节",
+    "def": "the events of a story",
+    "example": "The ___ has a surprise at the end.",
+    "zhExample": "情节结尾有个意外。",
+    "forms": [
+     "plots"
+    ]
+   },
+   {
+    "id": "vrd-theme",
+    "word": "theme",
+    "zh": "主题",
+    "def": "the big message of a story",
+    "example": "The ___ of the book is friendship.",
+    "zhExample": "这本书的主题是友谊。",
+    "forms": [
+     "themes"
+    ]
+   },
+   {
+    "id": "vrd-opinion",
+    "word": "opinion",
+    "zh": "观点",
+    "def": "what someone thinks or feels",
+    "example": "In my ___, winter is the best season.",
+    "zhExample": "在我看来，冬天最好。",
+    "forms": [
+     "opinions"
+    ]
+   },
+   {
+    "id": "vrd-fact",
+    "word": "fact",
+    "zh": "事实",
+    "def": "something that can be proven true",
+    "example": "It is a ___ that water freezes at 0°C.",
+    "zhExample": "水在 0 度结冰是事实。",
+    "forms": [
+     "facts"
+    ]
+   },
+   {
+    "id": "vrd-detail",
+    "word": "detail",
+    "zh": "细节",
+    "def": "a small piece of information",
+    "example": "Add one more ___ to your sentence.",
+    "zhExample": "给句子再加一个细节。",
+    "forms": [
+     "details"
+    ]
+   },
+   {
+    "id": "vrd-conclusion",
+    "word": "conclusion",
+    "zh": "结论",
+    "def": "the ending that wraps up an idea",
+    "example": "Write a ___ at the end of your report.",
+    "zhExample": "在报告末尾写结论。",
+    "forms": [
+     "conclusions",
+     "conclude"
+    ]
+   },
+   {
+    "id": "vrd-dialogue",
+    "word": "dialogue",
+    "zh": "对话",
+    "def": "the words characters say to each other",
+    "example": "Use quotation marks for ___.",
+    "zhExample": "对话要用引号。",
+    "forms": [
+     "dialog"
+    ]
+   },
+   {
+    "id": "vrd-revise",
+    "word": "revise",
+    "zh": "修改",
+    "def": "to change writing to make it better",
+    "example": "Please ___ your draft before you hand it in.",
+    "zhExample": "交之前修改草稿。",
+    "forms": [
+     "revises",
+     "revised",
+     "revision"
+    ]
+   },
+   {
+    "id": "vrd-sequence",
+    "word": "sequence",
+    "zh": "顺序",
+    "def": "the order in which things happen",
+    "example": "Put the events in the correct ___.",
+    "zhExample": "按正确顺序排列事件。",
+    "forms": [
+     "sequences"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-linking",
+  "subject": "vocab",
+  "title": {
+   "en": "Linking words",
+   "zh": "连接词与时间词"
+  },
+  "words": [
+   {
+    "id": "vlk-before",
+    "word": "before",
+    "zh": "在…之前",
+    "def": "earlier than something",
+    "example": "April comes ___ May.",
+    "zhExample": "四月在五月之前。"
+   },
+   {
+    "id": "vlk-after",
+    "word": "after",
+    "zh": "在…之后",
+    "def": "later than something",
+    "example": "Thursday comes ___ Wednesday.",
+    "zhExample": "星期四在星期三之后。"
+   },
+   {
+    "id": "vlk-during",
+    "word": "during",
+    "zh": "在…期间",
+    "def": "while something is happening",
+    "example": "Please be quiet ___ the test.",
+    "zhExample": "考试期间请安静。"
+   },
+   {
+    "id": "vlk-however",
+    "word": "however",
+    "zh": "然而",
+    "def": "a word that shows a contrast",
+    "example": "I wanted to go. ___, it was raining.",
+    "zhExample": "我想去，然而下雨了。"
+   },
+   {
+    "id": "vlk-therefore",
+    "word": "therefore",
+    "zh": "因此",
+    "def": "a word that shows a result",
+    "example": "It was icy. ___, we walked slowly.",
+    "zhExample": "地上结冰，因此我们慢慢走。"
+   },
+   {
+    "id": "vlk-although",
+    "word": "although",
+    "zh": "虽然",
+    "def": "a word meaning even though",
+    "example": "___ it was cold, we played outside.",
+    "zhExample": "虽然冷，我们还是在外面玩。"
+   },
+   {
+    "id": "vlk-finally",
+    "word": "finally",
+    "zh": "最后",
+    "def": "at the end of a series",
+    "example": "First we mixed, then we baked, and ___ we ate.",
+    "zhExample": "先搅拌，再烤，最后吃。",
+    "forms": [
+     "final"
+    ]
+   },
+   {
+    "id": "vlk-instead",
+    "word": "instead",
+    "zh": "反而；代替",
+    "def": "in place of something else",
+    "example": "We had no juice, so we drank water ___.",
+    "zhExample": "没果汁，于是改喝水。"
+   },
+   {
+    "id": "vlk-unless",
+    "word": "unless",
+    "zh": "除非",
+    "def": "except if",
+    "example": "You cannot go ___ you ask first.",
+    "zhExample": "除非先问过，否则不能去。"
+   },
+   {
+    "id": "vlk-because",
+    "word": "because",
+    "zh": "因为",
+    "def": "for the reason that",
+    "example": "I wore boots ___ it was snowy.",
+    "zhExample": "因为下雪我穿了靴子。"
+   },
+   {
+    "id": "vlk-meanwhile",
+    "word": "meanwhile",
+    "zh": "与此同时",
+    "def": "at the same time",
+    "example": "Dad cooked. ___, I set the table.",
+    "zhExample": "爸爸做饭，同时我摆桌子。"
+   },
+   {
+    "id": "vlk-similarly",
+    "word": "similarly",
+    "zh": "同样地",
+    "def": "in the same way",
+    "example": "Cats need care. ___, dogs need care too.",
+    "zhExample": "猫需要照顾，狗同样需要。",
+    "forms": [
+     "similar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-community",
+  "subject": "vocab",
+  "title": {
+   "en": "Community and places",
+   "zh": "社区与场所"
+  },
+  "words": [
+   {
+    "id": "vcm-neighbour",
+    "word": "neighbour",
+    "zh": "邻居",
+    "def": "a person who lives near you",
+    "example": "Our ___ helped us shovel the snow.",
+    "zhExample": "邻居帮我们铲雪。",
+    "forms": [
+     "neighbours",
+     "neighbor",
+     "neighbors"
+    ]
+   },
+   {
+    "id": "vcm-volunteer",
+    "word": "volunteer",
+    "zh": "志愿者",
+    "def": "a person who helps without pay",
+    "example": "A ___ works at the food bank.",
+    "zhExample": "志愿者在食品银行帮忙。",
+    "forms": [
+     "volunteers"
+    ]
+   },
+   {
+    "id": "vcm-appointment",
+    "word": "appointment",
+    "zh": "预约",
+    "def": "a time arranged to see someone",
+    "example": "I have a dentist ___ at two.",
+    "zhExample": "我两点约了牙医。",
+    "forms": [
+     "appointments"
+    ]
+   },
+   {
+    "id": "vcm-pharmacy",
+    "word": "pharmacy",
+    "zh": "药店",
+    "def": "a store where you get medicine",
+    "example": "We picked up the medicine at the ___.",
+    "zhExample": "我们在药店取药。",
+    "forms": [
+     "pharmacies"
+    ]
+   },
+   {
+    "id": "vcm-intersection",
+    "word": "intersection",
+    "zh": "十字路口",
+    "def": "where two streets cross",
+    "example": "Look both ways at the ___.",
+    "zhExample": "在路口左右看。",
+    "forms": [
+     "intersections"
+    ]
+   },
+   {
+    "id": "vcm-sidewalk",
+    "word": "sidewalk",
+    "zh": "人行道",
+    "def": "a path beside a street for walking",
+    "example": "Ride slowly near people on the ___.",
+    "zhExample": "人行道上靠近行人时慢骑。",
+    "forms": [
+     "sidewalks"
+    ]
+   },
+   {
+    "id": "vcm-recycle",
+    "word": "recycle",
+    "zh": "回收利用",
+    "def": "to use old things again to make new ones",
+    "example": "We ___ paper and cans.",
+    "zhExample": "我们回收纸和罐子。",
+    "forms": [
+     "recycles",
+     "recycled",
+     "recycling"
+    ]
+   },
+   {
+    "id": "vcm-transit",
+    "word": "transit",
+    "zh": "公共交通",
+    "def": "buses and trains that carry people",
+    "example": "We take city ___ to the mall.",
+    "zhExample": "我们坐公交去商场。"
+   },
+   {
+    "id": "vcm-museum",
+    "word": "museum",
+    "zh": "博物馆",
+    "def": "a place that shows old or interesting things",
+    "example": "We saw dinosaur bones at the ___.",
+    "zhExample": "我们在博物馆看到恐龙骨头。",
+    "forms": [
+     "museums"
+    ]
+   },
+   {
+    "id": "vcm-emergency",
+    "word": "emergency",
+    "zh": "紧急情况",
+    "def": "a serious event that needs help right away",
+    "example": "Call 911 in an ___.",
+    "zhExample": "紧急情况打 911。",
+    "forms": [
+     "emergencies"
+    ]
+   },
+   {
+    "id": "vcm-community",
+    "word": "community",
+    "zh": "社区",
+    "def": "people who live or work in the same area",
+    "example": "Our ___ has a new playground.",
+    "zhExample": "我们社区有了新游乐场。",
+    "forms": [
+     "communities"
+    ]
+   },
+   {
+    "id": "vcm-address",
+    "word": "address",
+    "zh": "地址",
+    "def": "the information that tells where you live",
+    "example": "Write your home ___ on the form.",
+    "zhExample": "在表上写家庭住址。",
+    "forms": [
+     "addresses"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-health",
+  "subject": "vocab",
+  "title": {
+   "en": "Health and body",
+   "zh": "健康与身体"
+  },
+  "words": [
+   {
+    "id": "vhl-headache",
+    "word": "headache",
+    "zh": "头痛",
+    "def": "a pain in your head",
+    "example": "I have a ___ and need some water.",
+    "zhExample": "我头痛，需要喝点水。",
+    "forms": [
+     "headaches"
+    ]
+   },
+   {
+    "id": "vhl-fever",
+    "word": "fever",
+    "zh": "发烧",
+    "def": "a body temperature that is too high",
+    "example": "Stay home if you have a ___.",
+    "zhExample": "发烧就在家休息。",
+    "forms": [
+     "fevers"
+    ]
+   },
+   {
+    "id": "vhl-cough",
+    "word": "cough",
+    "zh": "咳嗽",
+    "def": "to push air out of your throat with a noise",
+    "example": "Cover your mouth when you ___.",
+    "zhExample": "咳嗽时捂嘴。",
+    "forms": [
+     "coughs",
+     "coughed",
+     "coughing"
+    ]
+   },
+   {
+    "id": "vhl-allergy",
+    "word": "allergy",
+    "zh": "过敏",
+    "def": "when your body reacts badly to something",
+    "example": "She has a nut ___.",
+    "zhExample": "她对坚果过敏。",
+    "forms": [
+     "allergies",
+     "allergic"
+    ]
+   },
+   {
+    "id": "vhl-nurse",
+    "word": "nurse",
+    "zh": "护士",
+    "def": "a person trained to care for sick people",
+    "example": "Go to the office and ask for the ___.",
+    "zhExample": "去办公室找护士。",
+    "forms": [
+     "nurses"
+    ]
+   },
+   {
+    "id": "vhl-medicine",
+    "word": "medicine",
+    "zh": "药",
+    "def": "something you take to feel better",
+    "example": "Only take ___ with an adult's help.",
+    "zhExample": "吃药要有大人帮助。",
+    "forms": [
+     "medicines"
+    ]
+   },
+   {
+    "id": "vhl-exercise",
+    "word": "exercise",
+    "zh": "锻炼",
+    "def": "activity that keeps your body strong",
+    "example": "Running is good ___.",
+    "zhExample": "跑步是很好的锻炼。",
+    "forms": [
+     "exercises",
+     "exercising"
+    ]
+   },
+   {
+    "id": "vhl-healthy",
+    "word": "healthy",
+    "zh": "健康的",
+    "def": "well and strong",
+    "example": "Fruit is a ___ snack.",
+    "zhExample": "水果是健康零食。",
+    "forms": [
+     "health",
+     "healthier"
+    ]
+   },
+   {
+    "id": "vhl-injury",
+    "word": "injury",
+    "zh": "受伤",
+    "def": "harm to your body",
+    "example": "He rested after his knee ___.",
+    "zhExample": "膝盖受伤后他休息了。",
+    "forms": [
+     "injuries",
+     "injure"
+    ]
+   },
+   {
+    "id": "vhl-muscle",
+    "word": "muscle",
+    "zh": "肌肉",
+    "def": "a body part that helps you move",
+    "example": "Stretch each ___ before you run.",
+    "zhExample": "跑步前拉伸肌肉。",
+    "forms": [
+     "muscles"
+    ]
+   },
+   {
+    "id": "vhl-breathe",
+    "word": "breathe",
+    "zh": "呼吸",
+    "def": "to take air in and out",
+    "example": "___ slowly to calm down.",
+    "zhExample": "慢慢呼吸让自己平静。",
+    "forms": [
+     "breathes",
+     "breathed",
+     "breathing",
+     "breath"
+    ]
+   },
+   {
+    "id": "vhl-dizzy",
+    "word": "dizzy",
+    "zh": "头晕的",
+    "def": "feeling like things are spinning",
+    "example": "I felt ___ after spinning around.",
+    "zhExample": "转圈后我头晕。",
+    "forms": [
+     "dizziness"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vocab-weather",
+  "subject": "vocab",
+  "title": {
+   "en": "Weather and seasons",
+   "zh": "天气与季节"
+  },
+  "words": [
+   {
+    "id": "vwt-temperature",
+    "word": "temperature",
+    "zh": "温度",
+    "def": "how hot or cold something is",
+    "example": "The ___ dropped to -20°C.",
+    "zhExample": "气温降到零下 20 度。",
+    "forms": [
+     "temperatures"
+    ]
+   },
+   {
+    "id": "vwt-forecast",
+    "word": "forecast",
+    "zh": "天气预报",
+    "def": "a statement about what the weather will be",
+    "example": "The ___ says it will snow tonight.",
+    "zhExample": "预报说今晚下雪。",
+    "forms": [
+     "forecasts"
+    ]
+   },
+   {
+    "id": "vwt-blizzard",
+    "word": "blizzard",
+    "zh": "暴风雪",
+    "def": "a strong snowstorm with wind",
+    "example": "School buses stopped because of the ___.",
+    "zhExample": "暴风雪使校车停运。",
+    "forms": [
+     "blizzards"
+    ]
+   },
+   {
+    "id": "vwt-freeze",
+    "word": "freeze",
+    "zh": "结冰",
+    "def": "to turn into ice",
+    "example": "Water will ___ at 0°C.",
+    "zhExample": "水在 0 度结冰。",
+    "forms": [
+     "freezes",
+     "froze",
+     "frozen",
+     "freezing"
+    ]
+   },
+   {
+    "id": "vwt-melt",
+    "word": "melt",
+    "zh": "融化",
+    "def": "to turn from ice into water",
+    "example": "The snow will ___ in spring.",
+    "zhExample": "雪在春天融化。",
+    "forms": [
+     "melts",
+     "melted",
+     "melting"
+    ]
+   },
+   {
+    "id": "vwt-humid",
+    "word": "humid",
+    "zh": "潮湿的",
+    "def": "having a lot of water in the air",
+    "example": "Summer days can be hot and ___.",
+    "zhExample": "夏天可能又热又潮。",
+    "forms": [
+     "humidity"
+    ]
+   },
+   {
+    "id": "vwt-breeze",
+    "word": "breeze",
+    "zh": "微风",
+    "def": "a gentle wind",
+    "example": "A cool ___ blew across the lake.",
+    "zhExample": "湖面吹来凉爽微风。",
+    "forms": [
+     "breezes"
+    ]
+   },
+   {
+    "id": "vwt-frostbite",
+    "word": "frostbite",
+    "zh": "冻伤",
+    "def": "harm to skin caused by freezing",
+    "example": "Wear mittens to prevent ___.",
+    "zhExample": "戴手套防冻伤。"
+   },
+   {
+    "id": "vwt-autumn",
+    "word": "autumn",
+    "zh": "秋天",
+    "def": "the season between summer and winter",
+    "example": "Leaves turn yellow in ___.",
+    "zhExample": "秋天树叶变黄。",
+    "synonyms": [
+     "fall"
+    ]
+   },
+   {
+    "id": "vwt-mittens",
+    "word": "mittens",
+    "zh": "连指手套",
+    "def": "warm gloves with one part for the fingers",
+    "example": "Don't forget your ___ today.",
+    "zhExample": "今天别忘了手套。",
+    "forms": [
+     "mitten"
+    ]
+   },
+   {
+    "id": "vwt-thunder",
+    "word": "thunder",
+    "zh": "雷声",
+    "def": "the loud sound after lightning",
+    "example": "We heard ___ during the storm.",
+    "zhExample": "暴雨中我们听到雷声。"
+   },
+   {
+    "id": "vwt-season",
+    "word": "season",
+    "zh": "季节",
+    "def": "one of the four parts of the year",
+    "example": "Winter is the coldest ___.",
+    "zhExample": "冬天是最冷的季节。",
+    "forms": [
+     "seasons"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "code": "zh",
+  "name": "中文",
+  "en": "Chinese"
+ },
+ {
+  "code": "es",
+  "name": "Español",
+  "en": "Spanish"
+ },
+ {
+  "code": "pa",
+  "name": "ਪੰਜਾਬੀ",
+  "en": "Punjabi"
+ },
+ {
+  "code": "ar",
+  "name": "العربية",
+  "en": "Arabic",
+  "dir": "rtl"
+ },
+ {
+  "code": "tl",
+  "name": "Tagalog",
+  "en": "Tagalog"
+ }
+]

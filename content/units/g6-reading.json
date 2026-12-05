@@ -1,0 +1,1680 @@
+[
+ {
+  "id": "reading-newschool",
+  "subject": "reading",
+  "title": {
+   "en": "A first week",
+   "zh": "阅读：开学第一周"
+  },
+  "passage": {
+   "title": "Mina's First Week",
+   "sentences": [
+    "Mina moved to Canada in October.",
+    "On her first day, she did not understand many of the words her classmates said.",
+    "At lunch, she sat alone and looked at her sandwich.",
+    "On Tuesday, a girl named Ava sat beside her.",
+    "Ava did not talk much, but she drew a picture of a soccer ball and pointed to the field.",
+    "Mina smiled and nodded.",
+    "By Friday, Mina knew the words “pass,” “goal” and “your turn.”",
+    "She still felt nervous in class, yet she was excited to come back on Monday."
+   ],
+   "paragraphs": [
+    3,
+    3,
+    2
+   ],
+   "summary": {
+    "zh": "Mina 十月来到加拿大，起初听不懂同学说话。Ava 用画画的方式邀请她踢球，到周五她学会了几个词，期待再去学校。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the story mostly about?",
+    "options": [
+     "A new student starts to feel included",
+     "How to make a sandwich",
+     "The rules of soccer",
+     "A trip in October"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The whole story shows Mina feeling more at home.",
+     "zh": "全文讲 Mina 逐渐融入。"
+    },
+    "id": "rns-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Ava invite Mina to play?",
+    "options": [
+     "She drew a picture and pointed",
+     "She wrote a long letter",
+     "She called her mother",
+     "She asked the teacher"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "id": "rns-2",
+    "level": 1
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Mina felt lonely.",
+    "answer": 2,
+    "explain": {
+     "en": "Sitting alone shows she felt lonely.",
+     "zh": "独自坐着说明她孤单。"
+    },
+    "id": "rns-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why was drawing a good idea?",
+    "options": [
+     "Mina could understand it without many English words",
+     "Ava could not speak",
+     "The teacher told her to",
+     "Mina liked art class best"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Pictures help when words are hard.",
+     "zh": "语言不通时图画能帮忙。"
+    },
+    "id": "rns-4",
+    "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "In the story, “nervous” means…",
+    "options": [
+     "worried",
+     "hungry",
+     "sleepy",
+     "angry"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She was unsure and worried in class.",
+     "zh": "担心、紧张。"
+    },
+    "id": "rns-5",
+    "level": 2
+   },
+   {
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "Mina sat alone.",
+     "Ava sat beside her.",
+     "Ava drew a soccer ball.",
+     "Mina learned soccer words."
+    ],
+    "explain": {
+     "en": "Follow the days of the week.",
+     "zh": "按时间顺序。"
+    },
+    "id": "rns-6",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Mina wants to return to school.",
+    "answer": 7,
+    "explain": {
+     "en": "She was excited to come back.",
+     "zh": "她期待周一再来。"
+    },
+    "id": "rns-7",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word best describes Ava?",
+    "options": [
+     "kind",
+     "rude",
+     "lazy",
+     "loud"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She helped someone who was alone.",
+     "zh": "她主动帮助别人。"
+    },
+    "id": "rns-8",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "reading-beaver",
+  "subject": "reading",
+  "title": {
+   "en": "The beaver, a builder",
+   "zh": "阅读：河狸"
+  },
+  "passage": {
+   "title": "The Beaver: Nature’s Builder",
+   "sentences": [
+    "Beavers are known as builders.",
+    "With their strong front teeth, they cut down trees and branches.",
+    "They use the wood, along with mud and stones, to build dams across streams.",
+    "A dam slows the water and creates a pond.",
+    "In the pond, the beavers build a home called a lodge.",
+    "The entrance to the lodge is under water, which makes it hard for wolves and other predators to get in.",
+    "Beaver ponds also help other animals.",
+    "Ducks, frogs and fish can find food and shelter there.",
+    "For this reason, scientists often call the beaver a keystone species, an animal that many other living things depend on."
+   ]
+  },
+  "items": [
+   {
+    "id": "rb-main",
+    "type": "choice",
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Wolves are dangerous to beavers.",
+     "Beavers change their surroundings in ways that help them and other animals.",
+     "Ducks and frogs live in ponds.",
+     "Beavers have strong teeth."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The main idea covers the whole passage, not just one detail.",
+     "zh": "主旨要能概括全文，而不只是一个细节。"
+    },
+    "zh": {
+     "zh": "main idea = 主旨"
+    },
+    "level": 2
+   },
+   {
+    "id": "rb-detail",
+    "type": "choice",
+    "prompt": "What do beavers use to build dams?",
+    "options": [
+     "Only leaves",
+     "Wood, mud and stones",
+     "Sand and ice",
+     "Grass and shells"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Look at the third sentence.",
+     "zh": "见第三句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rb-evid-1",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows how the lodge keeps beavers safe.",
+    "zh": {
+     "zh": "点出说明巢穴如何保护河狸的句子"
+    },
+    "answer": 5,
+    "explain": {
+     "zh": "入口在水下，捕食者很难进入。",
+     "en": "The entrance is under water, so predators cannot easily get in."
+    },
+    "level": 2
+   },
+   {
+    "id": "rb-vocab",
+    "type": "choice",
+    "prompt": "In this passage, “predators” are animals that…",
+    "options": [
+     "build homes",
+     "hunt other animals",
+     "live only in water",
+     "eat only plants"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Use context: beavers need to keep predators out.",
+     "zh": "从上下文推断：beavers 要防着它们进来。"
+    },
+    "zh": {
+     "zh": "根据上下文猜词义"
+    },
+    "level": 2
+   },
+   {
+    "id": "rb-infer",
+    "type": "choice",
+    "prompt": "What would most likely happen to frogs if a beaver pond dried up?",
+    "options": [
+     "They would have less food and shelter.",
+     "They would build a new dam.",
+     "Nothing would change.",
+     "They would turn into fish."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage says frogs find food and shelter in the pond.",
+     "zh": "文章说青蛙在池塘里找食物和藏身处。"
+    },
+    "zh": {
+     "zh": "infer = 推断"
+    },
+    "level": 2
+   },
+   {
+    "id": "rb-evid-2",
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains what “keystone species” means.",
+    "zh": {
+     "zh": "点出解释 keystone species 含义的句子"
+    },
+    "answer": 8,
+    "explain": {
+     "zh": "逗号后面的部分就是解释。",
+     "en": "The part after the comma gives the meaning."
+    },
+    "level": 2
+   },
+   {
+    "id": "rb-seq",
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "zh": {
+     "zh": "按先后顺序排列"
+    },
+    "tokens": [
+     "Beavers cut wood.",
+     "They build a dam.",
+     "A pond forms.",
+     "They build a lodge in the pond."
+    ],
+    "explain": {
+     "zh": "砍木头 → 建坝 → 形成池塘 → 建巢。",
+     "en": "Cut wood → build a dam → a pond forms → build a lodge."
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "reading-water",
+  "subject": "reading",
+  "title": {
+   "en": "The water cycle",
+   "zh": "阅读：水循环"
+  },
+  "passage": {
+   "title": "Water on the Move",
+   "sentences": [
+    "The water on Earth is always moving.",
+    "The sun warms lakes, rivers and oceans.",
+    "Some of the water turns into an invisible gas called water vapour.",
+    "This change is called evaporation.",
+    "As water vapour rises, it cools.",
+    "It turns into tiny drops that form clouds.",
+    "This step is called condensation.",
+    "When the drops grow heavy, they fall as rain or snow, which is called precipitation.",
+    "The water collects in lakes and soil, and the cycle begins again."
+   ],
+   "paragraphs": [
+    4,
+    3,
+    2
+   ],
+   "summary": {
+    "zh": "太阳使水蒸发成水蒸气，上升冷却后凝结成云，水滴变重后以雨雪落下，汇集后循环重新开始。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Water moves around Earth in a cycle",
+     "Clouds are beautiful",
+     "Oceans are salty",
+     "Snow is colder than rain"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Every part describes the cycle.",
+     "zh": "全文描述循环过程。"
+    },
+    "id": "rwc-1",
+    "level": 2
+   },
+   {
+    "type": "order",
+    "prompt": "Put the steps in order.",
+    "tokens": [
+     "Evaporation",
+     "Condensation",
+     "Precipitation",
+     "Collection"
+    ],
+    "explain": {
+     "en": "Up, cool, fall, collect.",
+     "zh": "蒸发、凝结、降水、汇集。"
+    },
+    "id": "rwc-2",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What warms the water?",
+    "options": [
+     "the sun",
+     "the wind",
+     "the moon",
+     "the soil"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "见第二句。"
+    },
+    "id": "rwc-3",
+    "level": 1
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains how clouds form.",
+    "answer": 5,
+    "explain": {
+     "en": "Tiny drops form clouds.",
+     "zh": "小水滴形成云。"
+    },
+    "id": "rwc-4",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "“Precipitation” means…",
+    "options": [
+     "water falling as rain or snow",
+     "water turning into gas",
+     "water moving in a river",
+     "water freezing in a freezer"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The sentence defines it after “which”.",
+     "zh": "which 后面是定义。"
+    },
+    "id": "rwc-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why does water vapour turn into drops?",
+    "options": [
+     "It cools as it rises",
+     "It gets heavier than rocks",
+     "The sun gets hotter",
+     "It reaches the ocean"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Cooling causes condensation.",
+     "zh": "冷却导致凝结。"
+    },
+    "id": "rwc-6",
+    "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "How is this text organized?",
+    "options": [
+     "in the order of steps",
+     "as a debate",
+     "as a letter",
+     "as a comparison of two animals"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It explains steps one after another.",
+     "zh": "按步骤顺序说明。"
+    },
+    "id": "rwc-7",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "reading-seasons",
+  "subject": "reading",
+  "title": {
+   "en": "Summer and winter on the Prairies",
+   "zh": "阅读：草原的冬与夏"
+  },
+  "passage": {
+   "title": "Two Faces of the Prairies",
+   "sentences": [
+    "The Canadian Prairies can feel like two different places.",
+    "In summer, days are long and fields turn gold or bright yellow.",
+    "Farmers grow crops such as wheat and canola.",
+    "In winter, snow covers the same fields.",
+    "Days are short, and the temperature can drop below -30°C.",
+    "People wear heavy coats and plug in their cars so the engines will start.",
+    "Both seasons have something to enjoy.",
+    "Children swim and ride bikes in summer, and they skate and sled in winter."
+   ],
+   "paragraphs": [
+    3,
+    3,
+    2
+   ],
+   "summary": {
+    "zh": "草原的夏天白昼长、农田金黄；冬天白雪覆盖、非常寒冷。两个季节都有乐趣。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the passage comparing?",
+    "options": [
+     "summer and winter on the Prairies",
+     "two farms",
+     "cars and bikes",
+     "wheat and canola"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The title and details show two seasons.",
+     "zh": "比较两个季节。"
+    },
+    "id": "rss-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is true only of winter?",
+    "options": [
+     "Days are short",
+     "Fields turn yellow",
+     "Children swim",
+     "Crops grow"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "id": "rss-2",
+    "level": 1
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows how cold it can get.",
+    "answer": 4,
+    "explain": {
+     "en": "It gives the temperature.",
+     "zh": "这句给出了气温。"
+    },
+    "id": "rss-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why do people plug in their cars?",
+    "options": [
+     "so the engines will start",
+     "to wash them",
+     "to play music",
+     "to cool them down"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The reason follows “so”.",
+     "zh": "so 后面是原因/目的。"
+    },
+    "id": "rss-4",
+    "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "Which detail shows something both seasons share?",
+    "options": [
+     "Both have something to enjoy",
+     "Snow covers fields",
+     "Fields turn gold",
+     "Days are long"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Both” signals a similarity.",
+     "zh": "both 表示共同点。"
+    },
+    "id": "rss-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word signals a comparison?",
+    "options": [
+     "both",
+     "wheat",
+     "coats",
+     "fields"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Both” compares two things.",
+     "zh": "both 用于比较。"
+    },
+    "id": "rss-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What can you infer about Prairie winters?",
+    "options": [
+     "People must prepare for the cold",
+     "Nobody goes outside",
+     "It never snows",
+     "Winter is hotter than summer"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Heavy coats and plugged-in cars show preparation.",
+     "zh": "由细节推断需要做准备。"
+    },
+    "id": "rss-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "reading-inventor",
+  "subject": "reading",
+  "title": {
+   "en": "Basketball begins",
+   "zh": "阅读：篮球的起源"
+  },
+  "passage": {
+   "title": "A Game for Winter",
+   "sentences": [
+    "James Naismith was born in Ontario in 1861.",
+    "Later, he worked as a physical education teacher in the United States.",
+    "In 1891, his students needed an indoor game to stay active during winter.",
+    "Naismith wrote a short list of rules and used peach baskets as goals.",
+    "At first, someone had to get the ball out of the basket after every score.",
+    "Over time, the bottom of the basket was removed.",
+    "Today, people all over the world play basketball."
+   ],
+   "paragraphs": [
+    2,
+    2,
+    3
+   ],
+   "summary": {
+    "zh": "安省出生的 James Naismith 1891 年为学生设计冬季室内运动，用桃筐当球篮；如今篮球风靡全球。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Naismith invented a game that spread around the world",
+     "Peaches grow in Ontario",
+     "Winter is too long",
+     "Teachers like baskets"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It tells how basketball started and grew.",
+     "zh": "讲篮球的起源和发展。"
+    },
+    "id": "rbs-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why did his students need a new game?",
+    "options": [
+     "to stay active indoors in winter",
+     "to sell peaches",
+     "to travel to Ontario",
+     "to learn math"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "id": "rbs-2",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year was the game created?",
+    "accept": [
+     "1891"
+    ],
+    "explain": {
+     "en": "The second paragraph gives the year.",
+     "zh": "见第二段。"
+    },
+    "id": "rbs-3",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows a problem with the first baskets.",
+    "answer": 4,
+    "explain": {
+     "en": "Someone had to get the ball out.",
+     "zh": "每次进球后要有人取球。"
+    },
+    "id": "rbs-4",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "How was the problem solved?",
+    "options": [
+     "The bottom of the basket was removed",
+     "The ball was made smaller",
+     "Players stopped scoring",
+     "The game moved outside"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the sentence after the problem.",
+     "zh": "见下一句。"
+    },
+    "id": "rbs-5",
+    "level": 1
+   },
+   {
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "Naismith was born.",
+     "He became a teacher.",
+     "He wrote the rules.",
+     "The game spread worldwide."
+    ],
+    "explain": {
+     "en": "Follow the dates.",
+     "zh": "按时间顺序。"
+    },
+    "id": "rbs-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "“Indoor” means…",
+    "options": [
+     "inside a building",
+     "at night",
+     "in the water",
+     "on a mountain"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "In + door.",
+     "zh": "室内。"
+    },
+    "id": "rbs-7",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "reading-phones",
+  "subject": "reading",
+  "title": {
+   "en": "Should phones be in class?",
+   "zh": "阅读：课堂该用手机吗"
+  },
+  "passage": {
+   "title": "Phones in the Classroom",
+   "sentences": [
+    "Many schools are deciding what to do about phones.",
+    "I believe phones should stay in backpacks during lessons.",
+    "First, messages and games can pull attention away from learning.",
+    "Second, students who put phones away have more chances to talk face to face.",
+    "Some people say phones help with research.",
+    "That can be true, but classroom computers can do the same job with fewer distractions.",
+    "For these reasons, phones should be put away until class ends."
+   ],
+   "paragraphs": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "summary": {
+    "zh": "作者认为上课时手机应放在书包里：容易分心、影响面对面交流；虽有人说能查资料，但电脑也可以。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the author's opinion?",
+    "options": [
+     "Phones should be put away during lessons",
+     "Phones should replace books",
+     "Computers should be banned",
+     "Schools should sell phones"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The second sentence states the opinion.",
+     "zh": "第二句是观点。"
+    },
+    "id": "rph-1",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the first reason the author gives.",
+    "answer": 2,
+    "explain": {
+     "en": "“First” introduces it.",
+     "zh": "First 引出第一个理由。"
+    },
+    "id": "rph-2",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that gives the other side.",
+    "answer": 4,
+    "explain": {
+     "en": "“Some people say” shows another view.",
+     "zh": "这是对方观点。"
+    },
+    "id": "rph-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the author's answer to the other side?",
+    "options": [
+     "Classroom computers can do the same job",
+     "Research is not important",
+     "Phones are too expensive",
+     "Students do not like phones"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the sentence after the other view.",
+     "zh": "见反驳句。"
+    },
+    "id": "rph-4",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is an opinion?",
+    "options": [
+     "Phones should be put away.",
+     "Some phones have cameras.",
+     "Schools have classrooms.",
+     "Computers can be used for research."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Should” often shows an opinion.",
+     "zh": "should 常表示观点。"
+    },
+    "id": "rph-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "“Distractions” are things that…",
+    "options": [
+     "take your attention away",
+     "help you sleep",
+     "cost money",
+     "make you taller"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Messages and games pull attention away.",
+     "zh": "分散注意力的东西。"
+    },
+    "id": "rph-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why did the author write this?",
+    "options": [
+     "to persuade",
+     "to tell a made-up story",
+     "to give a recipe",
+     "to describe an animal"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The author wants readers to agree.",
+     "zh": "目的是说服。"
+    },
+    "id": "rph-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "reading-garden",
+  "subject": "reading",
+  "title": {
+   "en": "The empty lot",
+   "zh": "长阅读：空地花园"
+  },
+  "passage": {
+   "title": "The Empty Lot",
+   "sentences": [
+    "Behind Noor's apartment building there was an empty lot.",
+    "For as long as she could remember, it had held nothing but weeds, a broken chair and a rusty shopping cart.",
+    "People walked past it quickly, as if looking at it might make it their problem.",
+    "One spring afternoon, Noor noticed her neighbour, Mr. Okafor, kneeling by the fence.",
+    "He was pushing something small into the dirt.",
+    "When she asked what he was doing, he said, “Beans. If they grow, we will know the soil is not so bad.”",
+    "Noor thought this was a strange thing to do on land that belonged to no one she knew, and she told him so.",
+    "Mr. Okafor agreed that they should ask first, and the next week they visited the city office together.",
+    "Getting permission took longer than Noor expected.",
+    "There were forms to fill in and a meeting to attend.",
+    "At the meeting, one man complained that a garden would only attract noise and garbage.",
+    "Noor's hands were shaking, but she stood up and explained that the lot already had garbage, and that a garden would give people a reason to clean it.",
+    "By July, six families had planted something.",
+    "Not everything survived; rabbits ate most of the lettuce, and the first tomatoes split after a heavy rain.",
+    "Still, people who had never spoken were now trading seeds, recipes and advice.",
+    "The man from the meeting walked by one evening, stopped for a long moment and asked whether there was room for peppers."
+   ],
+   "paragraphs": [
+    3,
+    5,
+    4,
+    4
+   ],
+   "summary": {
+    "zh": "Noor 和邻居想把楼后空地变成花园：先申请许可，在会上回应反对意见；到七月六个家庭参与，原先反对的人也想加入。"
+   }
+  },
+  "items": [
+   {
+    "id": "rlg-1",
+    "type": "choice",
+    "prompt": "What is the main idea of the story?",
+    "options": [
+     "A shared project can bring neighbours together",
+     "Rabbits are a problem for gardens",
+     "City forms are too long",
+     "Beans grow in any soil"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The ending shows people connecting.",
+     "zh": "结尾强调邻里联结。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlg-2",
+    "type": "choice",
+    "prompt": "Why did Mr. Okafor first plant beans?",
+    "options": [
+     "to test whether the soil was good enough",
+     "to feed the rabbits",
+     "to hide the broken chair",
+     "to win a contest"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "He says growth would show the soil is not bad.",
+     "zh": "用豆子测试土质。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rlg-3",
+    "type": "choice",
+    "prompt": "“As if looking at it might make it their problem” suggests that people…",
+    "options": [
+     "did not want to take responsibility",
+     "could not see well",
+     "were afraid of weeds",
+     "owned the lot"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They avoided it so they would not have to act.",
+     "zh": "回避是不想负责。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlg-4",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Noor was nervous but brave.",
+    "explain": {
+     "en": "Shaking hands show nerves; standing up shows courage.",
+     "zh": "手在抖但仍站起来。"
+    },
+    "level": 2,
+    "answer": 11
+   },
+   {
+    "id": "rlg-5",
+    "type": "choice",
+    "prompt": "How did Noor answer the complaint?",
+    "options": [
+     "A garden would give people a reason to clean the lot",
+     "The man should move away",
+     "Gardens never attract noise",
+     "The city had already agreed"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She turned the worry into a reason for the garden.",
+     "zh": "把担忧变成支持理由。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rlg-6",
+    "type": "choice",
+    "prompt": "What does the man's question about peppers suggest?",
+    "options": [
+     "He had changed his mind",
+     "He was still angry",
+     "He sold vegetables",
+     "He wanted the garden closed"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Asking for space shows he now wants to join.",
+     "zh": "想参与说明改变了看法。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlg-7",
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "Mr. Okafor planted beans.",
+     "They visited the city office.",
+     "Noor spoke at a meeting.",
+     "Six families planted something."
+    ],
+    "explain": {
+     "en": "Follow the story from spring to July.",
+     "zh": "按故事顺序。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rlg-8",
+    "type": "write",
+    "prompt": "Which character changes the most, Noor or the man at the meeting? Use two details from the story.",
+    "zh": {
+     "zh": "Noor 和会上那位男士谁变化更大？用两个细节支持"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 70,
+     "minSentences": 4,
+     "useAny": [
+      "because",
+      "for example",
+      "also",
+      "however"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I chose one character.",
+      "zh": "选定一个人物"
+     },
+     {
+      "en": "I used two details from the story.",
+      "zh": "用了两个细节"
+     },
+     {
+      "en": "I explained how they show change.",
+      "zh": "解释细节如何体现变化"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reading-owl",
+  "subject": "reading",
+  "title": {
+   "en": "Hunting in silence",
+   "zh": "长阅读：猫头鹰的无声飞行"
+  },
+  "passage": {
+   "title": "Hunting in Silence",
+   "sentences": [
+    "When a pigeon takes off, you can hear its wings clap.",
+    "An owl, in contrast, can pass close by with hardly any sound.",
+    "This quiet flight is one of the reasons many owls are such successful night hunters.",
+    "The secret is partly in the feathers.",
+    "On many owls, the front edge of the wing has tiny stiff points, a little like the teeth of a comb.",
+    "These break the rushing air into smaller streams, which make less noise.",
+    "The back edge of the wing has a soft fringe, and the surface of the feathers feels like velvet.",
+    "Silence helps in two ways.",
+    "First, a mouse below has little warning that danger is coming.",
+    "Second, the owl is not distracted by the sound of its own wings, so it can keep listening for movement under leaves or snow.",
+    "Quiet feathers come with a cost.",
+    "The soft structures that reduce noise do not shed water as well as the feathers of many other birds.",
+    "For this reason, hunting can be difficult for some owls during heavy rain.",
+    "Engineers have studied owl wings to find ideas for quieter fans and turbines.",
+    "Copying nature in this way is called biomimicry."
+   ],
+   "paragraphs": [
+    3,
+    4,
+    3,
+    3,
+    2
+   ],
+   "summary": {
+    "zh": "猫头鹰能几乎无声地飞行：翅膀前缘有梳齿状结构、后缘柔软。这有利捕猎，但防水较差。工程师借鉴它设计更安静的风扇。"
+   }
+  },
+  "items": [
+   {
+    "id": "rlo-1",
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Special feathers let owls fly quietly, with benefits and a cost",
+     "Pigeons are noisy birds",
+     "Owls dislike rain",
+     "Engineers build fans"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "This covers all five paragraphs.",
+     "zh": "要概括全部段落。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlo-2",
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains how the comb-like points reduce noise.",
+    "explain": {
+     "en": "Smaller streams of air make less noise.",
+     "zh": "气流被打散成细流。"
+    },
+    "level": 2,
+    "answer": 5
+   },
+   {
+    "id": "rlo-3",
+    "type": "choice",
+    "prompt": "Why does the author mention the pigeon?",
+    "options": [
+     "to contrast it with the quiet owl",
+     "to show what owls eat",
+     "to explain biomimicry",
+     "to say pigeons hunt at night"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“In contrast” signals a comparison.",
+     "zh": "in contrast 表示对比。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlo-4",
+    "type": "choice",
+    "prompt": "What is one cost of quiet feathers?",
+    "options": [
+     "They do not shed water as well",
+     "They are very heavy",
+     "They fall out each night",
+     "They make owls blind"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the fourth paragraph.",
+     "zh": "见第四段。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rlo-5",
+    "type": "choice",
+    "prompt": "“Biomimicry” means…",
+    "options": [
+     "copying ideas from nature",
+     "studying only birds",
+     "making loud machines",
+     "protecting forests"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The word is defined by the sentence before it.",
+     "zh": "根据前句推断。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rlo-6",
+    "type": "choice",
+    "prompt": "How is the third paragraph organized?",
+    "options": [
+     "two numbered reasons",
+     "a story in time order",
+     "a question and a joke",
+     "a list of owl names"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“First” and “Second” signal reasons.",
+     "zh": "First/Second 列理由。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rlo-7",
+    "type": "choice",
+    "prompt": "On which night would a hunting owl probably have the most trouble?",
+    "options": [
+     "a night with heavy rain",
+     "a calm, clear night",
+     "a snowy night with no wind",
+     "a warm, dry night"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rain soaks the soft feathers.",
+     "zh": "雨水会打湿羽毛。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rlo-8",
+    "type": "write",
+    "prompt": "Summarize how quiet flight helps an owl and what it costs. Use your own words.",
+    "zh": {
+     "zh": "用自己的话概括无声飞行的好处和代价"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 60,
+     "minSentences": 4,
+     "useAny": [
+      "first",
+      "also",
+      "however",
+      "because"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I included two benefits.",
+      "zh": "写了两个好处"
+     },
+     {
+      "en": "I included the cost.",
+      "zh": "写了代价"
+     },
+     {
+      "en": "I did not copy whole sentences.",
+      "zh": "没有整句照抄"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reading-media",
+  "subject": "reading",
+  "title": {
+   "en": "Posters and ads",
+   "zh": "阅读：海报与广告"
+  },
+  "items": [
+   {
+    "id": "rm-1",
+    "type": "choice",
+    "prompt": "What is the main purpose of this poster?",
+    "options": [
+     "to persuade people to save water",
+     "to sell toothbrushes",
+     "to tell a story",
+     "to give a recipe"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It asks readers to change a habit.",
+     "zh": "劝人节水。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SAVE EVERY DROP!",
+      "Turn off the tap while you brush.",
+      "Small habits, big difference.",
+      "Water Week · April · School gym"
+     ]
+    }
+   },
+   {
+    "id": "rm-2",
+    "type": "choice",
+    "prompt": "Why is the first line in large print?",
+    "options": [
+     "to catch attention first",
+     "to save ink",
+     "because it is the least important",
+     "to show the date"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Big text is read first.",
+     "zh": "大字先吸引注意。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SAVE EVERY DROP!",
+      "Turn off the tap while you brush.",
+      "Small habits, big difference.",
+      "Water Week · April · School gym"
+     ]
+    }
+   },
+   {
+    "id": "rm-3",
+    "type": "choice",
+    "prompt": "Who is probably the audience?",
+    "options": [
+     "students and families at school",
+     "pilots",
+     "only gym owners",
+     "people buying a car"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The event is in the school gym.",
+     "zh": "地点在学校。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SAVE EVERY DROP!",
+      "Turn off the tap while you brush.",
+      "Small habits, big difference.",
+      "Water Week · April · School gym"
+     ]
+    }
+   },
+   {
+    "id": "rm-4",
+    "type": "choice",
+    "prompt": "An ad says “Everyone loves Zoomy shoes!” What technique is this?",
+    "options": [
+     "making you feel you should join the crowd",
+     "giving proof from a study",
+     "stating the price",
+     "telling a recipe"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It suggests everyone already does it.",
+     "zh": "从众手法。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rm-5",
+    "type": "choice",
+    "prompt": "An ad shows a famous athlete holding a drink. What should you remember?",
+    "options": [
+     "The athlete may be paid to be there",
+     "The drink makes you an athlete",
+     "It must be healthy",
+     "The ad is a news report"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Endorsements are often paid.",
+     "zh": "代言通常是付费的。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rm-6",
+    "type": "write",
+    "prompt": "Plan a poster about kindness. Write the headline, one picture idea, and one call to action. Then draw it on paper.",
+    "zh": {
+     "zh": "设计一张关于友善的海报：标题、画面、行动号召，然后在纸上画出来"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 20,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "My headline is short.",
+      "zh": "标题简短"
+     },
+     {
+      "en": "I told readers what to do.",
+      "zh": "告诉读者做什么"
+     },
+     {
+      "en": "I drew it on paper.",
+      "zh": "在纸上画了"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reading-poetry",
+  "subject": "reading",
+  "title": {
+   "en": "Poems and plays",
+   "zh": "阅读：诗歌与剧本"
+  },
+  "passage": {
+   "title": "First Snow",
+   "sentences": [
+    "The streetlight wears a yellow hat.",
+    "The road is quiet as a sleeping cat.",
+    "My boots write letters, left and right,",
+    "that snow will gently erase tonight."
+   ],
+   "paragraphs": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "summary": {
+    "zh": "小诗：初雪夜的安静景象。"
+   }
+  },
+  "items": [
+   {
+    "id": "rpd-1",
+    "type": "choice",
+    "prompt": "What season does the poem describe?",
+    "options": [
+     "winter",
+     "summer",
+     "spring",
+     "autumn"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Snow and cold show winter.",
+     "zh": "雪和寒冷。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rpd-2",
+    "type": "choice",
+    "prompt": "“The streetlight wears a yellow hat” is an example of…",
+    "options": [
+     "personification",
+     "a simile",
+     "a fact",
+     "a question"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The streetlight acts like a person.",
+     "zh": "拟人。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rpd-3",
+    "type": "choice",
+    "prompt": "“Quiet as a sleeping cat” is a…",
+    "options": [
+     "simile",
+     "personification",
+     "title",
+     "rhyme only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It compares using “as”.",
+     "zh": "用 as 的明喻。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rpd-4",
+    "type": "choice",
+    "prompt": "How does the speaker feel?",
+    "options": [
+     "calm",
+     "furious",
+     "bored of school",
+     "frightened"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The images are soft and quiet.",
+     "zh": "意象安静。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rpd-5",
+    "type": "choice",
+    "prompt": "In a play, words in brackets such as (whispers) are…",
+    "options": [
+     "stage directions",
+     "the title",
+     "a character",
+     "the ending"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They tell actors what to do.",
+     "zh": "舞台指示。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rpd-6",
+    "type": "write",
+    "prompt": "Write a short poem (at least four lines) about a season. Use one simile.",
+    "zh": {
+     "zh": "写一首至少四行的季节小诗，用一个明喻"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 16,
+     "minSentences": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote four lines or more.",
+      "zh": "至少四行"
+     },
+     {
+      "en": "I used like or as in a comparison.",
+      "zh": "用了比喻"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reading-strategies",
+  "subject": "reading",
+  "title": {
+   "en": "Reading strategies",
+   "zh": "阅读策略"
+  },
+  "items": [
+   {
+    "id": "rst-1",
+    "type": "choice",
+    "prompt": "Before reading, what helps most?",
+    "options": [
+     "look at the title and headings and predict",
+     "read the last word",
+     "close the book",
+     "count the pages only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Previewing prepares your mind.",
+     "zh": "先预览并预测。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rst-2",
+    "type": "choice",
+    "prompt": "“The trail was treacherous, with ice and loose rocks.” Treacherous means…",
+    "options": [
+     "dangerous",
+     "pretty",
+     "short",
+     "crowded"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Ice and loose rocks are clues.",
+     "zh": "由上下文推断。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rst-3",
+    "type": "choice",
+    "prompt": "“Unlike his talkative sister, Kofi is reserved.” Reserved means…",
+    "options": [
+     "quiet",
+     "loud",
+     "tall",
+     "angry"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Unlike” signals the opposite.",
+     "zh": "unlike 表相反。"
+    },
+    "level": 3
+   },
+   {
+    "id": "rst-4",
+    "type": "choice",
+    "prompt": "The prefix “re-” in rebuild means…",
+    "options": [
+     "again",
+     "not",
+     "before",
+     "under"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rebuild = build again.",
+     "zh": "re- 表再次。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rst-5",
+    "type": "choice",
+    "prompt": "The suffix “-less” in hopeless means…",
+    "options": [
+     "without",
+     "full of",
+     "more",
+     "one who"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Hopeless = without hope.",
+     "zh": "-less 表没有。"
+    },
+    "level": 1
+   },
+   {
+    "id": "rst-6",
+    "type": "choice",
+    "prompt": "You lose track while reading. What should you do?",
+    "options": [
+     "reread and ask what happened",
+     "skip to the end",
+     "stop reading forever",
+     "guess without looking"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rereading repairs meaning.",
+     "zh": "重读修复理解。"
+    },
+    "level": 2
+   },
+   {
+    "id": "rst-7",
+    "type": "choice",
+    "prompt": "Which source is best for facts about a bird?",
+    "options": [
+     "a museum or university website",
+     "a random comment",
+     "an advertisement",
+     "a joke book"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Check who wrote it and why.",
+     "zh": "看作者和目的。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "reading-fluency",
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud with fluency",
+   "zh": "朗读流利度"
+  },
+  "items": [
+   {
+    "id": "rf-1",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly and with expression.",
+    "text": "Every morning, the old ferry crossed the river before the town was awake. The captain knew each sound it made, from the low hum of the engine to the slap of water against the side. One foggy day, he heard something different. It was a small, high cry coming from near the shore. He slowed the ferry, held his breath, and listened again."
+   },
+   {
+    "id": "rf-2",
+    "type": "fluency",
+    "level": 3,
+    "prompt": "Read this information text aloud.",
+    "text": "Wetlands are places where water covers the soil for part or all of the year. They may look quiet, but they are full of life. Frogs, ducks and insects depend on them for food and shelter. Wetlands also act like giant sponges, soaking up water after heavy rain and releasing it slowly. Some people once drained them to make more farmland. Today, many communities work to protect them."
+   }
+  ]
+ }
+]

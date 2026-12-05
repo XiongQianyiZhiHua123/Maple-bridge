@@ -1,0 +1,1933 @@
+[
+ {
+  "id": "g5-math-placevalue",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Whole numbers to 1 000 000",
+   "zh": "100 万以内的数"
+  },
+  "items": [
+   {
+    "id": "g5pv-1",
+    "type": "choice",
+    "prompt": "What is the value of the 7 in 372 905?",
+    "options": [
+     "70 000",
+     "7 000",
+     "700 000",
+     "700"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The 7 is in the ten thousands place.",
+     "zh": "7 在万位。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5pv-2",
+    "type": "choice",
+    "prompt": "Which is four hundred six thousand, fifty?",
+    "options": [
+     "406 050",
+     "406 500",
+     "460 050",
+     "4 006 050"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "406 thousands and 50.",
+     "zh": "406 个千和 50。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5pv-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 300 000 + 20 000 + 500 + 8 as a number.",
+    "accept": [
+     "320508"
+    ],
+    "explain": {
+     "en": "Fill empty places with zero.",
+     "zh": "空位补 0。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5pv-4",
+    "type": "choice",
+    "prompt": "Which is the greatest?",
+    "options": [
+     "90 100",
+     "89 999",
+     "9 999",
+     "90 010"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Compare from the largest place.",
+     "zh": "从高位比。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5pv-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is 1000 more than 99 500?",
+    "accept": [
+     "100500"
+    ],
+    "explain": {
+     "en": "99 500 + 1 000.",
+     "zh": "直接加 1000。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5pv-6",
+    "type": "gen",
+    "gen": "g5Place",
+    "level": 2
+   },
+   {
+    "id": "g5pv-7",
+    "type": "gen",
+    "gen": "g5Place",
+    "level": 2
+   },
+   {
+    "id": "g5pv-8",
+    "type": "gen",
+    "gen": "g5Round",
+    "level": 2
+   },
+   {
+    "id": "g5pv-9",
+    "type": "gen",
+    "gen": "g5Round",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-math-multiply",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Multiplication",
+   "zh": "乘法"
+  },
+  "items": [
+   {
+    "id": "g5mu-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "40 × 600 = ?",
+    "accept": [
+     "24000"
+    ],
+    "explain": {
+     "en": "4 × 6 = 24, then three zeros.",
+     "zh": "先算 4×6 再补 0。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5mu-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A theatre has 24 rows of 36 seats. How many seats?",
+    "accept": [
+     "864"
+    ],
+    "explain": {
+     "en": "24 × 36 = 864.",
+     "zh": "行数乘每行座位。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mu-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A box holds 48 crayons. How many crayons are in 25 boxes?",
+    "accept": [
+     "1200"
+    ],
+    "explain": {
+     "en": "48 × 25 = 12 × 100.",
+     "zh": "可用 12×100 简算。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5mu-4",
+    "type": "choice",
+    "prompt": "Which has the same product as 18 × 5?",
+    "options": [
+     "9 × 10",
+     "18 × 10",
+     "9 × 5",
+     "20 × 5"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Halve one factor and double the other.",
+     "zh": "一个减半一个加倍。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5mu-5",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
+   },
+   {
+    "id": "g5mu-6",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
+   },
+   {
+    "id": "g5mu-7",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
+   },
+   {
+    "id": "g5mu-8",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-divide",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Division and remainders",
+   "zh": "除法与余数"
+  },
+  "items": [
+   {
+    "id": "g5dv-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "96 ÷ 4 = ?",
+    "accept": [
+     "24"
+    ],
+    "explain": {
+     "en": "4 × 24 = 96.",
+     "zh": "用乘法检验。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5dv-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "125 students ride in buses that hold 40 each. How many buses are needed?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "125 ÷ 40 is 3 remainder 5, so a 4th bus is needed.",
+     "zh": "有余数要多一辆车。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5dv-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "50 muffins go into boxes of 6. How many boxes can be filled completely?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "6 × 8 = 48, with 2 left over.",
+     "zh": "只算装满的盒子。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5dv-4",
+    "type": "choice",
+    "prompt": "17 ÷ 5 = ?",
+    "options": [
+     "3 remainder 2",
+     "2 remainder 3",
+     "3 remainder 5",
+     "4 remainder 3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "5 × 3 = 15, and 2 are left.",
+     "zh": "余数小于除数。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5dv-5",
+    "type": "gen",
+    "gen": "g5Div",
+    "level": 2
+   },
+   {
+    "id": "g5dv-6",
+    "type": "gen",
+    "gen": "g5Div",
+    "level": 2
+   },
+   {
+    "id": "g5dv-7",
+    "type": "gen",
+    "gen": "g5Remainder",
+    "level": 2
+   },
+   {
+    "id": "g5dv-8",
+    "type": "gen",
+    "gen": "g5Remainder",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-estimate",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Estimating and mental math",
+   "zh": "估算与心算"
+  },
+  "items": [
+   {
+    "id": "g5es-1",
+    "type": "choice",
+    "prompt": "Estimate 389 + 512 using front-end rounding.",
+    "options": [
+     "about 900",
+     "about 800",
+     "about 1000",
+     "about 700"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "400 + 500.",
+     "zh": "取整到百。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5es-2",
+    "type": "choice",
+    "prompt": "Which pair is compatible for 25 × 17 × 4?",
+    "options": [
+     "25 × 4",
+     "25 × 17",
+     "17 × 4",
+     "17 + 4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "25 × 4 = 100.",
+     "zh": "凑整百。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5es-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Use compensation: 298 + 145 = ?",
+    "accept": [
+     "443"
+    ],
+    "explain": {
+     "en": "300 + 145 − 2.",
+     "zh": "先当 300 再减 2。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5es-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "25 × 36 = ?",
+    "accept": [
+     "900"
+    ],
+    "explain": {
+     "en": "25 × 4 × 9.",
+     "zh": "拆成 25×4×9。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5es-5",
+    "type": "choice",
+    "prompt": "Is $20 enough for items costing $6.95, $7.10 and $4.80?",
+    "options": [
+     "Yes, the total is about $19",
+     "No, the total is about $25",
+     "No, the total is about $30",
+     "Yes, the total is about $10"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "7 + 7 + 5 = 19.",
+     "zh": "分别取整。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5es-6",
+    "type": "gen",
+    "gen": "g5Round",
+    "level": 2
+   },
+   {
+    "id": "g5es-7",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-math-fractions",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Equivalent fractions",
+   "zh": "等值分数"
+  },
+  "items": [
+   {
+    "id": "g5fr-1",
+    "type": "choice",
+    "prompt": "Which fraction equals 1/2?",
+    "options": [
+     "4/8",
+     "3/5",
+     "2/3",
+     "1/4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "4 is half of 8.",
+     "zh": "分子是分母一半。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5fr-2",
+    "type": "choice",
+    "prompt": "Which is greater?",
+    "options": [
+     "3/4",
+     "2/3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "3/4 = 9/12 and 2/3 = 8/12.",
+     "zh": "通分比较。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5fr-3",
+    "type": "choice",
+    "prompt": "Which is greater?",
+    "options": [
+     "1/3",
+     "1/5"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Thirds are bigger pieces than fifths.",
+     "zh": "份数少每份大。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5fr-4",
+    "type": "choice",
+    "prompt": "Order from least to greatest.",
+    "options": [
+     "1/8, 1/2, 3/4",
+     "3/4, 1/2, 1/8",
+     "1/2, 1/8, 3/4",
+     "1/8, 3/4, 1/2"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "As eighths: 1, 4, 6.",
+     "zh": "化成八分之几。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5fr-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Fill in: 2/5 = ?/20",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "Multiply top and bottom by 4.",
+     "zh": "同乘 4。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5fr-6",
+    "type": "gen",
+    "gen": "g5Equivalent",
+    "level": 2
+   },
+   {
+    "id": "g5fr-7",
+    "type": "gen",
+    "gen": "g5Equivalent",
+    "level": 2
+   },
+   {
+    "id": "g5fr-8",
+    "type": "gen",
+    "gen": "g5Equivalent",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-math-decimals",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Decimals to thousandths",
+   "zh": "千分位小数"
+  },
+  "items": [
+   {
+    "id": "g5de-1",
+    "type": "choice",
+    "prompt": "What is seven thousandths?",
+    "options": [
+     "0.007",
+     "0.07",
+     "0.7",
+     "7000"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third place after the point.",
+     "zh": "小数点后第三位。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5de-2",
+    "type": "choice",
+    "prompt": "Which is greatest?",
+    "options": [
+     "0.5",
+     "0.45",
+     "0.405",
+     "0.054"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "0.500 is the largest.",
+     "zh": "补零比较。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5de-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 3/10 as a decimal.",
+    "accept": [
+     "0.3"
+    ],
+    "explain": {
+     "en": "Three tenths.",
+     "zh": "十分之三。"
+    },
+    "level": 1,
+    "form": "decimal"
+   },
+   {
+    "id": "g5de-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 45/100 as a decimal.",
+    "accept": [
+     "0.45"
+    ],
+    "explain": {
+     "en": "45 hundredths.",
+     "zh": "百分之四十五。"
+    },
+    "level": 2,
+    "form": "decimal"
+   },
+   {
+    "id": "g5de-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "2.5 + 1.375 = ?",
+    "accept": [
+     "3.875"
+    ],
+    "explain": {
+     "en": "Line up the points: 2.500 + 1.375.",
+     "zh": "对齐小数点。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5de-6",
+    "type": "input",
+    "mode": "number",
+    "prompt": "4 − 1.25 = ?",
+    "accept": [
+     "2.75"
+    ],
+    "explain": {
+     "en": "4.00 − 1.25.",
+     "zh": "补零再减。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5de-7",
+    "type": "gen",
+    "gen": "g5DecAdd",
+    "level": 2
+   },
+   {
+    "id": "g5de-8",
+    "type": "gen",
+    "gen": "g5DecAdd",
+    "level": 2
+   },
+   {
+    "id": "g5de-9",
+    "type": "gen",
+    "gen": "g5DecSub",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-math-patterns",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Patterns and equations",
+   "zh": "规律与方程"
+  },
+  "items": [
+   {
+    "id": "g5pa-1",
+    "type": "choice",
+    "prompt": "What comes next: 3, 7, 11, 15, …?",
+    "options": [
+     "19",
+     "18",
+     "20",
+     "17"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add 4 each time.",
+     "zh": "每次加 4。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5pa-2",
+    "type": "choice",
+    "prompt": "Which rule gives 5, 10, 15, 20?",
+    "options": [
+     "5 times the term number",
+     "term number plus 5",
+     "term number minus 5",
+     "10 times the term number"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Term 3 gives 15.",
+     "zh": "第 n 项是 5n。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5pa-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "n + 18 = 45. What is n?",
+    "accept": [
+     "27"
+    ],
+    "explain": {
+     "en": "Subtract 18.",
+     "zh": "两边减 18。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5pa-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "7 × p = 63. What is p?",
+    "accept": [
+     "9"
+    ],
+    "explain": {
+     "en": "Divide by 7.",
+     "zh": "两边除以 7。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5pa-5",
+    "type": "choice",
+    "prompt": "Mia had some cards, got 12 more and now has 30. Which equation fits?",
+    "options": [
+     "c + 12 = 30",
+     "c − 12 = 30",
+     "12 × c = 30",
+     "c + 30 = 12"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Start plus 12 equals 30.",
+     "zh": "原数加 12 等于 30。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5pa-6",
+    "type": "gen",
+    "gen": "nextTerm",
+    "level": 2
+   },
+   {
+    "id": "g5pa-7",
+    "type": "gen",
+    "gen": "g5Solve",
+    "level": 2
+   },
+   {
+    "id": "g5pa-8",
+    "type": "gen",
+    "gen": "g5Solve",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-measure",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Length, volume and capacity",
+   "zh": "长度、体积与容量"
+  },
+  "items": [
+   {
+    "id": "g5me-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many millimetres are in 1 cm?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "1 cm = 10 mm.",
+     "zh": "进率 10。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5me-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many millimetres are in 1 m?",
+    "accept": [
+     "1000"
+    ],
+    "explain": {
+     "en": "1 m = 100 cm = 1000 mm.",
+     "zh": "进率 1000。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5me-3",
+    "type": "choice",
+    "prompt": "About how thick is a dime?",
+    "options": [
+     "1 mm",
+     "1 cm",
+     "1 m",
+     "10 cm"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A dime is very thin.",
+     "zh": "硬币很薄。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5me-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many millilitres are in 2.5 L?",
+    "accept": [
+     "2500"
+    ],
+    "explain": {
+     "en": "1 L = 1000 mL.",
+     "zh": "乘 1000。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5me-5",
+    "type": "choice",
+    "prompt": "Which holds about 1 L?",
+    "options": [
+     "a large water bottle",
+     "a teaspoon",
+     "a bathtub",
+     "an eyedropper"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Think of a familiar referent.",
+     "zh": "用熟悉物品作参照。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5me-6",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A rectangular prism is 5 cm by 4 cm by 3 cm. What is its volume in cm³?",
+    "accept": [
+     "60"
+    ],
+    "explain": {
+     "en": "5 × 4 × 3.",
+     "zh": "长宽高相乘。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "box",
+     "l": 5,
+     "w": 4,
+     "h": 3,
+     "unit": "cm"
+    }
+   },
+   {
+    "id": "g5me-7",
+    "type": "choice",
+    "prompt": "Which prism has a volume of 24 cm³?",
+    "options": [
+     "2 cm by 3 cm by 4 cm",
+     "2 cm by 2 cm by 4 cm",
+     "8 cm by 8 cm by 8 cm",
+     "4 cm by 4 cm by 4 cm"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "2 × 3 × 4 = 24.",
+     "zh": "相乘得 24。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5me-8",
+    "type": "gen",
+    "gen": "g5MM",
+    "level": 2
+   },
+   {
+    "id": "g5me-9",
+    "type": "gen",
+    "gen": "g5MM",
+    "level": 2
+   },
+   {
+    "id": "g5me-10",
+    "type": "gen",
+    "gen": "boxVolume",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-rectangles",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Perimeter and area",
+   "zh": "周长与面积"
+  },
+  "items": [
+   {
+    "id": "g5re-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is the perimeter in cm?",
+    "accept": [
+     "22"
+    ],
+    "explain": {
+     "en": "7 + 4 + 7 + 4.",
+     "zh": "四边相加。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "rect",
+     "w": 7,
+     "h": 4,
+     "unit": "cm"
+    }
+   },
+   {
+    "id": "g5re-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A rectangle has perimeter 20 m and length 6 m. What is its width in m?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "Half the perimeter is 10.",
+     "zh": "半周长减长。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5re-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A rectangle has area 36 cm² and width 4 cm. What is its length in cm?",
+    "accept": [
+     "9"
+    ],
+    "explain": {
+     "en": "36 ÷ 4.",
+     "zh": "面积除以宽。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5re-4",
+    "type": "choice",
+    "prompt": "All have perimeter 16. Which has the greatest area?",
+    "options": [
+     "4 by 4",
+     "7 by 1",
+     "6 by 2",
+     "5 by 3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The square: 16 square units.",
+     "zh": "正方形面积最大。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5re-5",
+    "type": "choice",
+    "prompt": "Both have area 12. Which has the longer perimeter?",
+    "options": [
+     "12 by 1",
+     "4 by 3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "26 compared with 14.",
+     "zh": "越扁周长越长。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5re-6",
+    "type": "write",
+    "prompt": "On grid paper, draw two different rectangles with area 24 square units. Write their sizes and perimeters, and what you notice.",
+    "zh": {
+     "zh": "在方格纸上画两个面积 24 的不同长方形，写尺寸、周长和发现"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 20,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I drew two rectangles.",
+      "zh": "画了两个"
+     },
+     {
+      "en": "I compared the perimeters.",
+      "zh": "比较了周长"
+     }
+    ]
+   },
+   {
+    "id": "g5re-7",
+    "type": "gen",
+    "gen": "rectArea",
+    "level": 1
+   },
+   {
+    "id": "g5re-8",
+    "type": "gen",
+    "gen": "g5Perimeter",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-shapes",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Lines and quadrilaterals",
+   "zh": "直线与四边形"
+  },
+  "items": [
+   {
+    "id": "g5sh-1",
+    "type": "choice",
+    "prompt": "Lines that never meet and stay the same distance apart are…",
+    "options": [
+     "parallel",
+     "perpendicular",
+     "intersecting",
+     "vertical"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Think of train rails.",
+     "zh": "像铁轨。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sh-2",
+    "type": "choice",
+    "prompt": "Perpendicular lines meet at…",
+    "options": [
+     "a right angle",
+     "no point",
+     "any small angle",
+     "two points"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They form 90° angles.",
+     "zh": "成直角。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sh-3",
+    "type": "choice",
+    "prompt": "A horizontal line goes…",
+    "options": [
+     "side to side",
+     "up and down",
+     "in a circle",
+     "only diagonally"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Like the horizon.",
+     "zh": "像地平线。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sh-4",
+    "type": "choice",
+    "prompt": "Which has exactly one pair of parallel sides?",
+    "options": [
+     "a trapezoid",
+     "a rectangle",
+     "a square",
+     "a rhombus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The others have two pairs.",
+     "zh": "梯形只有一组平行边。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sh-5",
+    "type": "choice",
+    "prompt": "A quadrilateral with four equal sides but no right angles is a…",
+    "options": [
+     "rhombus",
+     "square",
+     "rectangle",
+     "triangle"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A square would need right angles.",
+     "zh": "菱形。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sh-6",
+    "type": "choice",
+    "prompt": "Which is always true of a rectangle?",
+    "options": [
+     "It has four right angles",
+     "All sides are equal",
+     "It has no parallel sides",
+     "It has five sides"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Opposite sides are equal and parallel.",
+     "zh": "四个直角。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sh-7",
+    "type": "choice",
+    "prompt": "Is a square also a parallelogram?",
+    "options": [
+     "Yes, it has two pairs of parallel sides",
+     "No, squares have no parallel sides",
+     "No, it has right angles",
+     "Only if it is small"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A square meets the definition.",
+     "zh": "正方形符合定义。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5sh-8",
+    "type": "choice",
+    "prompt": "How many edges does a cube have?",
+    "options": [
+     "12",
+     "6",
+     "8",
+     "4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "4 top, 4 bottom, 4 vertical.",
+     "zh": "12 条棱。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-transform",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Slides, flips and turns",
+   "zh": "平移、翻转与旋转"
+  },
+  "items": [
+   {
+    "id": "g5tr-1",
+    "type": "choice",
+    "prompt": "A slide is also called a…",
+    "options": [
+     "translation",
+     "reflection",
+     "rotation",
+     "dilation"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The shape moves without turning.",
+     "zh": "平移。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5tr-2",
+    "type": "choice",
+    "prompt": "A flip is also called a…",
+    "options": [
+     "reflection",
+     "translation",
+     "rotation",
+     "pattern"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It makes a mirror image.",
+     "zh": "翻转即对称。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5tr-3",
+    "type": "choice",
+    "prompt": "Which transformation moves A to B?",
+    "options": [
+     "translation",
+     "reflection",
+     "rotation",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "B faces the same way.",
+     "zh": "方向不变。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "grid",
+     "shapes": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         1,
+         4
+        ]
+       ]
+      },
+      {
+       "name": "B",
+       "points": [
+        [
+         5,
+         4
+        ],
+        [
+         7,
+         4
+        ],
+        [
+         5,
+         7
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5tr-4",
+    "type": "choice",
+    "prompt": "Which transformation moves A to B?",
+    "options": [
+     "reflection",
+     "translation",
+     "rotation of 360°",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "B is a mirror image.",
+     "zh": "镜像。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "grid",
+     "shapes": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         1,
+         4
+        ]
+       ]
+      },
+      {
+       "name": "B",
+       "points": [
+        [
+         9,
+         1
+        ],
+        [
+         7,
+         1
+        ],
+        [
+         9,
+         4
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5tr-5",
+    "type": "choice",
+    "prompt": "After a translation, a shape's size…",
+    "options": [
+     "stays the same",
+     "doubles",
+     "halves",
+     "disappears"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Only the position changes.",
+     "zh": "只改变位置。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5tr-6",
+    "type": "plot",
+    "level": 3,
+    "prompt": "Point (2, 3) slides 4 right and 2 up. Plot where it lands.",
+    "points": [
+     [
+      6,
+      5
+     ]
+    ],
+    "explain": {
+     "en": "Add 4 across and 2 up.",
+     "zh": "右 4 上 2。"
+    }
+   },
+   {
+    "id": "g5tr-7",
+    "type": "plot",
+    "level": 3,
+    "prompt": "Flip the point (3, 6) across the vertical line x = 5. Plot the image.",
+    "points": [
+     [
+      7,
+      6
+     ]
+    ],
+    "explain": {
+     "en": "It is 2 units on the other side.",
+     "zh": "到对称轴同样远。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g5-math-data",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Data and double bar graphs",
+   "zh": "数据与复式条形图"
+  },
+  "items": [
+   {
+    "id": "g5da-1",
+    "type": "choice",
+    "prompt": "You count the birds at your own feeder. This is…",
+    "options": [
+     "first-hand data",
+     "second-hand data",
+     "an opinion",
+     "a guess"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "You collected it yourself.",
+     "zh": "自己收集的是一手数据。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5da-2",
+    "type": "choice",
+    "prompt": "You use a weather table from a website. This is…",
+    "options": [
+     "second-hand data",
+     "first-hand data",
+     "a prediction",
+     "a pattern rule"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Someone else collected it.",
+     "zh": "别人收集的是二手数据。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5da-3",
+    "type": "choice",
+    "prompt": "Which class read more books in May? (Table: books read)",
+    "options": [
+     "Class B",
+     "Class A",
+     "They are equal",
+     "Cannot tell"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "B read 40 and A read 35 in May.",
+     "zh": "看 May 一列。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Class",
+       "April",
+       "May"
+      ],
+      [
+       "A",
+       28,
+       35
+      ],
+      [
+       "B",
+       31,
+       40
+      ]
+     ]
+    }
+   },
+   {
+    "id": "g5da-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Use the table. How many more books did Class A read in May than in April?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "35 − 28.",
+     "zh": "两数相减。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Class",
+       "April",
+       "May"
+      ],
+      [
+       "A",
+       28,
+       35
+      ],
+      [
+       "B",
+       31,
+       40
+      ]
+     ]
+    }
+   },
+   {
+    "id": "g5da-5",
+    "type": "choice",
+    "prompt": "A double bar graph is useful for…",
+    "options": [
+     "comparing two sets of data side by side",
+     "showing one number only",
+     "writing a story",
+     "measuring length"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Two bars per category.",
+     "zh": "每类两根条。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5da-6",
+    "type": "choice",
+    "prompt": "What must a double bar graph have to show which bar is which?",
+    "options": [
+     "a key (legend)",
+     "a poem",
+     "a protractor",
+     "a compass"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The key names the two sets.",
+     "zh": "图例。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5da-7",
+    "type": "bars",
+    "level": 1,
+    "prompt": "Build a bar graph for the table.",
+    "title": "Pets",
+    "labels": [
+     "Dog",
+     "Cat",
+     "Fish"
+    ],
+    "values": [
+     8,
+     6,
+     3
+    ],
+    "max": 10,
+    "explain": {
+     "en": "Match each number.",
+     "zh": "和表中数值一致。"
+    }
+   },
+   {
+    "id": "g5da-8",
+    "type": "write",
+    "prompt": "Ask 10 people one question (first-hand data). Then find a table from a trusted source (second-hand). Say how they differ.",
+    "zh": {
+     "zh": "问 10 人收集一手数据，再找一个可靠的二手数据表，说出区别"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I recorded my results.",
+      "zh": "记录了结果"
+     },
+     {
+      "en": "I named the source.",
+      "zh": "注明来源"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-math-chance",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Likelihood and probability",
+   "zh": "可能性"
+  },
+  "items": [
+   {
+    "id": "g5ch-1",
+    "type": "choice",
+    "prompt": "Rolling a 7 on a number cube numbered 1 to 6 is…",
+    "options": [
+     "impossible",
+     "certain",
+     "likely",
+     "equally likely"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "There is no 7.",
+     "zh": "没有 7。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ch-2",
+    "type": "choice",
+    "prompt": "The sun rising tomorrow is…",
+    "options": [
+     "certain",
+     "impossible",
+     "unlikely",
+     "a 50-50 chance"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It happens every day.",
+     "zh": "必然事件。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ch-3",
+    "type": "choice",
+    "prompt": "A bag has 9 red and 1 blue marble. Drawing red is…",
+    "options": [
+     "likely",
+     "unlikely",
+     "impossible",
+     "certain"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Most marbles are red.",
+     "zh": "红球占多数。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ch-4",
+    "type": "choice",
+    "prompt": "Heads and tails on a fair coin are…",
+    "options": [
+     "equally likely",
+     "both impossible",
+     "heads is more likely",
+     "tails is certain"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "One side each.",
+     "zh": "机会相等。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ch-5",
+    "type": "choice",
+    "prompt": "A spinner is half green, one quarter red, one quarter blue. Which is most likely?",
+    "options": [
+     "green",
+     "red",
+     "blue",
+     "all the same"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Green covers the most space.",
+     "zh": "面积最大。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ch-6",
+    "type": "choice",
+    "prompt": "You flip a coin 10 times and get 7 heads. What should you expect next?",
+    "options": [
+     "Heads or tails are still equally likely",
+     "Tails is certain",
+     "Heads is certain",
+     "The coin will stand up"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Past flips do not change a fair coin.",
+     "zh": "之前结果不影响下一次。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5ch-7",
+    "type": "write",
+    "prompt": "Predict how many heads you will get in 20 coin flips. Test it, then compare.",
+    "zh": {
+     "zh": "预测 20 次掷币几次正面，实际试验后比较"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 20,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote my prediction first.",
+      "zh": "先写预测"
+     },
+     {
+      "en": "I recorded all 20.",
+      "zh": "记录 20 次"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-math-money",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Money and budgets",
+   "zh": "金钱与预算"
+  },
+  "items": [
+   {
+    "id": "g5fn-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "You pay with a $50 bill for items costing $25, $10 and $5. How many dollars of change do you get?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "50 − 40.",
+     "zh": "先求总价。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5fn-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Something costs $637. You pay $1000. How many dollars of change?",
+    "accept": [
+     "363"
+    ],
+    "explain": {
+     "en": "1000 − 637.",
+     "zh": "总付减价格。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5fn-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "You earn $120. You spend $45 and save $30. How many dollars are left?",
+    "accept": [
+     "45"
+    ],
+    "explain": {
+     "en": "120 − 45 − 30.",
+     "zh": "依次减去。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5fn-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A bike costs $200. You have $80 and save $15 each week. How many weeks until you can buy it?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "You need $120 more; 120 ÷ 15 = 8.",
+     "zh": "先求还差多少。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5fn-5",
+    "type": "choice",
+    "prompt": "Which is a need?",
+    "options": [
+     "warm winter boots",
+     "a video game",
+     "a fourth stuffed toy",
+     "movie candy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "You need them to stay warm and safe.",
+     "zh": "必需品。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5fn-6",
+    "type": "choice",
+    "prompt": "A budget is…",
+    "options": [
+     "a plan for money coming in and going out",
+     "a type of coin",
+     "a store",
+     "a bank robbery"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It compares income and expenses.",
+     "zh": "收支计划。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5fn-7",
+    "type": "choice",
+    "prompt": "Income is $500 and expenses are $348. How much can be saved?",
+    "options": [
+     "$152",
+     "$848",
+     "$252",
+     "$142"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "500 − 348.",
+     "zh": "收入减支出。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5fn-8",
+    "type": "choice",
+    "prompt": "Which is a way to pay without cash?",
+    "options": [
+     "a debit card",
+     "a receipt",
+     "a price tag",
+     "a flyer"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It takes money from a bank account.",
+     "zh": "借记卡。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-math-coding",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+   "en": "Coding basics",
+   "zh": "编程基础"
+  },
+  "items": [
+   {
+    "id": "g5cd-1",
+    "type": "order",
+    "prompt": "Put the steps for brushing teeth in order.",
+    "tokens": [
+     "Put toothpaste on the brush",
+     "Brush your teeth",
+     "Rinse your mouth",
+     "Put the brush away"
+    ],
+    "explain": {
+     "en": "A program runs steps in order.",
+     "zh": "顺序执行。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5cd-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Start with x = 5. Then: add 3 to x. Then: add 4 to x. What is x?",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "5 + 3 + 4.",
+     "zh": "逐步执行。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5cd-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "score = 0. Repeat 4 times: add 5 to score. What is score?",
+    "accept": [
+     "20"
+    ],
+    "explain": {
+     "en": "4 × 5.",
+     "zh": "循环 4 次。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5cd-4",
+    "type": "choice",
+    "prompt": "Repeat 4 times: move forward 10, turn right 90°. What shape is drawn?",
+    "options": [
+     "a square",
+     "a triangle",
+     "a circle",
+     "a straight line"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Four equal sides and right angles.",
+     "zh": "正方形。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5cd-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "n = 7. If n > 5, subtract 2. Otherwise, add 2. What is n now?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "7 > 5 is true, so subtract.",
+     "zh": "条件判断。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5cd-6",
+    "type": "choice",
+    "prompt": "Which code repeats an action?",
+    "options": [
+     "a loop",
+     "a comment",
+     "a title",
+     "a pause forever"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Loops repeat instructions.",
+     "zh": "循环。"
+    },
+    "level": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "id": "speaking-conversation",
+  "subject": "speaking",
+  "title": {
+   "en": "Everyday conversations",
+   "zh": "口语：日常交流"
+  },
+  "items": [
+   {
+    "id": "sc-1",
+    "type": "speak",
+    "prompt": "Introduce yourself to a new classmate. Ask one question.",
+    "zh": {
+     "zh": "向新同学介绍自己并问一个问题"
+    },
+    "selfCheck": [
+     {
+      "en": "I said my name and one interest.",
+      "zh": "说了名字和兴趣"
+     },
+     {
+      "en": "I asked a question.",
+      "zh": "问了问题"
+     }
+    ],
+    "level": 1,
+    "frame": "Hi, I'm… I like… What do you…?"
+   },
+   {
+    "id": "sc-2",
+    "type": "speak",
+    "prompt": "Ask your teacher politely to explain a task again.",
+    "zh": {
+     "zh": "礼貌请老师再解释一遍任务"
+    },
+    "selfCheck": [
+     {
+      "en": "I used a polite phrase.",
+      "zh": "用了礼貌用语"
+     },
+     {
+      "en": "I said what I did not understand.",
+      "zh": "说清哪里不懂"
+     }
+    ],
+    "level": 1,
+    "frame": "Excuse me, could you please explain…?"
+   },
+   {
+    "id": "sc-3",
+    "type": "speak",
+    "prompt": "In a group, disagree politely with an idea and suggest another.",
+    "zh": {
+     "zh": "小组里礼貌地提出不同意见"
+    },
+    "selfCheck": [
+     {
+      "en": "I stayed respectful.",
+      "zh": "态度尊重"
+     },
+     {
+      "en": "I gave another idea.",
+      "zh": "给了替代方案"
+     }
+    ],
+    "level": 2,
+    "frame": "I see your point, but what if…?"
+   },
+   {
+    "id": "sc-4",
+    "type": "speak",
+    "prompt": "Invite a friend to do something this weekend. Say when and where.",
+    "zh": {
+     "zh": "邀请朋友周末活动，说清时间地点"
+    },
+    "selfCheck": [
+     {
+      "en": "I said when.",
+      "zh": "说了时间"
+     },
+     {
+      "en": "I said where.",
+      "zh": "说了地点"
+     }
+    ],
+    "level": 1,
+    "frame": "Would you like to… on… at…?"
+   },
+   {
+    "id": "sc-5",
+    "type": "speak",
+    "prompt": "Practise with a family member: take turns telling about your day. Ask two follow-up questions.",
+    "zh": {
+     "zh": "和家人轮流讲一天，追问两个问题"
+    },
+    "selfCheck": [
+     {
+      "en": "I listened without interrupting.",
+      "zh": "没有打断"
+     },
+     {
+      "en": "I asked two follow-up questions.",
+      "zh": "追问了两个问题"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "speaking-presenting",
+  "subject": "speaking",
+  "title": {
+   "en": "Presenting and storytelling",
+   "zh": "口语：演讲与讲故事"
+  },
+  "items": [
+   {
+    "id": "sp-1",
+    "type": "speak",
+    "prompt": "Talk for one minute about a place that matters to you.",
+    "zh": {
+     "zh": "用一分钟介绍对你重要的地方"
+    },
+    "selfCheck": [
+     {
+      "en": "I said where it is.",
+      "zh": "说了在哪"
+     },
+     {
+      "en": "I gave details about what I see or hear.",
+      "zh": "有看到听到的细节"
+     },
+     {
+      "en": "I said why it matters.",
+      "zh": "说了为什么重要"
+     }
+    ],
+    "level": 2,
+    "frame": "A place that matters to me is…"
+   },
+   {
+    "id": "sp-2",
+    "type": "speak",
+    "prompt": "Give a short report on an animal. Include three facts and your source.",
+    "zh": {
+     "zh": "简短介绍一种动物：三个事实和来源"
+    },
+    "selfCheck": [
+     {
+      "en": "I gave three facts.",
+      "zh": "三个事实"
+     },
+     {
+      "en": "I named my source.",
+      "zh": "说了来源"
+     },
+     {
+      "en": "I spoke clearly and not too fast.",
+      "zh": "清晰、不过快"
+     }
+    ],
+    "level": 3
+   },
+   {
+    "id": "sp-3",
+    "type": "speak",
+    "prompt": "Retell a story you know with a beginning, middle and end.",
+    "zh": {
+     "zh": "按开头中间结尾复述一个故事"
+    },
+    "selfCheck": [
+     {
+      "en": "I told it in order.",
+      "zh": "按顺序"
+     },
+     {
+      "en": "I used my voice to show feelings.",
+      "zh": "用语气表现情绪"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "sp-4",
+    "type": "speak",
+    "prompt": "Act out both parts: a lost student and someone giving directions.",
+    "zh": {
+     "zh": "分饰两角：迷路学生和指路人"
+    },
+    "selfCheck": [
+     {
+      "en": "I used direction words.",
+      "zh": "用了方位词"
+     },
+     {
+      "en": "I changed my voice for each part.",
+      "zh": "两个角色声音不同"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "sp-5",
+    "type": "speak",
+    "prompt": "After recording, listen to yourself. Say one thing you did well and one goal.",
+    "zh": {
+     "zh": "听自己的录音，说一个优点和一个目标"
+    },
+    "selfCheck": [
+     {
+      "en": "I named one strength.",
+      "zh": "说了优点"
+     },
+     {
+      "en": "I set one goal.",
+      "zh": "定了目标"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ }
+]

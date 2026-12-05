@@ -1,0 +1,291 @@
+[
+ {
+  "id": "g5-writing-narrative",
+  "grade": 5,
+  "subject": "writing",
+  "title": {
+   "en": "Telling a story",
+   "zh": "记叙文"
+  },
+  "items": [
+   {
+    "id": "g5wn-1",
+    "type": "choice",
+    "prompt": "A good story beginning usually…",
+    "options": [
+     "introduces who and where",
+     "tells the ending first only",
+     "lists spelling words",
+     "has no characters"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Readers need to know who and where.",
+     "zh": "交代人物地点。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5wn-2",
+    "type": "choice",
+    "prompt": "Which transition shows time?",
+    "options": [
+     "Later that day",
+     "For example",
+     "In my opinion",
+     "Because"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It moves the story forward in time.",
+     "zh": "时间过渡。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5wn-3",
+    "type": "order",
+    "prompt": "Put the story parts in order.",
+    "tokens": [
+     "beginning",
+     "problem",
+     "solution",
+     "ending"
+    ],
+    "explain": {
+     "en": "Stories usually follow this shape.",
+     "zh": "故事结构。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5wn-4",
+    "type": "write",
+    "prompt": "Write a story in three paragraphs about finding something unexpected.",
+    "zh": {
+     "zh": "三段故事：发现意想不到的东西"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 80,
+     "minSentences": 6
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote three paragraphs.",
+      "zh": "三段"
+     },
+     {
+      "en": "There is a problem and a solution.",
+      "zh": "有问题和解决"
+     },
+     {
+      "en": "I used time words.",
+      "zh": "用时间词"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-writing-explain",
+  "grade": 5,
+  "subject": "writing",
+  "title": {
+   "en": "Explaining",
+   "zh": "说明文"
+  },
+  "items": [
+   {
+    "id": "g5we-1",
+    "type": "choice",
+    "prompt": "Expository writing mainly…",
+    "options": [
+     "explains facts or how something works",
+     "tells a made-up adventure",
+     "sells a toy",
+     "is only a poem"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Its purpose is to inform.",
+     "zh": "目的在说明。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5we-2",
+    "type": "choice",
+    "prompt": "Which is the best topic sentence about beavers?",
+    "options": [
+     "Beavers change the places where they live.",
+     "I like things.",
+     "The end.",
+     "Beavers, because."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It states a clear main idea.",
+     "zh": "主题句清楚。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5we-3",
+    "type": "choice",
+    "prompt": "Which transition adds an example?",
+    "options": [
+     "For example",
+     "However",
+     "Finally",
+     "Yesterday"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It introduces an example.",
+     "zh": "举例。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5we-4",
+    "type": "write",
+    "prompt": "Explain how to take care of something (a plant, pet or bike) in two or more paragraphs.",
+    "zh": {
+     "zh": "两段以上说明如何照料某物"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 70,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "I have a topic sentence.",
+      "zh": "有主题句"
+     },
+     {
+      "en": "I used first, next, also.",
+      "zh": "用了过渡词"
+     },
+     {
+      "en": "My facts are clear.",
+      "zh": "事实清楚"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-writing-persuade",
+  "grade": 5,
+  "subject": "writing",
+  "title": {
+   "en": "Giving an opinion",
+   "zh": "议论文"
+  },
+  "items": [
+   {
+    "id": "g5wp-1",
+    "type": "choice",
+    "prompt": "Which is an opinion?",
+    "options": [
+     "Winter is the best season.",
+     "Water freezes at 0°C.",
+     "A week has seven days.",
+     "Canada has provinces."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "People can disagree.",
+     "zh": "可有不同意见。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5wp-2",
+    "type": "choice",
+    "prompt": "Which reason is strongest for a longer library time?",
+    "options": [
+     "Students would have time to choose and read books",
+     "Library is a long word",
+     "I said so",
+     "Chairs are brown"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It connects to the goal.",
+     "zh": "理由和主张相关。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5wp-3",
+    "type": "choice",
+    "prompt": "A good ending of an opinion piece…",
+    "options": [
+     "restates your opinion",
+     "starts a new unrelated topic",
+     "apologizes",
+     "lists numbers"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It reminds readers of your view.",
+     "zh": "重申观点。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5wp-4",
+    "type": "write",
+    "prompt": "Should students have a class pet? Write your opinion with two reasons and an ending.",
+    "zh": {
+     "zh": "班级该不该养宠物？观点、两个理由和结尾"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 70,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "I stated my opinion.",
+      "zh": "表明观点"
+     },
+     {
+      "en": "I gave two reasons.",
+      "zh": "两个理由"
+     },
+     {
+      "en": "I wrote an ending.",
+      "zh": "有结尾"
+     }
+    ]
+   },
+   {
+    "id": "g5wp-5",
+    "type": "write",
+    "prompt": "Look back at your writing. Name one strength and one goal, and revise one sentence.",
+    "zh": {
+     "zh": "回看作品：一个优点、一个目标，并改一句"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I named a strength.",
+      "zh": "优点"
+     },
+     {
+      "en": "I rewrote one sentence.",
+      "zh": "改了一句"
+     }
+    ]
+   }
+  ]
+ }
+]

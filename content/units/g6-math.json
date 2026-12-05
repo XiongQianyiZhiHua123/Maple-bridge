@@ -1,0 +1,2993 @@
+[
+ {
+  "id": "math-placevalue",
+  "subject": "math",
+  "title": {
+   "en": "Place value: large and small",
+   "zh": "位值：大数与小数"
+  },
+  "items": [
+   {
+    "id": "mpv-1",
+    "type": "choice",
+    "prompt": "In 4,582,000, what is the value of the 5?",
+    "options": [
+     "500,000",
+     "5,000",
+     "50,000",
+     "5,000,000"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The 5 is in the hundred thousands place.",
+     "zh": "5 在十万位。"
+    },
+    "level": 1
+   },
+   {
+    "id": "mpv-2",
+    "type": "choice",
+    "prompt": "Which number is three million forty thousand?",
+    "options": [
+     "3,040,000",
+     "3,400,000",
+     "3,004,000",
+     "340,000"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Millions, then thousands, then ones.",
+     "zh": "按百万、千、个分组读。"
+    },
+    "level": 1
+   },
+   {
+    "id": "mpv-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write two million five hundred six thousand as a number.",
+    "accept": [
+     "2506000"
+    ],
+    "explain": {
+     "en": "2,000,000 + 506,000.",
+     "zh": "200 万加 50 万 6 千。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mpv-4",
+    "type": "choice",
+    "prompt": "Which is the greatest?",
+    "options": [
+     "1,203,000",
+     "1,023,000",
+     "999,999",
+     "1,200,300"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Compare from the largest place.",
+     "zh": "从最高位开始比。"
+    },
+    "level": 1
+   },
+   {
+    "id": "mpv-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Round 7,486,210 to the nearest million.",
+    "accept": [
+     "7000000"
+    ],
+    "explain": {
+     "en": "The hundred thousands digit is 4, so round down.",
+     "zh": "十万位是 4，舍去。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mpv-6",
+    "type": "choice",
+    "prompt": "In 0.4073, which digit is in the ten-thousandths place?",
+    "options": [
+     "3",
+     "4",
+     "0",
+     "7"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is the fourth place after the point.",
+     "zh": "小数点后第四位是万分位。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mpv-7",
+    "type": "choice",
+    "prompt": "Which is the smallest?",
+    "options": [
+     "0.0009",
+     "0.001",
+     "0.01",
+     "0.09"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "0.0009 is less than 0.0010.",
+     "zh": "补零比较。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mpv-8",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write four ten-thousandths as a decimal.",
+    "accept": [
+     "0.0004"
+    ],
+    "explain": {
+     "en": "Four places after the point.",
+     "zh": "小数点后四位。"
+    },
+    "level": 2,
+    "form": "decimal"
+   },
+   {
+    "id": "mpv-9",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A city has 1,250,000 people. Another has 875,000. How many more people live in the first city?",
+    "accept": [
+     "375000"
+    ],
+    "explain": {
+     "en": "1,250,000 − 875,000.",
+     "zh": "两数相减。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mpg-1",
+    "type": "gen",
+    "gen": "placeValue",
+    "level": 1
+   },
+   {
+    "id": "mpg-2",
+    "type": "gen",
+    "gen": "placeValue",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "math-factors",
+  "subject": "math",
+  "title": {
+   "en": "Factors and multiples",
+   "zh": "因数与倍数"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which number is prime?",
+    "options": [
+     "13",
+     "9",
+     "15",
+     "21"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A prime number has exactly two factors: 1 and itself.",
+     "zh": "质数只有 1 和它本身两个因数。"
+    },
+    "zh": {
+     "zh": "哪个是质数？"
+    },
+    "id": "mfm-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which list shows all the factors of 12?",
+    "options": [
+     "1, 2, 3, 4, 6, 12",
+     "2, 3, 4, 6",
+     "1, 2, 6, 12",
+     "12, 24, 36"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Factors divide 12 with nothing left over.",
+     "zh": "因数能整除 12。"
+    },
+    "id": "mfm-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which number is a multiple of both 4 and 6?",
+    "options": [
+     "24",
+     "10",
+     "16",
+     "18"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "24 ÷ 4 = 6 and 24 ÷ 6 = 4.",
+     "zh": "24 同时能被 4 和 6 整除。"
+    },
+    "id": "mfm-3",
+    "level": 1
+   },
+   {
+    "id": "mfm-4",
+    "type": "gen",
+    "gen": "gcf",
+    "level": 2
+   },
+   {
+    "id": "mfm-5",
+    "type": "gen",
+    "gen": "lcm",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the prime factorization of 20?",
+    "options": [
+     "2 × 2 × 5",
+     "4 × 5",
+     "2 × 10",
+     "1 × 20"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Every factor must be prime.",
+     "zh": "每个因数都必须是质数。"
+    },
+    "zh": {
+     "zh": "20 的质因数分解"
+    },
+    "id": "mfm-6",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many factors does 16 have?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "The factors are 1, 2, 4, 8, 16.",
+     "zh": "因数是 1, 2, 4, 8, 16。"
+    },
+    "zh": {
+     "zh": "16 有几个因数？"
+    },
+    "id": "mfm-7",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Buses leave every 12 minutes and trains every 8 minutes. Both leave now. In how many minutes will they leave together again?",
+    "accept": [
+     "24"
+    ],
+    "explain": {
+     "en": "Find the least common multiple of 12 and 8.",
+     "zh": "求 12 和 8 的最小公倍数。"
+    },
+    "zh": {
+     "zh": "every 12 minutes = 每 12 分钟"
+    },
+    "id": "mfm-8",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "math-integers",
+  "subject": "math",
+  "title": {
+   "en": "Integers and order of operations",
+   "zh": "整数与运算顺序"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which integer is the smallest?",
+    "options": [
+     "-9",
+     "-2",
+     "0",
+     "5"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Numbers farther left on a number line are smaller.",
+     "zh": "数轴上越靠左越小。"
+    },
+    "zh": {
+     "zh": "哪个最小？"
+    },
+    "id": "mio-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "What integer shows 5 metres below sea level?",
+    "options": [
+     "-5",
+     "5",
+     "0",
+     "-50"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Below sea level is negative.",
+     "zh": "海平面以下用负数。"
+    },
+    "id": "mio-2",
+    "level": 1
+   },
+   {
+    "id": "mio-3",
+    "type": "gen",
+    "gen": "integerAdd",
+    "level": 2
+   },
+   {
+    "id": "mio-4",
+    "type": "gen",
+    "gen": "orderOps",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "(8 + 4) × 3 = ?",
+    "accept": [
+     "36"
+    ],
+    "explain": {
+     "en": "Brackets first.",
+     "zh": "先算括号。"
+    },
+    "id": "mio-5",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "30 − 12 ÷ 4 = ?",
+    "accept": [
+     "27"
+    ],
+    "explain": {
+     "en": "Divide before you subtract.",
+     "zh": "先除后减。"
+    },
+    "id": "mio-6",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is the opposite of -7?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "Opposites are the same distance from zero.",
+     "zh": "相反数到 0 的距离相同。"
+    },
+    "zh": {
+     "zh": "-7 的相反数"
+    },
+    "id": "mio-7",
+    "level": 2
+   },
+   {
+    "type": "order",
+    "prompt": "Order from least to greatest.",
+    "tokens": [
+     "-8",
+     "-3",
+     "0",
+     "4",
+     "6"
+    ],
+    "explain": {
+     "en": "Negative numbers come before zero.",
+     "zh": "负数小于 0。"
+    },
+    "id": "mio-8",
+    "level": 2
+   },
+   {
+    "id": "miox-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "5 × (12 − 7) + 18 ÷ 3 = ?",
+    "accept": [
+     "31"
+    ],
+    "explain": {
+     "en": "Brackets, then × and ÷, then +.",
+     "zh": "括号、乘除、加减。"
+    },
+    "level": 3
+   },
+   {
+    "id": "miox-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A theatre has 12 rows of 15 seats. 47 seats are empty. How many seats are full?",
+    "accept": [
+     "133"
+    ],
+    "explain": {
+     "en": "12 × 15 = 180, and 180 − 47 = 133.",
+     "zh": "先乘后减。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mig-1",
+    "type": "gen",
+    "gen": "integerCompare",
+    "level": 2
+   },
+   {
+    "id": "mig-2",
+    "type": "gen",
+    "gen": "integerCompare",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "math-fractions",
+  "subject": "math",
+  "title": {
+   "en": "Fractions",
+   "zh": "分数"
+  },
+  "items": [
+   {
+    "id": "mf-equiv-1",
+    "type": "choice",
+    "prompt": "Which fraction is equivalent to 2/3?",
+    "options": [
+     "4/9",
+     "6/9",
+     "3/2",
+     "2/6"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Multiply the top and bottom by 3: 2/3 = 6/9.",
+     "zh": "分子分母同乘 3：2/3 = 6/9。"
+    },
+    "zh": {
+     "zh": "哪个分数和 2/3 相等？"
+    },
+    "level": 1
+   },
+   {
+    "id": "mf-gen-simplify",
+    "type": "gen",
+    "gen": "fractionSimplify",
+    "level": 2
+   },
+   {
+    "id": "mf-compare-1",
+    "type": "choice",
+    "prompt": "Which is greater: 3/5 or 5/8?",
+    "options": [
+     "3/5",
+     "5/8",
+     "They are equal"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Use the same denominator: 3/5 = 24/40 and 5/8 = 25/40.",
+     "zh": "通分：3/5 = 24/40，5/8 = 25/40。"
+    },
+    "zh": {
+     "zh": "哪个更大？"
+    },
+    "level": 1
+   },
+   {
+    "id": "mf-mixed-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 11/4 as a mixed number.",
+    "accept": [
+     "2 3/4"
+    ],
+    "explain": {
+     "zh": "11 ÷ 4 = 2 余 3，所以是 2 3/4。",
+     "en": "11 ÷ 4 = 2 remainder 3, so it is 2 3/4. Leave a space between the whole number and the fraction."
+    },
+    "form": "simplest",
+    "zh": {
+     "zh": "写成带分数（整数和分数之间空一格）。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mf-improper-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 3 2/5 as an improper fraction.",
+    "accept": [
+     "17/5"
+    ],
+    "explain": {
+     "zh": "3 × 5 + 2 = 17。",
+     "en": "3 × 5 + 2 = 17, so it is 17/5."
+    },
+    "form": "fraction",
+    "zh": {
+     "zh": "写成假分数。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mf-gen-add",
+    "type": "gen",
+    "gen": "fractionAddUnlike",
+    "level": 3
+   },
+   {
+    "id": "mf-word-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Maya ate 1/4 of a pizza. Her brother ate 3/8 of the same pizza. What fraction did they eat altogether?",
+    "accept": [
+     "5/8"
+    ],
+    "explain": {
+     "zh": "1/4 = 2/8，2/8 + 3/8 = 5/8。",
+     "en": "1/4 = 2/8, and 2/8 + 3/8 = 5/8."
+    },
+    "form": "fraction",
+    "zh": {
+     "zh": "altogether = 一共"
+    },
+    "level": 3
+   },
+   {
+    "id": "mf-word-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A ribbon is 5/6 m long. Sam cuts off 1/3 m. How many metres are left? Use simplest form.",
+    "accept": [
+     "1/2"
+    ],
+    "explain": {
+     "zh": "1/3 = 2/6，5/6 − 2/6 = 3/6 = 1/2。",
+     "en": "1/3 = 2/6, and 5/6 − 2/6 = 3/6 = 1/2."
+    },
+    "form": "simplest",
+    "zh": {
+     "zh": "cut off = 剪掉；left = 剩下"
+    },
+    "level": 2
+   },
+   {
+    "id": "mf-of-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "There are 24 students. 3/4 of them take the bus. How many students take the bus?",
+    "accept": [
+     "18"
+    ],
+    "explain": {
+     "zh": "24 ÷ 4 = 6，6 × 3 = 18。",
+     "en": "24 ÷ 4 = 6, and 6 × 3 = 18."
+    },
+    "zh": {
+     "zh": "take the bus = 坐校车"
+    },
+    "level": 2
+   },
+   {
+    "id": "mf-order-1",
+    "type": "choice",
+    "prompt": "Which list is in order from least to greatest?",
+    "options": [
+     "1/2, 1/3, 3/4",
+     "1/3, 1/2, 3/4",
+     "3/4, 1/2, 1/3"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "1/3 < 1/2 < 3/4.",
+     "zh": "1/3 < 1/2 < 3/4。"
+    },
+    "zh": {
+     "zh": "从小到大排列"
+    },
+    "level": 1
+   },
+   {
+    "id": "mfg-1",
+    "type": "gen",
+    "gen": "improper",
+    "level": 2
+   },
+   {
+    "id": "mfg-2",
+    "type": "gen",
+    "gen": "improper",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "math-decimals",
+  "subject": "math",
+  "title": {
+   "en": "Decimals",
+   "zh": "小数"
+  },
+  "items": [
+   {
+    "id": "md-place-1",
+    "type": "choice",
+    "prompt": "In 47.305, what is the value of the digit 3?",
+    "options": [
+     "3 ones",
+     "3 tenths",
+     "3 hundredths",
+     "3 thousandths"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The first place after the decimal point is tenths.",
+     "zh": "小数点后第一位是 tenths（十分位）。"
+    },
+    "zh": {
+     "zh": "数字 3 表示多少？"
+    },
+    "level": 1
+   },
+   {
+    "id": "md-compare-1",
+    "type": "choice",
+    "prompt": "Which number is the greatest?",
+    "options": [
+     "0.8",
+     "0.75",
+     "0.089",
+     "0.708"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add zeros to compare: 0.800 is the greatest.",
+     "zh": "补零比较：0.800 最大。"
+    },
+    "zh": {
+     "zh": "哪个数最大？"
+    },
+    "level": 1
+   },
+   {
+    "id": "md-convert-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 3/4 as a decimal.",
+    "accept": [
+     "0.75"
+    ],
+    "explain": {
+     "zh": "3 ÷ 4 = 0.75。",
+     "en": "3 ÷ 4 = 0.75."
+    },
+    "form": "decimal",
+    "zh": {
+     "zh": "写成小数"
+    },
+    "level": 2
+   },
+   {
+    "id": "md-convert-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 0.6 as a fraction in simplest form.",
+    "accept": [
+     "3/5"
+    ],
+    "explain": {
+     "zh": "0.6 = 6/10 = 3/5。",
+     "en": "0.6 = 6/10 = 3/5."
+    },
+    "form": "simplest",
+    "zh": {
+     "zh": "写成最简分数"
+    },
+    "level": 2
+   },
+   {
+    "id": "md-gen-addsub",
+    "type": "gen",
+    "gen": "decimalAddSub",
+    "level": 2
+   },
+   {
+    "id": "md-gen-times",
+    "type": "gen",
+    "gen": "decimalTimesWhole",
+    "level": 2
+   },
+   {
+    "id": "md-round-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Round 6.478 to the nearest hundredth.",
+    "accept": [
+     "6.48"
+    ],
+    "explain": {
+     "zh": "看千分位 8，百分位进一。",
+     "en": "The thousandths digit is 8, so round the hundredths up."
+    },
+    "zh": {
+     "zh": "四舍五入到百分位"
+    },
+    "level": 2
+   },
+   {
+    "id": "md-word-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A notebook costs $2.35. How much do 4 notebooks cost, in dollars?",
+    "accept": [
+     "9.4"
+    ],
+    "explain": {
+     "zh": "2.35 × 4 = 9.40。",
+     "en": "2.35 × 4 = 9.40."
+    },
+    "zh": {
+     "zh": "costs = 价格是"
+    },
+    "level": 2
+   },
+   {
+    "id": "md-word-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Leo has $20.00. He buys a book for $12.75. How many dollars does he have left?",
+    "accept": [
+     "7.25"
+    ],
+    "explain": {
+     "zh": "20.00 − 12.75 = 7.25。",
+     "en": "20.00 − 12.75 = 7.25."
+    },
+    "zh": {
+     "zh": "left = 剩下"
+    },
+    "level": 2
+   },
+   {
+    "id": "md-pow-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "3.07 × 100 = ?",
+    "accept": [
+     "307"
+    ],
+    "explain": {
+     "zh": "乘 100，小数点向右移两位。",
+     "en": "To multiply by 100, move the digits two places to the left (the point appears to move two places right)."
+    },
+    "level": 2
+   },
+   {
+    "id": "mdx-1",
+    "type": "gen",
+    "gen": "decimalDivide",
+    "level": 2
+   },
+   {
+    "id": "mdx-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A 7.5 m rope is cut into 5 equal pieces. How long is each piece, in metres?",
+    "accept": [
+     "1.5"
+    ],
+    "explain": {
+     "en": "7.5 ÷ 5 = 1.5.",
+     "zh": "平均分用除法。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mdx-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Three friends share a $14.40 bill equally. They each also pay a $0.75 tip. How much does each pay, in dollars?",
+    "accept": [
+     "5.55"
+    ],
+    "explain": {
+     "en": "14.40 ÷ 3 = 4.80, then add 0.75.",
+     "zh": "先均分再加小费。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mmg-1",
+    "type": "gen",
+    "gen": "decimalDivideMoney",
+    "level": 2
+   },
+   {
+    "id": "mmg-2",
+    "type": "gen",
+    "gen": "decimalDivideMoney",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "math-percents",
+  "subject": "math",
+  "title": {
+   "en": "Percents",
+   "zh": "百分数"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does 45% mean?",
+    "options": [
+     "45 out of 100",
+     "45 out of 10",
+     "4.5 out of 100",
+     "100 out of 45"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Percent means out of 100.",
+     "zh": "百分数表示每 100 份中的几份。"
+    },
+    "id": "mpc-1",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 0.07 as a percent.",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "Multiply by 100.",
+     "zh": "乘 100。"
+    },
+    "id": "mpc-2",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 2/5 as a percent.",
+    "accept": [
+     "40"
+    ],
+    "explain": {
+     "en": "2/5 = 40/100.",
+     "zh": "2/5 = 40/100。"
+    },
+    "id": "mpc-3",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Write 85% as a decimal.",
+    "accept": [
+     "0.85"
+    ],
+    "explain": {
+     "en": "Divide by 100.",
+     "zh": "除以 100。"
+    },
+    "form": "decimal",
+    "id": "mpc-4",
+    "level": 2
+   },
+   {
+    "id": "mpc-5",
+    "type": "gen",
+    "gen": "percentOf",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "You got 18 out of 24 questions right. What percent is that?",
+    "accept": [
+     "75"
+    ],
+    "explain": {
+     "en": "18/24 = 3/4 = 75%.",
+     "zh": "18/24 = 3/4 = 75%。"
+    },
+    "zh": {
+     "zh": "做对了 24 题中的 18 题"
+    },
+    "id": "mpc-6",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A $40 jacket is 25% off. What is the sale price in dollars?",
+    "accept": [
+     "30"
+    ],
+    "explain": {
+     "en": "25% of 40 is 10, and 40 − 10 = 30.",
+     "zh": "优惠 10 元，现价 30。"
+    },
+    "zh": {
+     "zh": "25% off = 打七五折"
+    },
+    "id": "mpc-7",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the greatest?",
+    "options": [
+     "0.6",
+     "55%",
+     "1/2",
+     "0.06"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "0.6 = 60%.",
+     "zh": "0.6 = 60%。"
+    },
+    "id": "mpc-8",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "id": "math-ratios",
+  "subject": "math",
+  "title": {
+   "en": "Ratios and rates",
+   "zh": "比与单位率"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "There are 3 cats and 5 dogs. What is the ratio of cats to dogs?",
+    "options": [
+     "3:5",
+     "5:3",
+     "3:8",
+     "8:3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Keep the order in the question.",
+     "zh": "顺序要和题目一致。"
+    },
+    "zh": {
+     "zh": "猫和狗的比"
+    },
+    "id": "mrt-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "There are 3 cats and 5 dogs. What is the ratio of cats to all the animals?",
+    "options": [
+     "3:8",
+     "3:5",
+     "5:8",
+     "8:3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "All the animals: 3 + 5 = 8.",
+     "zh": "总数是 8。"
+    },
+    "id": "mrt-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which ratio is equivalent to 2:3?",
+    "options": [
+     "8:12",
+     "3:2",
+     "4:9",
+     "12:8"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Multiply both parts by 4.",
+     "zh": "两项同乘 4。"
+    },
+    "id": "mrt-3",
+    "level": 1
+   },
+   {
+    "id": "mrt-4",
+    "type": "gen",
+    "gen": "ratioMissing",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "6 apples cost $3.00. How much does 1 apple cost, in dollars?",
+    "accept": [
+     "0.5"
+    ],
+    "explain": {
+     "en": "3.00 ÷ 6 = 0.50.",
+     "zh": "单价 = 总价 ÷ 数量。"
+    },
+    "id": "mrt-5",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A car travels 240 km in 3 hours. What is its speed in km per hour?",
+    "accept": [
+     "80"
+    ],
+    "explain": {
+     "en": "240 ÷ 3 = 80.",
+     "zh": "速度 = 路程 ÷ 时间。"
+    },
+    "id": "mrt-6",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A recipe uses 2 cups of rice for 5 people. How many cups are needed for 20 people?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "20 is 4 times 5, so use 4 × 2 cups.",
+     "zh": "人数是 4 倍，米也是 4 倍。"
+    },
+    "zh": {
+     "zh": "recipe = 食谱"
+    },
+    "id": "mrt-7",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the better buy?",
+    "options": [
+     "12 pencils for $2.40",
+     "5 pencils for $1.25",
+     "4 pencils for $1.20",
+     "10 pencils for $2.50"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Compare the price of one pencil: $0.20 is the lowest.",
+     "zh": "比较单价。"
+    },
+    "zh": {
+     "zh": "哪个更划算？"
+    },
+    "id": "mrt-8",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "id": "math-algebra",
+  "subject": "math",
+  "title": {
+   "en": "Patterns and algebra",
+   "zh": "规律与代数"
+  },
+  "items": [
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "What comes next? 5, 9, 13, 17, …",
+    "accept": [
+     "21"
+    ],
+    "explain": {
+     "en": "The rule is add 4.",
+     "zh": "每次加 4。"
+    },
+    "id": "mal-1",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "What comes next? 2, 6, 18, 54, …",
+    "accept": [
+     "162"
+    ],
+    "explain": {
+     "en": "The rule is multiply by 3.",
+     "zh": "每次乘 3。"
+    },
+    "id": "mal-2",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which expression means “7 more than a number n”?",
+    "options": [
+     "n + 7",
+     "7n",
+     "n − 7",
+     "7 − n"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“More than” means add.",
+     "zh": "more than 表示加。"
+    },
+    "id": "mal-3",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which expression means “3 times a number, minus 2”?",
+    "options": [
+     "3n − 2",
+     "3(n − 2)",
+     "2 − 3n",
+     "n + 3 − 2"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Multiply first, then subtract.",
+     "zh": "先乘后减。"
+    },
+    "id": "mal-4",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "If n = 6, what is 4n + 5?",
+    "accept": [
+     "29"
+    ],
+    "explain": {
+     "en": "4 × 6 + 5 = 29.",
+     "zh": "代入 n = 6。"
+    },
+    "id": "mal-5",
+    "level": 2
+   },
+   {
+    "id": "mal-6",
+    "type": "gen",
+    "gen": "solveAdd",
+    "level": 1
+   },
+   {
+    "id": "mal-7",
+    "type": "gen",
+    "gen": "solveTimes",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "A table shows x: 1, 2, 3 and y: 5, 10, 15. Which rule works?",
+    "options": [
+     "y = 5x",
+     "y = x + 4",
+     "y = x + 5",
+     "y = 2x + 3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Each y is 5 times x.",
+     "zh": "每个 y 都是 x 的 5 倍。"
+    },
+    "id": "mal-8",
+    "level": 1
+   },
+   {
+    "id": "malx-1",
+    "type": "choice",
+    "prompt": "Look at the table. Which expression gives y?",
+    "options": [
+     "3x + 1",
+     "x + 3",
+     "4x",
+     "3x − 1"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Check: when x = 2, 3 × 2 + 1 = 7.",
+     "zh": "代入每一组检验。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "x",
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       "y",
+       4,
+       7,
+       10,
+       13
+      ]
+     ]
+    }
+   },
+   {
+    "id": "malx-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Use the table. What is y when x = 10?",
+    "accept": [
+     "50"
+    ],
+    "explain": {
+     "en": "y = 5x.",
+     "zh": "y 是 x 的 5 倍。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "x",
+       1,
+       2,
+       3,
+       10
+      ],
+      [
+       "y",
+       5,
+       10,
+       15,
+       "?"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "malx-3",
+    "type": "choice",
+    "prompt": "The graph shows money saved. What is the pattern?",
+    "options": [
+     "It goes up $5 each week",
+     "It goes up $10 each week",
+     "It stays the same",
+     "It goes down $5 each week"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Each point is 5 higher than the last.",
+     "zh": "每周多 5 元。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "line",
+     "title": "Savings ($)",
+     "labels": [
+      "Wk 1",
+      "Wk 2",
+      "Wk 3",
+      "Wk 4"
+     ],
+     "values": [
+      5,
+      10,
+      15,
+      20
+     ]
+    }
+   },
+   {
+    "id": "malx-4",
+    "type": "choice",
+    "prompt": "The scale is balanced: x + 4 = 9. Which also stays balanced?",
+    "options": [
+     "x + 4 − 4 = 9 − 4",
+     "x + 4 − 4 = 9",
+     "x = 9 + 4",
+     "x + 4 + 1 = 9"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Do the same thing to both sides.",
+     "zh": "等式两边做同样的运算。"
+    },
+    "level": 2
+   },
+   {
+    "id": "malx-5",
+    "type": "choice",
+    "prompt": "If a + b = 12, which must also be true?",
+    "options": [
+     "2a + 2b = 24",
+     "2a + b = 24",
+     "a + b + 1 = 12",
+     "a = 12 + b"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Both sides were doubled.",
+     "zh": "两边同时乘 2。"
+    },
+    "level": 3
+   },
+   {
+    "id": "malx-6",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Sam has $8 and saves $6 each week. After how many weeks will he have $50?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "8 + 6w = 50, so 6w = 42.",
+     "zh": "列方程 8 + 6w = 50。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mng-1",
+    "type": "gen",
+    "gen": "nextTerm",
+    "level": 2
+   },
+   {
+    "id": "mng-2",
+    "type": "gen",
+    "gen": "nextTerm",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "math-geometry",
+  "subject": "math",
+  "title": {
+   "en": "Angles and shapes",
+   "zh": "角与图形"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "An angle of 120° is…",
+    "options": [
+     "obtuse",
+     "acute",
+     "right",
+     "straight"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Obtuse angles are between 90° and 180°.",
+     "zh": "钝角在 90° 到 180° 之间。"
+    },
+    "id": "mgm-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "A triangle with all three sides equal is…",
+    "options": [
+     "equilateral",
+     "isosceles only",
+     "scalene",
+     "right"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Equilateral means equal sides.",
+     "zh": "等边三角形。"
+    },
+    "id": "mgm-2",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Two angles of a triangle are 50° and 60°. What is the third angle in degrees?",
+    "accept": [
+     "70"
+    ],
+    "explain": {
+     "en": "The angles of a triangle add to 180°.",
+     "zh": "三角形内角和 180°。"
+    },
+    "id": "mgm-3",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Two angles make a straight line. One is 135°. What is the other, in degrees?",
+    "accept": [
+     "45"
+    ],
+    "explain": {
+     "en": "A straight angle is 180°.",
+     "zh": "平角 180°。"
+    },
+    "id": "mgm-4",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Three angles of a quadrilateral are 90°, 90° and 100°. What is the fourth, in degrees?",
+    "accept": [
+     "80"
+    ],
+    "explain": {
+     "en": "The angles add to 360°.",
+     "zh": "四边形内角和 360°。"
+    },
+    "zh": {
+     "zh": "quadrilateral = 四边形"
+    },
+    "id": "mgm-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "How many sides does a hexagon have?",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "8"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Hexa means six.",
+     "zh": "hexa 表示六。"
+    },
+    "id": "mgm-6",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape always has four right angles?",
+    "options": [
+     "rectangle",
+     "rhombus",
+     "trapezoid",
+     "parallelogram"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A rectangle has four 90° angles.",
+     "zh": "长方形四个角都是直角。"
+    },
+    "id": "mgm-7",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "A right angle measures…",
+    "options": [
+     "90°",
+     "45°",
+     "180°",
+     "360°"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A right angle is a square corner.",
+     "zh": "直角是 90°。"
+    },
+    "id": "mgm-8",
+    "level": 1
+   },
+   {
+    "id": "mgmx-1",
+    "type": "gen",
+    "gen": "readAngle",
+    "level": 2
+   },
+   {
+    "id": "mgmx-2",
+    "type": "choice",
+    "prompt": "Estimate the size of this angle.",
+    "options": [
+     "about 45°",
+     "about 90°",
+     "about 135°",
+     "about 10°"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is about half of a right angle.",
+     "zh": "约为直角的一半。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "angle",
+     "deg": 45
+    }
+   },
+   {
+    "id": "mgmx-3",
+    "type": "choice",
+    "prompt": "What kind of angle is this?",
+    "options": [
+     "obtuse",
+     "acute",
+     "right",
+     "straight"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is wider than a right angle.",
+     "zh": "大于直角。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "angle",
+     "deg": 130
+    }
+   },
+   {
+    "id": "mgmx-4",
+    "type": "choice",
+    "prompt": "Two shapes are congruent when they have…",
+    "options": [
+     "the same shape and the same size",
+     "the same colour",
+     "the same shape but different sizes",
+     "the same number of sides only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Congruent shapes fit exactly on each other.",
+     "zh": "全等图形能完全重合。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mgmx-5",
+    "type": "choice",
+    "prompt": "A regular polygon has…",
+    "options": [
+     "all sides equal and all angles equal",
+     "only four sides",
+     "one right angle",
+     "no equal sides"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Regular means equal sides and angles.",
+     "zh": "正多边形边和角都相等。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mgmx-6",
+    "type": "choice",
+    "prompt": "A triangle has sides 5 cm, 5 cm and 8 cm. It is…",
+    "options": [
+     "isosceles",
+     "equilateral",
+     "scalene",
+     "regular"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Exactly two sides are equal.",
+     "zh": "两边相等是等腰。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mgmx-7",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In an isosceles triangle, the two equal angles are each 70°. What is the third angle?",
+    "accept": [
+     "40"
+    ],
+    "explain": {
+     "en": "180 − 70 − 70.",
+     "zh": "内角和 180°。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mgd-1",
+    "type": "angle",
+    "level": 1,
+    "prompt": "Draw an angle of 40°. Move the second ray.",
+    "target": 40,
+    "explain": {
+     "en": "Count from 0° on the right side.",
+     "zh": "从右侧 0° 起数。"
+    }
+   },
+   {
+    "id": "mgd-2",
+    "type": "angle",
+    "level": 1,
+    "prompt": "Draw an angle of 90°. Move the second ray.",
+    "target": 90,
+    "explain": {
+     "en": "Count from 0° on the right side.",
+     "zh": "从右侧 0° 起数。"
+    }
+   },
+   {
+    "id": "mgd-3",
+    "type": "angle",
+    "level": 2,
+    "prompt": "Draw an angle of 135°. Move the second ray.",
+    "target": 135,
+    "explain": {
+     "en": "Count from 0° on the right side.",
+     "zh": "从右侧 0° 起数。"
+    }
+   },
+   {
+    "id": "mgd-4",
+    "type": "angle",
+    "level": 2,
+    "prompt": "Draw an angle of 70°. Move the second ray.",
+    "target": 70,
+    "explain": {
+     "en": "Count from 0° on the right side.",
+     "zh": "从右侧 0° 起数。"
+    }
+   },
+   {
+    "id": "mgd-5",
+    "type": "angle",
+    "level": 3,
+    "prompt": "Draw an angle of 155°. Move the second ray.",
+    "target": 155,
+    "explain": {
+     "en": "Count from 0° on the right side.",
+     "zh": "从右侧 0° 起数。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "math-measurement",
+  "subject": "math",
+  "title": {
+   "en": "Perimeter, area and volume",
+   "zh": "周长、面积与体积"
+  },
+  "items": [
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A square has sides of 7 cm. What is its perimeter in cm?",
+    "accept": [
+     "28"
+    ],
+    "explain": {
+     "en": "Add all four sides.",
+     "zh": "四条边相加。"
+    },
+    "zh": {
+     "zh": "perimeter = 周长"
+    },
+    "id": "mms-1",
+    "level": 2
+   },
+   {
+    "id": "mms-2",
+    "type": "gen",
+    "gen": "rectArea",
+    "level": 1
+   },
+   {
+    "id": "mms-3",
+    "type": "gen",
+    "gen": "triangleArea",
+    "level": 2
+   },
+   {
+    "id": "mms-4",
+    "type": "gen",
+    "gen": "boxVolume",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A parallelogram has a base of 9 m and a height of 4 m. What is its area in m²?",
+    "accept": [
+     "36"
+    ],
+    "explain": {
+     "en": "Area = base × height.",
+     "zh": "面积 = 底 × 高。"
+    },
+    "id": "mms-5",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many metres are in 3.5 km?",
+    "accept": [
+     "3500"
+    ],
+    "explain": {
+     "en": "1 km = 1000 m.",
+     "zh": "1 公里 = 1000 米。"
+    },
+    "id": "mms-6",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many millilitres are in 2.25 L?",
+    "accept": [
+     "2250"
+    ],
+    "explain": {
+     "en": "1 L = 1000 mL.",
+     "zh": "1 升 = 1000 毫升。"
+    },
+    "id": "mms-7",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which unit is best for the mass of an apple?",
+    "options": [
+     "grams",
+     "kilometres",
+     "litres",
+     "tonnes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Mass of small things is measured in grams.",
+     "zh": "小物体质量用克。"
+    },
+    "zh": {
+     "zh": "mass = 质量"
+    },
+    "id": "mms-8",
+    "level": 1
+   },
+   {
+    "id": "mmsx-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Find the area of this rectangle in cm².",
+    "accept": [
+     "48"
+    ],
+    "explain": {
+     "en": "8 × 6 = 48.",
+     "zh": "长乘宽。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "rect",
+     "w": 8,
+     "h": 6,
+     "unit": "cm"
+    }
+   },
+   {
+    "id": "mmsx-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A garden is 9 m by 4 m. Fence costs $3 per metre. What is the cost to fence all the way around, in dollars?",
+    "accept": [
+     "78"
+    ],
+    "explain": {
+     "en": "Perimeter 26 m, and 26 × 3 = 78.",
+     "zh": "先求周长再乘单价。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "rect",
+     "w": 9,
+     "h": 4,
+     "unit": "m"
+    }
+   },
+   {
+    "id": "mmsx-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A box holds 120 cm³. Its length is 6 cm and width 5 cm. What is its height in cm?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "120 ÷ (6 × 5).",
+     "zh": "体积除以底面积。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "math-coordinates",
+  "subject": "math",
+  "title": {
+   "en": "Coordinates and transformations",
+   "zh": "坐标与图形变换"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Start at (0, 0), go 3 right and 5 up. Where are you?",
+    "options": [
+     "(3, 5)",
+     "(5, 3)",
+     "(3, 0)",
+     "(0, 5)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The first number is across, the second is up.",
+     "zh": "先横后竖。"
+    },
+    "id": "mcd-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Point (2, 4) moves 3 units right. What is its new position?",
+    "options": [
+     "(5, 4)",
+     "(2, 7)",
+     "(5, 7)",
+     "(-1, 4)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Moving right changes the first number.",
+     "zh": "左右移动改变横坐标。"
+    },
+    "id": "mcd-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Point (6, 5) moves 2 units down. What is its new position?",
+    "options": [
+     "(6, 3)",
+     "(4, 5)",
+     "(6, 7)",
+     "(8, 5)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Moving down lowers the second number.",
+     "zh": "下移时纵坐标减小。"
+    },
+    "id": "mcd-3",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "A slide without turning is called a…",
+    "options": [
+     "translation",
+     "rotation",
+     "reflection",
+     "enlargement"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A translation moves every point the same way.",
+     "zh": "平移。"
+    },
+    "id": "mcd-4",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "A mirror image is called a…",
+    "options": [
+     "reflection",
+     "translation",
+     "rotation",
+     "dilation"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A reflection flips a shape.",
+     "zh": "轴对称（反射）。"
+    },
+    "id": "mcd-5",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "A turn around a point is called a…",
+    "options": [
+     "rotation",
+     "translation",
+     "reflection",
+     "slide"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rotation means turning.",
+     "zh": "旋转。"
+    },
+    "id": "mcd-6",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Reflect (3, 2) across the x-axis. What is the result?",
+    "options": [
+     "(3, -2)",
+     "(-3, 2)",
+     "(-3, -2)",
+     "(2, 3)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The x stays the same; y changes sign.",
+     "zh": "横坐标不变，纵坐标变号。"
+    },
+    "id": "mcd-7",
+    "level": 1
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is the distance between (1, 4) and (7, 4)?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "Only the first number changes.",
+     "zh": "纵坐标相同，横坐标相减。"
+    },
+    "zh": {
+     "zh": "两点距离"
+    },
+    "id": "mcd-8",
+    "level": 2
+   },
+   {
+    "id": "mcdx-1",
+    "type": "choice",
+    "prompt": "What are the coordinates of point P?",
+    "options": [
+     "(4, 7)",
+     "(7, 4)",
+     "(4, 4)",
+     "(7, 7)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Go across first, then up.",
+     "zh": "先横后竖。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "grid",
+     "points": [
+      [
+       4,
+       7,
+       "P"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mcdx-2",
+    "type": "choice",
+    "prompt": "Shape A moves to shape B. Which transformation is it?",
+    "options": [
+     "translation 5 right",
+     "reflection",
+     "rotation",
+     "translation 5 up"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Every corner moved 5 to the right.",
+     "zh": "每个顶点右移 5。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "grid",
+     "shapes": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         1,
+         4
+        ]
+       ]
+      },
+      {
+       "name": "B",
+       "points": [
+        [
+         6,
+         1
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         6,
+         4
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "mcdx-3",
+    "type": "choice",
+    "prompt": "Shape A becomes shape B. Which transformation is it?",
+    "options": [
+     "reflection",
+     "translation",
+     "rotation of 360°",
+     "enlargement"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "B is a mirror image of A.",
+     "zh": "B 是 A 的镜像。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "grid",
+     "shapes": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         1,
+         4
+        ]
+       ]
+      },
+      {
+       "name": "B",
+       "points": [
+        [
+         9,
+         1
+        ],
+        [
+         7,
+         1
+        ],
+        [
+         9,
+         4
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "mcdx-4",
+    "type": "choice",
+    "prompt": "Point (2, 3) moves 4 right, then 2 up. Where is it now?",
+    "options": [
+     "(6, 5)",
+     "(4, 7)",
+     "(6, 1)",
+     "(2, 5)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add 4 to x, then 2 to y.",
+     "zh": "两步依次进行。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mcdx-5",
+    "type": "choice",
+    "prompt": "Point (7, 8) moves 3 left, then 5 down. Where is it now?",
+    "options": [
+     "(4, 3)",
+     "(10, 13)",
+     "(2, 5)",
+     "(4, 13)"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Subtract 3 from x and 5 from y.",
+     "zh": "左减横坐标，下减纵坐标。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mcp-1",
+    "type": "plot",
+    "level": 1,
+    "prompt": "Plot the point (3, 8).",
+    "points": [
+     [
+      3,
+      8
+     ]
+    ],
+    "explain": {
+     "en": "Across 3, up 8.",
+     "zh": "右 3 上 8。"
+    }
+   },
+   {
+    "id": "mcp-2",
+    "type": "plot",
+    "level": 2,
+    "prompt": "Plot the points (2, 2), (7, 2) and (7, 6).",
+    "points": [
+     [
+      2,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "explain": {
+     "en": "Across first, then up.",
+     "zh": "先横后纵。"
+    }
+   },
+   {
+    "id": "mcp-3",
+    "type": "plot",
+    "level": 3,
+    "prompt": "Triangle corners are (1, 1), (3, 1), (1, 4). Plot its image after moving 5 right and 3 up.",
+    "points": [
+     [
+      6,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "explain": {
+     "en": "Add 5 to x and 3 to y.",
+     "zh": "横加 5 纵加 3。"
+    }
+   },
+   {
+    "id": "mcp-4",
+    "type": "plot",
+    "level": 3,
+    "prompt": "Reflect the points (2, 3) and (4, 7) in the vertical line x = 5. Plot the images.",
+    "points": [
+     [
+      8,
+      3
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "explain": {
+     "en": "Each image is the same distance on the other side.",
+     "zh": "到对称轴距离相等。"
+    }
+   },
+   {
+    "id": "mcp-5",
+    "type": "plot",
+    "level": 3,
+    "prompt": "Point (7, 5) turns 180° around (5, 5). Then it moves 2 up. Plot where it ends.",
+    "points": [
+     [
+      3,
+      7
+     ]
+    ],
+    "explain": {
+     "en": "Turn to (3, 5), then up 2.",
+     "zh": "先旋转后平移。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "math-data",
+  "subject": "math",
+  "title": {
+   "en": "Data and probability",
+   "zh": "数据与概率"
+  },
+  "items": [
+   {
+    "id": "mdp-1",
+    "type": "gen",
+    "gen": "mean",
+    "level": 3
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Find the median of: 3, 9, 4, 7, 5",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "Order them: 3, 4, 5, 7, 9. The middle is 5.",
+     "zh": "排序后取中间数。"
+    },
+    "zh": {
+     "zh": "median = 中位数"
+    },
+    "id": "mdp-2",
+    "level": 3
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Find the mode of: 2, 5, 5, 6, 8, 5, 2",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "The mode appears most often.",
+     "zh": "众数出现次数最多。"
+    },
+    "zh": {
+     "zh": "mode = 众数"
+    },
+    "id": "mdp-3",
+    "level": 3
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "Find the range of: 12, 7, 20, 15",
+    "accept": [
+     "13"
+    ],
+    "explain": {
+     "en": "Largest minus smallest.",
+     "zh": "最大减最小。"
+    },
+    "zh": {
+     "zh": "range = 极差"
+    },
+    "id": "mdp-4",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "A bag has 3 red and 5 blue marbles. What is the probability of picking red? Write a fraction.",
+    "accept": [
+     "3/8"
+    ],
+    "explain": {
+     "en": "3 of the 8 marbles are red.",
+     "zh": "8 个里有 3 个红。"
+    },
+    "form": "fraction",
+    "id": "mdp-5",
+    "level": 3
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "You roll a die with numbers 1 to 6. What is the probability of an even number? Use simplest form.",
+    "accept": [
+     "1/2"
+    ],
+    "explain": {
+     "en": "2, 4 and 6 are even: 3/6 = 1/2.",
+     "zh": "偶数有 3 个。"
+    },
+    "form": "simplest",
+    "id": "mdp-6",
+    "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "Which graph is best to show how temperature changes over a week?",
+    "options": [
+     "line graph",
+     "circle graph",
+     "pictograph of animals",
+     "Venn diagram"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Line graphs show change over time.",
+     "zh": "折线图表示变化。"
+    },
+    "id": "mdp-7",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "The probability of an impossible event is…",
+    "options": [
+     "0",
+     "1",
+     "1/2",
+     "100"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Impossible means it never happens.",
+     "zh": "不可能事件概率为 0。"
+    },
+    "id": "mdp-8",
+    "level": 1
+   },
+   {
+    "id": "mdpx-1",
+    "type": "gen",
+    "gen": "readBar",
+    "level": 1
+   },
+   {
+    "id": "mdpx-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How tall was the plant on Wednesday, in cm?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "Read the point above Wed.",
+     "zh": "读 Wed 对应的点。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "line",
+     "title": "Plant height (cm)",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "values": [
+      4,
+      8,
+      10,
+      16,
+      20
+     ]
+    }
+   },
+   {
+    "id": "mdpx-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How much did the plant grow from Monday to Friday, in cm?",
+    "accept": [
+     "16"
+    ],
+    "explain": {
+     "en": "20 − 4 = 16.",
+     "zh": "末值减初值。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "line",
+     "title": "Plant height (cm)",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "values": [
+      4,
+      8,
+      10,
+      16,
+      20
+     ]
+    }
+   },
+   {
+    "id": "mdpx-4",
+    "type": "choice",
+    "prompt": "About how tall was the plant between Tuesday and Wednesday?",
+    "options": [
+     "about 9 cm",
+     "about 4 cm",
+     "about 15 cm",
+     "about 20 cm"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Estimate between two points (interpolation).",
+     "zh": "在两点之间估计（内插）。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "line",
+     "title": "Plant height (cm)",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "values": [
+      4,
+      8,
+      10,
+      16,
+      20
+     ]
+    }
+   },
+   {
+    "id": "mdpx-5",
+    "type": "choice",
+    "prompt": "You want to know the favourite lunch of students in your school. Which is the fairest survey?",
+    "options": [
+     "Ask students chosen from every grade",
+     "Ask only your best friends",
+     "Ask only Grade 6",
+     "Ask one teacher"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A fair sample includes all groups.",
+     "zh": "样本要覆盖各年级。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mdpx-6",
+    "type": "choice",
+    "prompt": "You flip a coin. What is the sample space?",
+    "options": [
+     "heads, tails",
+     "heads only",
+     "1, 2, 3, 4, 5, 6",
+     "win, lose, draw"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The sample space lists every outcome.",
+     "zh": "样本空间列出所有可能结果。"
+    },
+    "level": 2
+   },
+   {
+    "id": "mdpx-7",
+    "type": "choice",
+    "prompt": "A coin was flipped 20 times and landed heads 13 times. Which is true?",
+    "options": [
+     "The experimental probability of heads is 13/20",
+     "The theoretical probability is 13/20",
+     "The coin must be unfair",
+     "Next flip must be tails"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Experimental comes from results; theoretical is 1/2.",
+     "zh": "实验概率来自结果，理论概率是 1/2。"
+    },
+    "level": 3
+   },
+   {
+    "id": "mdpx-8",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A spinner has 4 equal parts: 1 red, 3 blue. What is the theoretical probability of blue?",
+    "accept": [
+     "3/4"
+    ],
+    "explain": {
+     "en": "3 of the 4 parts are blue.",
+     "zh": "4 份中 3 份蓝色。"
+    },
+    "level": 2,
+    "form": "fraction"
+   },
+   {
+    "id": "mdb-1",
+    "type": "bars",
+    "level": 1,
+    "prompt": "Build a bar graph for the table.",
+    "title": "Favourite fruit",
+    "labels": [
+     "Apple",
+     "Banana",
+     "Grape"
+    ],
+    "values": [
+     7,
+     4,
+     9
+    ],
+    "max": 10,
+    "explain": {
+     "en": "Each bar must reach the number in the table.",
+     "zh": "条形高度要和表中数值一致。"
+    }
+   },
+   {
+    "id": "mdb-2",
+    "type": "bars",
+    "level": 2,
+    "prompt": "Build a bar graph for the books read.",
+    "title": "Books read",
+    "labels": [
+     "Ann",
+     "Ben",
+     "Chi",
+     "Dev"
+    ],
+    "values": [
+     5,
+     12,
+     8,
+     15
+    ],
+    "max": 20,
+    "explain": {
+     "en": "Each bar must reach the number in the table.",
+     "zh": "条形高度要和表中数值一致。"
+    }
+   },
+   {
+    "id": "mdb-3",
+    "type": "write",
+    "prompt": "Collect data: ask at least 8 people one question (or flip a coin 20 times). Record the results and write what you notice.",
+    "zh": {
+     "zh": "实地收集数据：问至少 8 人一个问题，或掷硬币 20 次，记录并写发现"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I recorded every result.",
+      "zh": "记录了每个结果"
+     },
+     {
+      "en": "I compared the results.",
+      "zh": "比较了结果"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "math-quantity",
+  "subject": "math",
+  "title": {
+   "en": "Quantity in First Nations and Métis life",
+   "zh": "第一民族与梅蒂文化中的数量"
+  },
+  "focus": "Research",
+  "items": [
+   {
+    "id": "mqt-1",
+    "type": "write",
+    "prompt": "Ask a family member, teacher or librarian for a trusted source about how a First Nation or the Métis use counting, measuring or patterns (for example, in beadwork). Write what you learned and name your source.",
+    "zh": {
+     "zh": "向老师或图书管理员找可靠资料：某个第一民族或梅蒂人怎样计数、测量或使用图案（如珠饰）。写下所学并注明来源"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I named the Nation or the Métis community.",
+      "zh": "写明是哪个族群"
+     },
+     {
+      "en": "I named my source.",
+      "zh": "注明来源"
+     },
+     {
+      "en": "I explained the math I noticed.",
+      "zh": "说明了其中的数学"
+     }
+    ]
+   },
+   {
+    "id": "mqu-1",
+    "type": "write",
+    "prompt": "Ask an Elder, family member or librarian (or use a museum website) about a Métis or First Nations use of quantity different from your first example. Prepare 3 points to present.",
+    "zh": {
+     "zh": "再查一个不同的数量使用例子，准备 3 个要点"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used a trusted source.",
+      "zh": "来源可靠"
+     },
+     {
+      "en": "I have three points.",
+      "zh": "三个要点"
+     }
+    ]
+   },
+   {
+    "id": "mqu-2",
+    "type": "speak",
+    "prompt": "Present your findings about quantity to a family member.",
+    "zh": {
+     "zh": "向家人展示你的发现"
+    },
+    "selfCheck": [
+     {
+      "en": "I named the community.",
+      "zh": "说明族群"
+     },
+     {
+      "en": "I explained the math.",
+      "zh": "解释了数学"
+     },
+     {
+      "en": "I named my source.",
+      "zh": "说了来源"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "math-money",
+  "grade": 6,
+  "subject": "math",
+  "title": {
+   "en": "Money and smart shopping",
+   "zh": "理财与消费"
+  },
+  "items": [
+   {
+    "id": "fn6-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A $80 jacket is 25% off. What is the sale price in dollars?",
+    "accept": [
+     "60"
+    ],
+    "explain": {
+     "en": "25% of 80 is 20; 80 − 20.",
+     "zh": "先求优惠额。"
+    },
+    "level": 2
+   },
+   {
+    "id": "fn6-2",
+    "type": "choice",
+    "prompt": "Which is the better buy?",
+    "options": [
+     "6 juice boxes for $3.00",
+     "4 juice boxes for $2.40",
+     "They cost the same per box",
+     "2 juice boxes for $1.40"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "$0.50 each is the lowest.",
+     "zh": "比较单价。"
+    },
+    "level": 2
+   },
+   {
+    "id": "fn6-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A phone plan costs $20 a month plus a $5 one-time fee. What is the total in dollars for 3 months?",
+    "accept": [
+     "65"
+    ],
+    "explain": {
+     "en": "3 × 20 + 5.",
+     "zh": "月费加一次性费用。"
+    },
+    "level": 2
+   },
+   {
+    "id": "fn6-4",
+    "type": "choice",
+    "prompt": "Interest on savings is…",
+    "options": [
+     "extra money the bank pays you",
+     "a fee for walking in",
+     "a type of tax return form",
+     "money you lose in your pocket"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It rewards saving.",
+     "zh": "利息。"
+    },
+    "level": 1
+   },
+   {
+    "id": "fn6-5",
+    "type": "choice",
+    "prompt": "Interest on a loan means you…",
+    "options": [
+     "pay back more than you borrowed",
+     "pay back less",
+     "pay nothing",
+     "get free money"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Borrowing has a cost.",
+     "zh": "借款有成本。"
+    },
+    "level": 2
+   },
+   {
+    "id": "fn6-6",
+    "type": "choice",
+    "prompt": "Which is the best plan before a big purchase?",
+    "options": [
+     "compare prices and check your budget",
+     "buy at the first ad",
+     "borrow without asking the cost",
+     "guess the price"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Compare, then decide.",
+     "zh": "先比价看预算。"
+    },
+    "level": 1
+   }
+  ]
+ },
+ {
+  "id": "math-coding",
+  "grade": 6,
+  "subject": "math",
+  "title": {
+   "en": "Coding with loops and conditions",
+   "zh": "循环与条件"
+  },
+  "items": [
+   {
+    "id": "cd6-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "v = 1. Repeat 3 times: multiply v by 3. What is v?",
+    "accept": [
+     "27"
+    ],
+    "explain": {
+     "en": "3, 9, 27.",
+     "zh": "逐次乘 3。"
+    },
+    "level": 2
+   },
+   {
+    "id": "cd6-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "total = 0. For each number 1, 2, 3, 4, 5: if it is even, add it to total. What is total?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "2 + 4.",
+     "zh": "只加偶数。"
+    },
+    "level": 3
+   },
+   {
+    "id": "cd6-3",
+    "type": "choice",
+    "prompt": "Repeat 3 times: move forward 10, turn 120°. What shape is drawn?",
+    "options": [
+     "an equilateral triangle",
+     "a square",
+     "a hexagon",
+     "a circle"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Three equal sides.",
+     "zh": "等边三角形。"
+    },
+    "level": 3
+   },
+   {
+    "id": "cd6-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "t = 10. Repeat until t < 3: subtract 4 from t. What is t at the end?",
+    "accept": [
+     "2"
+    ],
+    "explain": {
+     "en": "10, 6, 2.",
+     "zh": "直到条件成立。"
+    },
+    "level": 3
+   },
+   {
+    "id": "cd6-5",
+    "type": "choice",
+    "prompt": "A program that should draw a square repeats only 3 times. How do you fix it?",
+    "options": [
+     "change the repeat to 4",
+     "turn off the screen",
+     "make the sides curved",
+     "delete the turn"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A square has four sides.",
+     "zh": "调试：改次数。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "math-area-quads",
+  "grade": 6,
+  "subject": "math",
+  "title": {
+   "en": "Area of parallelograms and trapezoids",
+   "zh": "平行四边形与梯形面积"
+  },
+  "items": [
+   {
+    "id": "aq6-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A parallelogram has base 8 cm and height 5 cm. What is its area in cm²?",
+    "accept": [
+     "40"
+    ],
+    "explain": {
+     "en": "base × height.",
+     "zh": "底乘高。"
+    },
+    "level": 1
+   },
+   {
+    "id": "aq6-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A trapezoid has parallel sides 6 m and 10 m and height 4 m. What is its area in m²?",
+    "accept": [
+     "32"
+    ],
+    "explain": {
+     "en": "(6 + 10) × 4 ÷ 2.",
+     "zh": "上下底和乘高除 2。"
+    },
+    "level": 2
+   },
+   {
+    "id": "aq6-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A parallelogram has area 54 cm² and base 9 cm. What is its height in cm?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "54 ÷ 9.",
+     "zh": "面积除以底。"
+    },
+    "level": 3
+   },
+   {
+    "id": "aq6-4",
+    "type": "choice",
+    "prompt": "Why does a parallelogram have area base × height?",
+    "options": [
+     "a triangle can be cut off and moved to make a rectangle",
+     "it has five sides",
+     "its sides are curved",
+     "the height is always zero"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It rearranges into a rectangle.",
+     "zh": "割补成长方形。"
+    },
+    "level": 2
+   }
+  ]
+ }
+]

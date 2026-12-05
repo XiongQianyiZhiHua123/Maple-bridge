@@ -1,0 +1,943 @@
+[
+ {
+  "id": "writing-paragraph",
+  "subject": "writing",
+  "title": {
+   "en": "From sentences to a paragraph",
+   "zh": "写作：从句子到段落"
+  },
+  "items": [
+   {
+    "id": "wp-build-1",
+    "type": "order",
+    "prompt": "Build a sentence.",
+    "zh": {
+     "zh": "组成一个句子"
+    },
+    "tokens": [
+     "After school,",
+     "my friend and I",
+     "play soccer",
+     "in the park."
+    ],
+    "explain": {
+     "en": "Time can come first, followed by a comma.",
+     "zh": "时间状语放句首时后面加逗号。"
+    },
+    "level": 2
+   },
+   {
+    "id": "wp-build-2",
+    "type": "order",
+    "prompt": "Build a sentence with “because”.",
+    "zh": {
+     "zh": "用 because 组句"
+    },
+    "tokens": [
+     "I like winter",
+     "because",
+     "I can",
+     "go skating."
+    ],
+    "explain": {
+     "zh": "because 引出原因。",
+     "en": "“Because” introduces the reason."
+    },
+    "level": 2
+   },
+   {
+    "id": "wp-join",
+    "type": "choice",
+    "prompt": "Choose the best word: It was very cold, ___ we wore our mittens.",
+    "options": [
+     "but",
+     "so",
+     "or",
+     "because"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "“So” shows a result.",
+     "zh": "so 表示结果。"
+    },
+    "level": 1
+   },
+   {
+    "id": "wp-topic",
+    "type": "choice",
+    "prompt": "Which is the best topic sentence? Details: dogs can guide people, find lost hikers, and keep people company.",
+    "options": [
+     "My dog is brown.",
+     "Dogs help people in many ways.",
+     "Some people have cats.",
+     "Hikers like mountains."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A topic sentence covers all of the details.",
+     "zh": "主题句要能统领所有细节。"
+    },
+    "zh": {
+     "zh": "topic sentence = 主题句"
+    },
+    "level": 1
+   },
+   {
+    "id": "wp-off",
+    "type": "choice",
+    "prompt": "Which sentence does NOT belong in a paragraph about recycling?",
+    "options": [
+     "Paper can be made into new paper.",
+     "Recycling means less garbage.",
+     "My favourite colour is green.",
+     "Many cans can be used again."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The off-topic sentence is not about the topic.",
+     "zh": "跑题句和主题无关。"
+    },
+    "level": 1
+   },
+   {
+    "id": "wp-para-order",
+    "type": "order",
+    "prompt": "Put the sentences in order to make a paragraph.",
+    "zh": {
+     "zh": "排成一个段落"
+    },
+    "tokens": [
+     "Making toast is easy.",
+     "First, put the bread in the toaster.",
+     "Next, push the lever down.",
+     "Finally, spread butter on the warm toast."
+    ],
+    "explain": {
+     "zh": "主题句在前，再按 First / Next / Finally。",
+     "en": "Topic sentence first, then First / Next / Finally."
+    },
+    "level": 2
+   },
+   {
+    "id": "wp-write-guided",
+    "type": "write",
+    "prompt": "Write about your favourite season. Use the frame.",
+    "zh": {
+     "zh": "按框架写你最喜欢的季节"
+    },
+    "frame": "My favourite season is ___.\nFirst, I like it because ___.\nAlso, I can ___.\nThat is why I enjoy ___.",
+    "checks": {
+     "minWords": 25,
+     "minSentences": 4,
+     "useAny": [
+      "because",
+      "also",
+      "first"
+     ],
+     "useMin": 2
+    },
+    "selfCheck": [
+     {
+      "en": "My first sentence tells the topic.",
+      "zh": "第一句点明主题"
+     },
+     {
+      "en": "I gave at least one reason.",
+      "zh": "至少给了一个理由"
+     },
+     {
+      "en": "I read it aloud once.",
+      "zh": "我朗读过一遍"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "wp-write-free",
+    "type": "write",
+    "prompt": "Write a paragraph about something you enjoy doing. No frame this time.",
+    "zh": {
+     "zh": "写一段你喜欢做的事，这次没有框架"
+    },
+    "checks": {
+     "minWords": 40,
+     "minSentences": 4,
+     "useAny": [
+      "because",
+      "also",
+      "so",
+      "first",
+      "finally"
+     ],
+     "useMin": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I have a topic sentence.",
+      "zh": "有主题句"
+     },
+     {
+      "en": "Every sentence is about the topic.",
+      "zh": "每句都不跑题"
+     },
+     {
+      "en": "I have an ending sentence.",
+      "zh": "有结尾句"
+     }
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "writing-story",
+  "subject": "writing",
+  "title": {
+   "en": "Telling a story",
+   "zh": "写作：记叙文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which is the best opening for a story?",
+    "options": [
+     "The door creaked open, and something furry ran out.",
+     "This is my story.",
+     "I will now write.",
+     "The end was good."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A good opening makes readers curious.",
+     "zh": "好开头引起好奇。"
+    },
+    "id": "wst-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the past tense: Yesterday we ___ to the park.",
+    "options": [
+     "went",
+     "go",
+     "goes",
+     "going"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Stories about the past use past tense.",
+     "zh": "过去的事用过去式。"
+    },
+    "id": "wst-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence uses dialogue correctly?",
+    "options": [
+     "“Wait for me!” said Leo.",
+     "Wait for me said Leo.",
+     "“Wait for me! said Leo.",
+     "Wait for me!” said “Leo."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Put the spoken words inside quotation marks.",
+     "zh": "说的话放在引号里。"
+    },
+    "id": "wst-3",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence shows, not just tells, that Sam is scared?",
+    "options": [
+     "Sam's hands shook as he held the flashlight.",
+     "Sam was scared.",
+     "Sam felt something.",
+     "Sam is a boy."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Actions can show feelings.",
+     "zh": "用动作表现情绪。"
+    },
+    "id": "wst-4",
+    "level": 1
+   },
+   {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "tokens": [
+     "Priya lost her mitten.",
+     "She looked all over the playground.",
+     "Then a boy waved something red.",
+     "It was her mitten!"
+    ],
+    "explain": {
+     "en": "Problem → search → solution.",
+     "zh": "问题 → 寻找 → 解决。"
+    },
+    "id": "wst-5",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Write a short story about something lost and found.",
+    "zh": {
+     "zh": "写一个丢失又找到东西的小故事"
+    },
+    "checks": {
+     "minWords": 40,
+     "minSentences": 4,
+     "useAny": [
+      "first",
+      "then",
+      "finally",
+      "end"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "My story has a beginning, middle and end.",
+      "zh": "有开头、中间、结尾"
+     },
+     {
+      "en": "I used past tense.",
+      "zh": "用了过去式"
+     },
+     {
+      "en": "I added one feeling.",
+      "zh": "写了一个感受"
+     }
+    ],
+    "frame": "One day, I lost my ___.\nFirst, I looked ___.\nThen ___.\nIn the end, ___.",
+    "id": "wst-6",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Tell about a time you tried something new.",
+    "zh": {
+     "zh": "写一次尝试新事物的经历"
+    },
+    "checks": {
+     "minWords": 60,
+     "minSentences": 5,
+     "useAny": [
+      "first",
+      "then",
+      "after",
+      "finally"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I said when and where it happened.",
+      "zh": "交代了时间地点"
+     },
+     {
+      "en": "I showed how I felt.",
+      "zh": "写出了感受"
+     },
+     {
+      "en": "I checked my past tense.",
+      "zh": "检查了过去式"
+     }
+    ],
+    "id": "wst-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "writing-inform",
+  "subject": "writing",
+  "title": {
+   "en": "Explaining information",
+   "zh": "写作：说明文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which is the best topic sentence for an informational paragraph?",
+    "options": [
+     "Beavers are skilled builders.",
+     "I think beavers are the cutest.",
+     "Once upon a time there was a beaver.",
+     "Do not touch that!"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Informational writing states facts.",
+     "zh": "说明文陈述事实。"
+    },
+    "id": "win-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a fact?",
+    "options": [
+     "A week has seven days.",
+     "Monday is the worst day.",
+     "Weekends are too short.",
+     "Everyone should love Friday."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A fact can be checked.",
+     "zh": "事实可以验证。"
+    },
+    "id": "win-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word introduces an example?",
+    "options": [
+     "For example",
+     "However",
+     "Finally",
+     "Although"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“For example” gives an example.",
+     "zh": "for example 引出例子。"
+    },
+    "id": "win-3",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which detail belongs in a paragraph about how plants grow?",
+    "options": [
+     "Plants need water and light.",
+     "My uncle has a truck.",
+     "I like pizza.",
+     "The store closes at six."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Stay on topic.",
+     "zh": "要切题。"
+    },
+    "id": "win-4",
+    "level": 1
+   },
+   {
+    "type": "order",
+    "prompt": "Put the instructions in order.",
+    "tokens": [
+     "First, fill a pot with soil.",
+     "Next, place a seed in the soil.",
+     "Then, cover the seed and water it.",
+     "Finally, put the pot in a sunny spot."
+    ],
+    "explain": {
+     "en": "Use the order words.",
+     "zh": "根据顺序词排列。"
+    },
+    "id": "win-5",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Explain how to make a snack you like.",
+    "zh": {
+     "zh": "说明怎样做一种你喜欢的小吃"
+    },
+    "checks": {
+     "minWords": 40,
+     "minSentences": 4,
+     "useAny": [
+      "first",
+      "next",
+      "then",
+      "finally"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "My steps are in order.",
+      "zh": "步骤顺序正确"
+     },
+     {
+      "en": "I used order words.",
+      "zh": "用了顺序词"
+     },
+     {
+      "en": "A reader could follow it.",
+      "zh": "别人能照着做"
+     }
+    ],
+    "frame": "To make ___, you need ___.\nFirst, ___.\nNext, ___.\nFinally, ___.",
+    "id": "win-6",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Write facts about an animal you know.",
+    "zh": {
+     "zh": "写一种你了解的动物（只写事实）"
+    },
+    "checks": {
+     "minWords": 60,
+     "minSentences": 5,
+     "useAny": [
+      "also",
+      "for example",
+      "because"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I have a topic sentence.",
+      "zh": "有主题句"
+     },
+     {
+      "en": "I wrote facts, not only opinions.",
+      "zh": "写事实而不只是观点"
+     },
+     {
+      "en": "I gave an example.",
+      "zh": "给了例子"
+     }
+    ],
+    "id": "win-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "writing-persuade",
+  "subject": "writing",
+  "title": {
+   "en": "Persuading a reader",
+   "zh": "写作：议论文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence states an opinion?",
+    "options": [
+     "Our school should have a garden.",
+     "A garden has soil.",
+     "Seeds can grow.",
+     "Our school has a field."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Should” shows an opinion.",
+     "zh": "should 表示观点。"
+    },
+    "id": "wps-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the strongest reason for a school garden?",
+    "options": [
+     "Students can learn where food comes from.",
+     "Gardens are gardens.",
+     "I just want it.",
+     "My friend said so."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A strong reason explains a real benefit.",
+     "zh": "有力的理由说明实际好处。"
+    },
+    "id": "wps-2",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word introduces the other side?",
+    "options": [
+     "However",
+     "Also",
+     "First",
+     "For example"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“However” shows contrast.",
+     "zh": "however 表示转折。"
+    },
+    "id": "wps-3",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a good conclusion?",
+    "options": [
+     "For these reasons, our school should start a garden.",
+     "I also like soccer.",
+     "The end.",
+     "Gardens, maybe, I don't know."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Restate your opinion.",
+     "zh": "结尾重申观点。"
+    },
+    "id": "wps-4",
+    "level": 1
+   },
+   {
+    "type": "order",
+    "prompt": "Put the paragraph in order.",
+    "tokens": [
+     "Students should read every day.",
+     "First, reading builds vocabulary.",
+     "Second, it helps you learn new things.",
+     "That is why daily reading matters."
+    ],
+    "explain": {
+     "en": "Opinion → reasons → conclusion.",
+     "zh": "观点 → 理由 → 结论。"
+    },
+    "id": "wps-5",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Should students have longer recess? Give your opinion.",
+    "zh": {
+     "zh": "学生该有更长的课间吗？"
+    },
+    "checks": {
+     "minWords": 45,
+     "minSentences": 4,
+     "useAny": [
+      "first",
+      "second",
+      "because"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I stated my opinion first.",
+      "zh": "先表明观点"
+     },
+     {
+      "en": "I gave two reasons.",
+      "zh": "给了两个理由"
+     },
+     {
+      "en": "I ended by restating it.",
+      "zh": "结尾重申"
+     }
+    ],
+    "frame": "I think students should ___.\nFirst, ___.\nSecond, ___.\nThat is why ___.",
+    "id": "wps-6",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "What is one rule you would change? Persuade a reader.",
+    "zh": {
+     "zh": "你想改哪条规则？说服读者"
+    },
+    "checks": {
+     "minWords": 70,
+     "minSentences": 5,
+     "useAny": [
+      "because",
+      "however",
+      "therefore"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "My opinion is clear.",
+      "zh": "观点清楚"
+     },
+     {
+      "en": "I answered the other side.",
+      "zh": "回应了反方"
+     },
+     {
+      "en": "My reasons fit the opinion.",
+      "zh": "理由支持观点"
+     }
+    ],
+    "id": "wps-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "writing-forms",
+  "subject": "writing",
+  "title": {
+   "en": "Letters, directions and reports",
+   "zh": "写作：书信、说明与报告"
+  },
+  "items": [
+   {
+    "id": "wf-1",
+    "type": "write",
+    "prompt": "Write a friendly letter to someone far away. Include a greeting, two paragraphs and a closing.",
+    "zh": {
+     "zh": "给远方的人写一封友好书信：称呼、两段正文、结尾"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 70,
+     "minSentences": 6
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote Dear… and a closing.",
+      "zh": "有称呼和结尾"
+     },
+     {
+      "en": "I wrote two paragraphs.",
+      "zh": "写了两段"
+     },
+     {
+      "en": "I asked a question.",
+      "zh": "问了问题"
+     }
+    ]
+   },
+   {
+    "id": "wf-2",
+    "type": "write",
+    "prompt": "Write multi-step directions for making a simple snack.",
+    "zh": {
+     "zh": "写做一道简单点心的多步骤说明"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "I listed what is needed.",
+      "zh": "列出材料"
+     },
+     {
+      "en": "I used first, next, then, finally.",
+      "zh": "用了顺序词"
+     },
+     {
+      "en": "Someone could follow it.",
+      "zh": "别人能照做"
+     }
+    ]
+   },
+   {
+    "id": "wf-3",
+    "type": "write",
+    "prompt": "Describe a place using at least three of the five senses.",
+    "zh": {
+     "zh": "用至少三种感官描写一个地方"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 60,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I used three senses.",
+      "zh": "三种感官"
+     },
+     {
+      "en": "I used exact words.",
+      "zh": "用词具体"
+     }
+    ]
+   },
+   {
+    "id": "wf-4",
+    "type": "write",
+    "prompt": "Write a short report: explain a problem at school or in your community and suggest a solution.",
+    "zh": {
+     "zh": "问题解决报告：说明问题并提出办法"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 90,
+     "minSentences": 6
+    },
+    "selfCheck": [
+     {
+      "en": "I explained the problem.",
+      "zh": "说明问题"
+     },
+     {
+      "en": "I gave a solution.",
+      "zh": "给出办法"
+     },
+     {
+      "en": "I gave a reason it would work.",
+      "zh": "说明为何可行"
+     }
+    ]
+   },
+   {
+    "id": "wf-5",
+    "type": "write",
+    "prompt": "Write a story with a surprise ending.",
+    "zh": {
+     "zh": "写一个有意外结局的故事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 90,
+     "minSentences": 7
+    },
+    "selfCheck": [
+     {
+      "en": "It has a beginning, middle and end.",
+      "zh": "结构完整"
+     },
+     {
+      "en": "The ending surprises the reader.",
+      "zh": "结局出人意料"
+     }
+    ]
+   },
+   {
+    "id": "wf-6",
+    "type": "write",
+    "prompt": "Inquiry report: take a stand on a language question (e.g. Is reading on paper better than on a screen?). Use two sources.",
+    "zh": {
+     "zh": "探究报告：就一个语言相关问题表明立场，用两个资料来源"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 120,
+     "minSentences": 8
+    },
+    "selfCheck": [
+     {
+      "en": "I stated my stand.",
+      "zh": "表明立场"
+     },
+     {
+      "en": "I used two sources and named them.",
+      "zh": "用并注明两个来源"
+     },
+     {
+      "en": "I replied to another view.",
+      "zh": "回应了不同观点"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "writing-reflect",
+  "subject": "writing",
+  "title": {
+   "en": "Check and improve your work",
+   "zh": "写作：修改与反思"
+  },
+  "items": [
+   {
+    "id": "wr-1",
+    "type": "choice",
+    "prompt": "Before writing, a good strategy is to…",
+    "options": [
+     "plan ideas with a list or web",
+     "start with the last sentence",
+     "avoid thinking about the reader",
+     "copy a text"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Planning organizes ideas.",
+     "zh": "先列提纲。"
+    },
+    "level": 1
+   },
+   {
+    "id": "wr-2",
+    "type": "choice",
+    "prompt": "When revising, you mainly improve…",
+    "options": [
+     "ideas and clarity",
+     "the paper colour",
+     "only the title",
+     "nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Revising changes content and order.",
+     "zh": "修改内容和顺序。"
+    },
+    "level": 2
+   },
+   {
+    "id": "wr-3",
+    "type": "choice",
+    "prompt": "When editing, you mainly fix…",
+    "options": [
+     "spelling, capitals and punctuation",
+     "the topic",
+     "the characters",
+     "the audience"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Editing is the final correction.",
+     "zh": "校对。"
+    },
+    "level": 2
+   },
+   {
+    "id": "wr-4",
+    "type": "choice",
+    "prompt": "To learn from a partner's feedback, you should…",
+    "options": [
+     "ask for one example and decide what to change",
+     "ignore it",
+     "erase everything",
+     "argue first"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use feedback with judgment.",
+     "zh": "要例子后再决定。"
+    },
+    "level": 2
+   },
+   {
+    "id": "wr-5",
+    "type": "write",
+    "prompt": "Look at something you wrote this week. Write one strength, one thing to improve, and one goal.",
+    "zh": {
+     "zh": "回看本周作品：一个优点、一个待改进处、一个目标"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I named a strength.",
+      "zh": "写了优点"
+     },
+     {
+      "en": "My goal is specific.",
+      "zh": "目标具体"
+     }
+    ]
+   }
+  ]
+ }
+]

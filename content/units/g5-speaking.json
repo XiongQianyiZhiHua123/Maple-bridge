@@ -1,0 +1,160 @@
+[
+ {
+  "id": "g5-speaking-daily",
+  "grade": 5,
+  "subject": "speaking",
+  "title": {
+   "en": "Everyday talk",
+   "zh": "日常口语"
+  },
+  "items": [
+   {
+    "id": "g5sd-1",
+    "type": "speak",
+    "prompt": "Greet a new neighbour and tell them two things about yourself.",
+    "zh": {
+     "zh": "向新邻居问好并介绍两点"
+    },
+    "selfCheck": [
+     {
+      "en": "I greeted politely.",
+      "zh": "礼貌问好"
+     },
+     {
+      "en": "I said two things.",
+      "zh": "说了两点"
+     }
+    ],
+    "level": 1
+   },
+   {
+    "id": "g5sd-2",
+    "type": "speak",
+    "prompt": "Ask for help finding the washroom or office.",
+    "zh": {
+     "zh": "询问洗手间或办公室位置"
+    },
+    "selfCheck": [
+     {
+      "en": "I used “Excuse me” and “please”.",
+      "zh": "用了礼貌用语"
+     }
+    ],
+    "level": 1
+   },
+   {
+    "id": "g5sd-3",
+    "type": "speak",
+    "prompt": "Tell a family member about your day using first, then and after that.",
+    "zh": {
+     "zh": "按顺序讲一天"
+    },
+    "selfCheck": [
+     {
+      "en": "I used order words.",
+      "zh": "用了顺序词"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "g5sd-4",
+    "type": "speak",
+    "prompt": "Tell someone politely that you did not understand, and ask them to repeat.",
+    "zh": {
+     "zh": "礼貌请对方再说一遍"
+    },
+    "selfCheck": [
+     {
+      "en": "I stayed polite.",
+      "zh": "保持礼貌"
+     }
+    ],
+    "level": 1
+   }
+  ]
+ },
+ {
+  "id": "g5-speaking-present",
+  "grade": 5,
+  "subject": "speaking",
+  "title": {
+   "en": "Presenting",
+   "zh": "展示表达"
+  },
+  "items": [
+   {
+    "id": "g5sp-1",
+    "type": "speak",
+    "prompt": "Show a favourite object and describe it for one minute.",
+    "zh": {
+     "zh": "介绍一件喜欢的物品一分钟"
+    },
+    "selfCheck": [
+     {
+      "en": "I described how it looks.",
+      "zh": "描述外观"
+     },
+     {
+      "en": "I said why it matters.",
+      "zh": "说了意义"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "g5sp-2",
+    "type": "speak",
+    "prompt": "Give your opinion about the best season, with two reasons.",
+    "zh": {
+     "zh": "最好的季节：观点加两个理由"
+    },
+    "selfCheck": [
+     {
+      "en": "I gave two reasons.",
+      "zh": "两个理由"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "g5sp-3",
+    "type": "speak",
+    "prompt": "Share something about your family's or community's heritage.",
+    "zh": {
+     "zh": "分享家庭或社区传统"
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举例"
+     },
+     {
+      "en": "I spoke clearly.",
+      "zh": "清晰"
+     }
+    ],
+    "level": 2
+   },
+   {
+    "id": "g5sp-4",
+    "type": "speak",
+    "prompt": "Listen to your recording. Name one strength and set one goal.",
+    "zh": {
+     "zh": "听录音，说优点定目标"
+    },
+    "selfCheck": [
+     {
+      "en": "I named one strength.",
+      "zh": "优点"
+     },
+     {
+      "en": "I set one goal.",
+      "zh": "目标"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ }
+]

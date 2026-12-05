@@ -1,0 +1,608 @@
+[
+ {
+  "id": "g5-reading-kite",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Story: The kite",
+   "zh": "故事：风筝"
+  },
+  "passage": {
+   "title": "The Kite",
+   "sentences": [
+    "Sana had spent all Saturday making a red paper kite.",
+    "When she ran across the park, it rose higher than the swings.",
+    "Then a gust of wind pushed it into a poplar tree.",
+    "Sana pulled the string, but the kite would not move.",
+    "Her eyes began to sting.",
+    "Her older brother looked up, thought for a moment and ran home.",
+    "He came back with a long hockey stick.",
+    "While he stretched up with the stick, Sana gently guided the string.",
+    "At last the kite floated free, with only one small tear."
+   ],
+   "summary": {
+    "zh": "Sana 的风筝挂到树上，哥哥拿来球棍，两人一起取下。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5rk-1",
+    "type": "choice",
+    "prompt": "What is the problem?",
+    "options": [
+     "The kite is stuck in a tree",
+     "Sana lost her shoes",
+     "It is snowing",
+     "Her brother is asleep"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "风筝挂树上。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rk-2",
+    "type": "choice",
+    "prompt": "How does Sana feel at first?",
+    "options": [
+     "upset",
+     "proud",
+     "bored",
+     "sleepy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Her eyes sting with tears.",
+     "zh": "眼里含泪说明难过。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5rk-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows her brother has an idea.",
+    "explain": {
+     "en": "He thinks of a tool.",
+     "zh": "想到用球棍。"
+    },
+    "level": 2,
+    "answer": 6
+   },
+   {
+    "id": "g5rk-4",
+    "type": "choice",
+    "prompt": "What lesson fits the story?",
+    "options": [
+     "Asking for help can solve problems",
+     "Never fly kites",
+     "Trees are bad",
+     "Always work alone"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They succeed together.",
+     "zh": "求助能解决问题。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5rk-5",
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "The kite flew high.",
+     "It caught in a tree.",
+     "Her brother brought a hockey stick.",
+     "They freed the kite."
+    ],
+    "explain": {
+     "en": "Follow the story.",
+     "zh": "按情节排序。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-reading-bees",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Information: Bees",
+   "zh": "说明文：蜜蜂"
+  },
+  "passage": {
+   "title": "Busy Bees",
+   "sentences": [
+    "Bees visit flowers to collect food.",
+    "As they move, they carry pollen from one flower to another.",
+    "This is called pollination, and it helps many plants make seeds and fruit.",
+    "Apples and many berries depend on insects like bees.",
+    "Some wild bees live alone in the ground or in hollow stems, not in hives.",
+    "People can help if they plant flowers and avoid spraying them with harmful chemicals."
+   ],
+   "summary": {
+    "zh": "蜜蜂传粉帮助植物结果；有些野蜂独居；人们可种花、少用有害药剂。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5rb-1",
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Bees help many plants and need our care",
+     "Bees only make noise",
+     "All bees live in houses",
+     "Flowers are red"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It covers the whole text.",
+     "zh": "概括全文。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5rb-2",
+    "type": "choice",
+    "prompt": "What do bees carry from flower to flower?",
+    "options": [
+     "pollen",
+     "snow",
+     "leaves",
+     "water bottles"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "花粉。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rb-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells how people can help.",
+    "explain": {
+     "en": "This gives actions.",
+     "zh": "给出行动。"
+    },
+    "level": 2,
+    "answer": 5
+   },
+   {
+    "id": "g5rb-4",
+    "type": "choice",
+    "prompt": "“Pollination” means…",
+    "options": [
+     "moving pollen so plants can make seeds",
+     "cutting grass",
+     "building hives",
+     "painting flowers"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Defined in the text.",
+     "zh": "文中定义。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5rb-5",
+    "type": "choice",
+    "prompt": "Why does the author mention apples?",
+    "options": [
+     "as an example of food that depends on pollinators",
+     "because apples are bees",
+     "to sell apples",
+     "to end the story"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is an example.",
+     "zh": "举例。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-reading-script",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Script: The new student",
+   "zh": "剧本：新同学"
+  },
+  "passage": {
+   "title": "A Seat at the Table",
+   "sentences": [
+    "(A school lunchroom. Min stands alone with a tray.)",
+    "JO: (waving) There is room here!",
+    "MIN: (quietly) Are you sure?",
+    "JO: (moving a backpack) Of course. What did you bring?",
+    "MIN: Dumplings. My grandpa made them.",
+    "JO: They smell great. Can you teach me the word for them?",
+    "MIN: (smiling) Sure."
+   ],
+   "paragraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "summary": {
+    "zh": "短剧：Jo 邀请新同学 Min 一起吃午饭。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5rs-1",
+    "type": "choice",
+    "prompt": "Where does the scene happen?",
+    "options": [
+     "in a school lunchroom",
+     "on a boat",
+     "in a hospital",
+     "at a farm"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The first line sets the scene.",
+     "zh": "午餐室。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rs-2",
+    "type": "choice",
+    "prompt": "Words in brackets tell the actors…",
+    "options": [
+     "how to act",
+     "what the title is",
+     "the price",
+     "nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They are stage directions.",
+     "zh": "舞台指示。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5rs-3",
+    "type": "choice",
+    "prompt": "How does Jo help?",
+    "options": [
+     "by inviting Min to sit down",
+     "by taking Min's lunch",
+     "by leaving",
+     "by laughing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Jo moves a bag and invites.",
+     "zh": "邀请入座。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rs-4",
+    "type": "choice",
+    "prompt": "Why does Min smile at the end?",
+    "options": [
+     "Min feels welcome",
+     "Min found money",
+     "School is closed",
+     "Jo fell down"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Kindness changes the feeling.",
+     "zh": "感到被接纳。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5rs-5",
+    "type": "speak",
+    "prompt": "Read both parts aloud with feeling.",
+    "zh": {
+     "zh": "带感情分角色朗读"
+    },
+    "selfCheck": [
+     {
+      "en": "I used two different voices.",
+      "zh": "两种声音"
+     },
+     {
+      "en": "I followed the stage directions.",
+      "zh": "按舞台指示"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-reading-ads",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Ads and persuasion",
+   "zh": "广告与说服技巧"
+  },
+  "items": [
+   {
+    "id": "g5ad-1",
+    "type": "choice",
+    "prompt": "“The coolest kids carry one” is trying to…",
+    "options": [
+     "make you want to be like others",
+     "give a science fact",
+     "show the size",
+     "explain how it is made"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It appeals to belonging.",
+     "zh": "从众心理。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SUPER SIP BOTTLE",
+      "The coolest kids carry one!",
+      "Keeps drinks cold ALL week!",
+      "Only $9.99 · Today only"
+     ]
+    }
+   },
+   {
+    "id": "g5ad-2",
+    "type": "choice",
+    "prompt": "“Keeps drinks cold ALL week” is a…",
+    "options": [
+     "promise you should question",
+     "proven fact",
+     "question",
+     "recipe"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A big promise without proof.",
+     "zh": "缺少证据的承诺。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SUPER SIP BOTTLE",
+      "The coolest kids carry one!",
+      "Keeps drinks cold ALL week!",
+      "Only $9.99 · Today only"
+     ]
+    }
+   },
+   {
+    "id": "g5ad-3",
+    "type": "choice",
+    "prompt": "“Today only” is used to…",
+    "options": [
+     "make you hurry",
+     "help you think longer",
+     "lower the price forever",
+     "teach math"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It creates pressure.",
+     "zh": "制造紧迫感。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "poster",
+     "lines": [
+      "SUPER SIP BOTTLE",
+      "The coolest kids carry one!",
+      "Keeps drinks cold ALL week!",
+      "Only $9.99 · Today only"
+     ]
+    }
+   },
+   {
+    "id": "g5ad-4",
+    "type": "choice",
+    "prompt": "“You are so smart, you will choose Brand X!” uses…",
+    "options": [
+     "flattery",
+     "a comparison",
+     "a statistic",
+     "directions"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It praises you to persuade you.",
+     "zh": "奉承。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5ad-5",
+    "type": "choice",
+    "prompt": "“Twice as soft as other blankets!” uses…",
+    "options": [
+     "a comparison",
+     "flattery",
+     "a story",
+     "a command only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It compares products.",
+     "zh": "比较。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ad-6",
+    "type": "write",
+    "prompt": "Choose an ad you have seen. Name one technique and say whether you trust it.",
+    "zh": {
+     "zh": "选一个见过的广告，指出一个技巧并说是否可信"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I named the technique.",
+      "zh": "指出技巧"
+     },
+     {
+      "en": "I gave a reason.",
+      "zh": "给了理由"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-reading-poem",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Poetry",
+   "zh": "诗歌"
+  },
+  "passage": {
+   "title": "The Wind",
+   "sentences": [
+    "The wind came down my street to play,",
+    "it borrowed my cap and ran away.",
+    "It tickled the leaves until they spun,",
+    "then hid in the grass, as if for fun."
+   ],
+   "paragraphs": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "summary": {
+    "zh": "小诗：顽皮的风。"
+   }
+  },
+  "items": [
+   {
+    "id": "g5po-1",
+    "type": "choice",
+    "prompt": "What is the poem about?",
+    "options": [
+     "wind",
+     "a train",
+     "a dog",
+     "a school"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It moves leaves and caps.",
+     "zh": "写风。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5po-2",
+    "type": "choice",
+    "prompt": "The wind is described as if it were…",
+    "options": [
+     "a playful person",
+     "a rock",
+     "a number",
+     "a book"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It teases and borrows.",
+     "zh": "拟人。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5po-3",
+    "type": "choice",
+    "prompt": "Which words rhyme?",
+    "options": [
+     "play and away",
+     "wind and cap",
+     "leaves and street",
+     "my and the"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Same ending sound.",
+     "zh": "押韵。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5po-4",
+    "type": "write",
+    "prompt": "Write four lines about weather. Try to make two lines rhyme.",
+    "zh": {
+     "zh": "写四行天气小诗，尝试两行押韵"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 16,
+     "minSentences": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote four lines.",
+      "zh": "四行"
+     },
+     {
+      "en": "I tried a rhyme.",
+      "zh": "尝试押韵"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g5-reading-fluency",
+  "grade": 5,
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud",
+   "zh": "朗读练习"
+  },
+  "items": [
+   {
+    "id": "g5fl-1",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly.",
+    "text": "The first snow arrived on a Sunday night. By morning, the yard looked as smooth as a bedsheet. Leo pulled on his boots and stepped outside. Each step made a soft crunch. Near the fence, he found a line of tiny tracks. He followed them past the shed and around the garden, where a rabbit sat very still, watching him."
+   },
+   {
+    "id": "g5fl-2",
+    "type": "fluency",
+    "level": 3,
+    "prompt": "Read this information text aloud.",
+    "text": "Canada has many kinds of land. In the west, high mountains stretch toward the sky. The prairies are mostly wide and flat, with rich soil for growing grain. Much of the north and centre is covered by the Canadian Shield, a huge area of ancient rock, lakes and forests. These differences affect where people live and what work they do."
+   }
+  ]
+ }
+]

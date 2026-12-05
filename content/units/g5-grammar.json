@@ -1,0 +1,463 @@
+[
+ {
+  "id": "g5-grammar-words",
+  "grade": 5,
+  "subject": "grammar",
+  "title": {
+   "en": "Parts of speech",
+   "zh": "词性"
+  },
+  "items": [
+   {
+    "id": "g5gw-1",
+    "type": "choice",
+    "prompt": "Which word is a noun in “The puppy ran fast”?",
+    "options": [
+     "puppy",
+     "ran",
+     "fast",
+     "The"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A noun names a person, place or thing.",
+     "zh": "名词。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gw-2",
+    "type": "choice",
+    "prompt": "Which word is a verb in “Ravi paints a fence”?",
+    "options": [
+     "paints",
+     "Ravi",
+     "fence",
+     "a"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A verb shows action or being.",
+     "zh": "动词。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gw-3",
+    "type": "choice",
+    "prompt": "Which is an adjective in “We saw a tall tower”?",
+    "options": [
+     "tall",
+     "saw",
+     "tower",
+     "We"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It describes the tower.",
+     "zh": "形容词。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gw-4",
+    "type": "choice",
+    "prompt": "Which is an adverb in “She spoke softly”?",
+    "options": [
+     "softly",
+     "She",
+     "spoke",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It tells how she spoke.",
+     "zh": "副词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gw-5",
+    "type": "choice",
+    "prompt": "Which is a proper noun?",
+    "options": [
+     "Regina",
+     "city",
+     "river",
+     "school"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It names one particular place and takes a capital.",
+     "zh": "专有名词。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gw-6",
+    "type": "choice",
+    "prompt": "“___ are my friends.”",
+    "options": [
+     "They",
+     "Them",
+     "Their",
+     "Theirs"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They is a subject pronoun.",
+     "zh": "主格代词。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gw-7",
+    "type": "input",
+    "prompt": "Write the plural of “child”.",
+    "accept": [
+     "children"
+    ],
+    "explain": {
+     "en": "Irregular plural.",
+     "zh": "不规则复数。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gw-8",
+    "type": "input",
+    "prompt": "Write the plural of “leaf”.",
+    "accept": [
+     "leaves"
+    ],
+    "explain": {
+     "en": "f changes to ves.",
+     "zh": "f 变 ves。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gw-9",
+    "type": "input",
+    "prompt": "Write the plural of “city”.",
+    "accept": [
+     "cities"
+    ],
+    "explain": {
+     "en": "y changes to ies.",
+     "zh": "y 变 ies。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-grammar-verbs",
+  "grade": 5,
+  "subject": "grammar",
+  "title": {
+   "en": "Verbs: now, past and future",
+   "zh": "动词时间"
+  },
+  "items": [
+   {
+    "id": "g5gv-1",
+    "type": "choice",
+    "prompt": "Today I walk. Yesterday I ___.",
+    "options": [
+     "walked",
+     "walk",
+     "walking",
+     "will walk"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add -ed for the past.",
+     "zh": "过去式加 ed。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv-2",
+    "type": "choice",
+    "prompt": "Tomorrow we ___ a snow fort.",
+    "options": [
+     "will build",
+     "built",
+     "building",
+     "builds"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Future uses will.",
+     "zh": "将来用 will。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv-3",
+    "type": "choice",
+    "prompt": "He ___ to music right now.",
+    "options": [
+     "is listening",
+     "listened",
+     "listen",
+     "will listened"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Happening now: is + -ing.",
+     "zh": "进行时。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv-4",
+    "type": "choice",
+    "prompt": "The birds ___ south every fall.",
+    "options": [
+     "fly",
+     "flies",
+     "flying",
+     "is fly"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Plural subject.",
+     "zh": "复数主语。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv-5",
+    "type": "choice",
+    "prompt": "My sister ___ breakfast every day.",
+    "options": [
+     "makes",
+     "make",
+     "making",
+     "are make"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Singular subject adds s.",
+     "zh": "单数加 s。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv-6",
+    "type": "input",
+    "prompt": "Write the past tense of “go”.",
+    "accept": [
+     "went"
+    ],
+    "explain": {
+     "en": "go → went.",
+     "zh": "不规则。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv-7",
+    "type": "input",
+    "prompt": "Write the past tense of “see”.",
+    "accept": [
+     "saw"
+    ],
+    "explain": {
+     "en": "see → saw.",
+     "zh": "不规则。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv-8",
+    "type": "input",
+    "prompt": "Write the past tense of “run”.",
+    "accept": [
+     "ran"
+    ],
+    "explain": {
+     "en": "run → ran.",
+     "zh": "不规则。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv-9",
+    "type": "input",
+    "prompt": "Write the past tense of “buy”.",
+    "accept": [
+     "bought"
+    ],
+    "explain": {
+     "en": "buy → bought.",
+     "zh": "不规则。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5gv-10",
+    "type": "order",
+    "prompt": "Build the sentence.",
+    "tokens": [
+     "We",
+     "did",
+     "not",
+     "finish",
+     "the",
+     "puzzle."
+    ],
+    "explain": {
+     "en": "did not + base verb.",
+     "zh": "否定句。"
+    },
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "g5-grammar-sentences",
+  "grade": 5,
+  "subject": "grammar",
+  "title": {
+   "en": "Sentences and punctuation",
+   "zh": "句子与标点"
+  },
+  "items": [
+   {
+    "id": "g5gs-1",
+    "type": "choice",
+    "prompt": "Which is a complete sentence?",
+    "options": [
+     "The bus arrived late.",
+     "Late because of snow.",
+     "The yellow bus.",
+     "Arriving at the school."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It has a subject and a verb.",
+     "zh": "主谓完整。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gs-2",
+    "type": "choice",
+    "prompt": "Which is written correctly?",
+    "options": [
+     "My friend Ana lives in Canada.",
+     "my friend ana lives in canada.",
+     "My friend ana lives in Canada.",
+     "My Friend Ana Lives in canada."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Names and countries take capitals.",
+     "zh": "大写。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gs-3",
+    "type": "choice",
+    "prompt": "Which end mark fits: “Where is the gym”",
+    "options": [
+     "?",
+     ".",
+     "!",
+     ","
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is a question.",
+     "zh": "问号。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gs-4",
+    "type": "choice",
+    "prompt": "Join with the best word: I wanted to skate, ___ the ice was too thin.",
+    "options": [
+     "but",
+     "so",
+     "because of",
+     "or"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It shows contrast.",
+     "zh": "转折。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gs-5",
+    "type": "choice",
+    "prompt": "Which uses commas correctly?",
+    "options": [
+     "I packed a hat, mitts, and a scarf.",
+     "I packed, a hat mitts and a scarf.",
+     "I packed a hat mitts, and, a scarf.",
+     "I, packed a hat mitts and a scarf."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Commas separate items.",
+     "zh": "列举逗号。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gs-6",
+    "type": "input",
+    "prompt": "Type the contraction for “I am”.",
+    "accept": [
+     "I'm",
+     "I’m"
+    ],
+    "explain": {
+     "en": "I am → I'm.",
+     "zh": "缩写。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gs-7",
+    "type": "input",
+    "prompt": "Type the contraction for “cannot”.",
+    "accept": [
+     "can't",
+     "can’t"
+    ],
+    "explain": {
+     "en": "cannot → can't.",
+     "zh": "缩写。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gs-8",
+    "type": "order",
+    "prompt": "Build the question.",
+    "tokens": [
+     "Can",
+     "you",
+     "help",
+     "me",
+     "find",
+     "the",
+     "library?"
+    ],
+    "explain": {
+     "en": "Can + subject + verb.",
+     "zh": "疑问句语序。"
+    },
+    "level": 2
+   }
+  ]
+ }
+]

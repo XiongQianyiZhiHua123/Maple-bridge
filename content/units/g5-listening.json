@@ -1,0 +1,280 @@
+[
+ {
+  "id": "g5-listening-library",
+  "grade": 5,
+  "subject": "listening",
+  "title": {
+   "en": "Library visit",
+   "zh": "听力：图书馆"
+  },
+  "passage": {
+   "title": "Library Visit",
+   "sentences": [
+    "Welcome to the library.",
+    "Today you may borrow up to three books.",
+    "You can keep them for two weeks.",
+    "When you finish, put them in the blue bin by the door.",
+    "If a book gets damaged, please tell me instead of fixing it yourself."
+   ],
+   "summary": {
+    "zh": "图书馆须知：可借三本两周，还到蓝箱，损坏要告知。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "g5ll-1",
+    "type": "choice",
+    "prompt": "How many books may students borrow?",
+    "options": [
+     "three",
+     "one",
+     "five",
+     "ten"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Listen for the number.",
+     "zh": "三本。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ll-2",
+    "type": "choice",
+    "prompt": "How long may they keep them?",
+    "options": [
+     "two weeks",
+     "two days",
+     "one month",
+     "a year"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Two weeks.",
+     "zh": "两周。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ll-3",
+    "type": "choice",
+    "prompt": "Where do returned books go?",
+    "options": [
+     "in the blue bin",
+     "on the floor",
+     "in a locker",
+     "under the desk"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The blue bin by the door.",
+     "zh": "蓝色箱子。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ll-4",
+    "type": "choice",
+    "prompt": "What if a book is damaged?",
+    "options": [
+     "tell the librarian",
+     "hide it",
+     "throw it away",
+     "tape it secretly"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Tell, do not fix it yourself.",
+     "zh": "告诉管理员。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-listening-weather",
+  "grade": 5,
+  "subject": "listening",
+  "title": {
+   "en": "Weather report",
+   "zh": "听力：天气预报"
+  },
+  "passage": {
+   "title": "Weather Report",
+   "sentences": [
+    "Good morning.",
+    "We will start the day cold and sunny.",
+    "Clouds will move in around noon, and light snow will begin in the afternoon.",
+    "The high today is minus eight degrees.",
+    "Remember your mitts and hat before you head out."
+   ],
+   "summary": {
+    "zh": "天气预报：上午晴冷，下午小雪，最高零下 8 度。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "g5lw-1",
+    "type": "choice",
+    "prompt": "What will the morning be like?",
+    "options": [
+     "cold and sunny",
+     "hot and rainy",
+     "foggy and warm",
+     "stormy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Cold with sunshine.",
+     "zh": "晴冷。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5lw-2",
+    "type": "choice",
+    "prompt": "When will snow begin?",
+    "options": [
+     "in the afternoon",
+     "in the morning",
+     "next week",
+     "at midnight"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Afternoon snow.",
+     "zh": "下午下雪。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5lw-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is the high temperature in degrees below zero? (type the number)",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "The high is minus eight.",
+     "zh": "最高零下 8 度。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5lw-4",
+    "type": "choice",
+    "prompt": "What advice is given?",
+    "options": [
+     "wear mitts and a hat",
+     "bring a swimsuit",
+     "water the lawn",
+     "stay up late"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Dress warmly.",
+     "zh": "注意保暖。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g5-listening-speech",
+  "grade": 5,
+  "subject": "listening",
+  "title": {
+   "en": "A class speech",
+   "zh": "听力：班级演讲"
+  },
+  "passage": {
+   "title": "A Box for Paper",
+   "sentences": [
+    "Every day, I see clean paper in our garbage can.",
+    "I think our class should have a recycling box beside the door.",
+    "It would take only a few seconds to use.",
+    "Over a year, we could save a mountain of paper from being wasted.",
+    "Will you help me try it for one month?"
+   ],
+   "summary": {
+    "zh": "演讲：建议班里设纸张回收箱，试行一个月。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "id": "g5ls-1",
+    "type": "choice",
+    "prompt": "What is the speaker's purpose?",
+    "options": [
+     "to persuade classmates to start a recycling box",
+     "to tell a ghost story",
+     "to sell a bike",
+     "to teach swimming"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The speaker asks for action.",
+     "zh": "说服设回收箱。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ls-2",
+    "type": "choice",
+    "prompt": "What problem is described?",
+    "options": [
+     "paper goes into the garbage",
+     "the room is too cold",
+     "there are no chairs",
+     "lunch is late"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Used paper is thrown out.",
+     "zh": "纸被扔进垃圾。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ls-3",
+    "type": "choice",
+    "prompt": "Which technique ends the speech?",
+    "options": [
+     "a question that invites listeners to join",
+     "an insult",
+     "a recipe",
+     "a list of prices"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It invites the audience.",
+     "zh": "邀请式提问。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g5ls-4",
+    "type": "speak",
+    "prompt": "Retell the speaker's idea in your own words and say if you agree.",
+    "zh": {
+     "zh": "用自己的话复述并表态"
+    },
+    "selfCheck": [
+     {
+      "en": "I retold the idea.",
+      "zh": "复述了"
+     },
+     {
+      "en": "I said why I agree or not.",
+      "zh": "说了理由"
+     }
+    ],
+    "level": 2
+   }
+  ]
+ }
+]

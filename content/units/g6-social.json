@@ -1,0 +1,2308 @@
+[
+ {
+  "id": "social-geography",
+  "subject": "social",
+  "title": {
+   "en": "Canada's land and regions",
+   "zh": "加拿大的地理"
+  },
+  "passage": {
+   "title": "A Very Large Country",
+   "sentences": [
+    "Canada is the second-largest country in the world by area.",
+    "It has ten provinces and three territories.",
+    "The capital city of Canada is Ottawa.",
+    "Canada touches three oceans: the Atlantic, the Pacific and the Arctic.",
+    "The land is very different from place to place.",
+    "In the west, tall mountains rise in British Columbia and Alberta.",
+    "The Prairies have wide, open land that is good for farming.",
+    "The Canadian Shield is a huge area of ancient rock, lakes and forests.",
+    "In the far north, winters are long and much of the ground stays frozen.",
+    "Where people live depends partly on the land and climate.",
+    "Most Canadians live in the southern part of the country, close to the border with the United States."
+   ],
+   "paragraphs": [
+    4,
+    5,
+    2
+   ],
+   "summary": {
+    "zh": "加拿大面积世界第二，有 10 省 3 地区，首都渥太华，濒临三大洋。各地地形差异大，多数人住在靠近美加边境的南部。"
+   }
+  },
+  "items": [
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many provinces does Canada have?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "Ten provinces and three territories.",
+     "zh": "10 个省，3 个地区。"
+    },
+    "id": "sgg-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the capital of Canada?",
+    "options": [
+     "Ottawa",
+     "Toronto",
+     "Vancouver",
+     "Regina"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Regina is the capital of Saskatchewan.",
+     "zh": "Regina 是萨省省会。"
+    },
+    "id": "sgg-2",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which ocean is NOT mentioned as touching Canada?",
+    "options": [
+     "Indian",
+     "Atlantic",
+     "Pacific",
+     "Arctic"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Canada touches three oceans.",
+     "zh": "加拿大濒临三大洋。"
+    },
+    "id": "sgg-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which region is known for farming on wide, open land?",
+    "options": [
+     "the Prairies",
+     "the Canadian Shield",
+     "the far north",
+     "the western mountains"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "id": "sgg-4",
+    "level": 1
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that describes the Canadian Shield.",
+    "answer": 7,
+    "explain": {
+     "en": "It names rock, lakes and forests.",
+     "zh": "古老岩石、湖泊和森林。"
+    },
+    "id": "sgg-5",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells where most Canadians live.",
+    "answer": 10,
+    "explain": {
+     "en": "In the south, near the border.",
+     "zh": "南部靠近边境。"
+    },
+    "id": "sgg-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why might fewer people live in the far north?",
+    "options": [
+     "The climate is very cold",
+     "There is no land",
+     "It is not part of Canada",
+     "There are no lakes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Climate affects where people live.",
+     "zh": "气候影响居住选择。"
+    },
+    "id": "sgg-7",
+    "level": 3
+   },
+   {
+    "type": "write",
+    "prompt": "How does the land or climate where you live change daily life? Give an example.",
+    "zh": {
+     "zh": "你住的地方，地形或气候怎样影响日常生活？举例说明"
+    },
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2,
+     "useAny": [
+      "because",
+      "so",
+      "for example"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I named a place.",
+      "zh": "写出了地点"
+     },
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "解释了原因"
+     }
+    ],
+    "id": "sgg-8",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "social-government",
+  "subject": "social",
+  "title": {
+   "en": "How Canada is governed",
+   "zh": "政府与法律"
+  },
+  "passage": {
+   "title": "Who Makes the Decisions?",
+   "sentences": [
+    "Canada is a parliamentary democracy and a constitutional monarchy.",
+    "This means that citizens elect representatives, while the King is the head of state.",
+    "The Governor General represents the King in Canada.",
+    "Parliament has three parts: the Crown, the Senate and the House of Commons.",
+    "Members of the House of Commons are elected, but senators are appointed.",
+    "The Prime Minister leads the federal government.",
+    "A new law begins as a bill.",
+    "The bill must be passed by both the House of Commons and the Senate.",
+    "After that, it receives Royal Assent and becomes law.",
+    "Canada also has provincial, territorial and local governments.",
+    "The federal government handles matters such as national defence, while provinces look after schools and health care.",
+    "Cities and towns manage services such as parks and local roads."
+   ],
+   "paragraphs": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "summary": {
+    "zh": "加拿大是议会民主和君主立宪制国家。议会由国王、参议院、众议院组成；法案经两院通过并获御准成为法律。联邦、省、市各管不同事务。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who is the head of state in Canada?",
+    "options": [
+     "the King",
+     "the Prime Minister",
+     "a mayor",
+     "a senator"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The Prime Minister leads the government.",
+     "zh": "总理领导政府，国王是国家元首。"
+    },
+    "id": "sgv-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which members are elected?",
+    "options": [
+     "members of the House of Commons",
+     "senators",
+     "the Governor General",
+     "the King"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Senators are appointed.",
+     "zh": "参议员是任命的。"
+    },
+    "id": "sgv-2",
+    "level": 2
+   },
+   {
+    "type": "order",
+    "prompt": "How does a bill become law? Put the steps in order.",
+    "tokens": [
+     "A bill is introduced.",
+     "Both houses pass it.",
+     "It receives Royal Assent.",
+     "It is now a law."
+    ],
+    "explain": {
+     "en": "Both houses must pass it before Royal Assent.",
+     "zh": "两院通过后才能御准。"
+    },
+    "id": "sgv-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which level of government looks after schools?",
+    "options": [
+     "provincial",
+     "federal",
+     "city",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the last paragraph.",
+     "zh": "见最后一段。"
+    },
+    "id": "sgv-4",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Who would you contact about a broken swing in a city park?",
+    "options": [
+     "the city government",
+     "the Senate",
+     "the Governor General",
+     "the federal army"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Cities manage parks.",
+     "zh": "公园归市政府管。"
+    },
+    "id": "sgv-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "National defence is the job of the…",
+    "options": [
+     "federal government",
+     "city government",
+     "school board",
+     "neighbourhood"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It affects the whole country.",
+     "zh": "国防归联邦。"
+    },
+    "id": "sgv-6",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains what happens after both houses pass a bill.",
+    "answer": 8,
+    "explain": {
+     "en": "It receives Royal Assent.",
+     "zh": "获得御准。"
+    },
+    "id": "sgv-7",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Why do you think a country needs different levels of government?",
+    "zh": {
+     "zh": "你认为国家为什么需要不同层级的政府？"
+    },
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2,
+     "useAny": [
+      "because",
+      "so",
+      "for example"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I named two levels.",
+      "zh": "写出两个层级"
+     },
+     {
+      "en": "I gave a reason.",
+      "zh": "给了理由"
+     },
+     {
+      "en": "I gave an example of a job.",
+      "zh": "举了职责例子"
+     }
+    ],
+    "id": "sgv-8",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "social-citizenship",
+  "subject": "social",
+  "title": {
+   "en": "Rights and responsibilities",
+   "zh": "权利、责任与公民"
+  },
+  "passage": {
+   "title": "Being Part of a Community",
+   "sentences": [
+    "In 1982, the Canadian Charter of Rights and Freedoms became part of the Constitution.",
+    "It protects freedoms such as freedom of religion and freedom of expression.",
+    "It also says that every individual is equal before the law.",
+    "Rights come with responsibilities.",
+    "People are expected to obey laws and respect the rights of others.",
+    "Many people also help their communities by volunteering.",
+    "Canadian citizens who are at least 18 years old may vote in federal elections.",
+    "Children cannot vote yet, but they can still take part.",
+    "They can share ideas, join school councils and help care for the environment."
+   ],
+   "paragraphs": [
+    3,
+    3,
+    3
+   ],
+   "summary": {
+    "zh": "1982 年《权利与自由宪章》写入宪法，保护宗教、表达自由和法律面前平等。权利伴随责任。18 岁以上公民可在联邦选举投票。"
+   }
+  },
+  "items": [
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year did the Charter become part of the Constitution?",
+    "accept": [
+     "1982"
+    ],
+    "explain": {
+     "en": "See the first sentence.",
+     "zh": "见第一句。"
+    },
+    "id": "sct-1",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a right protected by the Charter?",
+    "options": [
+     "freedom of expression",
+     "free ice cream",
+     "no homework",
+     "owning any pet"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The Charter protects basic freedoms.",
+     "zh": "宪章保护基本自由。"
+    },
+    "id": "sct-2",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a responsibility?",
+    "options": [
+     "obeying laws",
+     "choosing a favourite colour",
+     "watching movies",
+     "sleeping late"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Responsibilities are things we should do.",
+     "zh": "责任是应当做的事。"
+    },
+    "id": "sct-3",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How old must a citizen be to vote in a federal election?",
+    "accept": [
+     "18"
+    ],
+    "explain": {
+     "en": "At least 18.",
+     "zh": "至少 18 岁。"
+    },
+    "id": "sct-4",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap a sentence that shows how children can take part.",
+    "answer": 8,
+    "explain": {
+     "en": "Children can share ideas and join councils.",
+     "zh": "孩子可以建言、参加学生会。"
+    },
+    "id": "sct-5",
+    "also": [
+     7
+    ],
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "“Equal before the law” means…",
+    "options": [
+     "the law applies fairly to everyone",
+     "everyone is the same height",
+     "only adults have rights",
+     "laws are optional"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "No one is above or below the law.",
+     "zh": "法律对所有人一视同仁。"
+    },
+    "id": "sct-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is an example of volunteering?",
+    "options": [
+     "helping at a food bank without pay",
+     "being paid to deliver mail",
+     "buying groceries",
+     "riding a bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Volunteers are not paid.",
+     "zh": "志愿服务不拿报酬。"
+    },
+    "id": "sct-7",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Name one right and one responsibility you have at school. Explain why they matter.",
+    "zh": {
+     "zh": "写出你在学校的一项权利和一项责任，并说明重要性"
+    },
+    "checks": {
+     "minWords": 30,
+     "minSentences": 3,
+     "useAny": [
+      "because",
+      "so"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I named one right.",
+      "zh": "写了权利"
+     },
+     {
+      "en": "I named one responsibility.",
+      "zh": "写了责任"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明了原因"
+     }
+    ],
+    "id": "sct-8",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "social-indigenous",
+  "subject": "social",
+  "title": {
+   "en": "Indigenous peoples and treaties",
+   "zh": "原住民与条约"
+  },
+  "passage": {
+   "title": "The First Peoples of This Land",
+   "sentences": [
+    "Indigenous peoples have lived on this land for thousands of years.",
+    "Today, the Constitution recognizes three groups: First Nations, Inuit and Métis.",
+    "Each group includes communities with their own histories, languages and ways of life.",
+    "Treaties are formal agreements between Indigenous nations and the Crown.",
+    "Treaty 6 was first signed in 1876 and covers central parts of what are now Saskatchewan and Alberta.",
+    "Treaties are still important today, and many people say, “We are all treaty people.”",
+    "For more than a century, many Indigenous children were sent to residential schools.",
+    "They were taken away from their families and were often not allowed to speak their own languages.",
+    "This caused deep harm that still affects families.",
+    "In 2015, the Truth and Reconciliation Commission shared 94 Calls to Action.",
+    "Every year on September 30, Canada marks the National Day for Truth and Reconciliation, and many people wear orange."
+   ],
+   "paragraphs": [
+    3,
+    3,
+    3,
+    2
+   ],
+   "summary": {
+    "zh": "原住民在这片土地生活了数千年，宪法承认第一民族、因纽特人和梅蒂人。六号条约 1876 年首次签署。寄宿学校造成深重伤害。2015 年发布 94 项行动呼吁；每年 9 月 30 日是真相与和解日。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which are the three groups recognized in the Constitution?",
+    "options": [
+     "First Nations, Inuit and Métis",
+     "French, English and Irish",
+     "Prairie, Coast and Shield",
+     "Federal, Provincial and City"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "见第二句。"
+    },
+    "id": "sin-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a treaty?",
+    "options": [
+     "a formal agreement between nations",
+     "a kind of food",
+     "a school subject",
+     "a type of boat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Treaties set out promises.",
+     "zh": "条约是正式协议。"
+    },
+    "id": "sin-2",
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year was Treaty 6 first signed?",
+    "accept": [
+     "1876"
+    ],
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "id": "sin-3",
+    "level": 2
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap a sentence that shows how residential schools harmed children.",
+    "answer": 7,
+    "explain": {
+     "en": "Children were separated from family and language.",
+     "zh": "孩子被迫离开家庭和母语。"
+    },
+    "id": "sin-4",
+    "also": [
+     8
+    ],
+    "level": 2
+   },
+   {
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many Calls to Action did the Commission share?",
+    "accept": [
+     "94"
+    ],
+    "explain": {
+     "en": "There are 94 Calls to Action.",
+     "zh": "共 94 项。"
+    },
+    "id": "sin-5",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour do many people wear on September 30?",
+    "options": [
+     "orange",
+     "green",
+     "purple",
+     "white"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is also known as Orange Shirt Day.",
+     "zh": "这天也叫橙衫日。"
+    },
+    "id": "sin-6",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What does “reconciliation” involve?",
+    "options": [
+     "learning the truth and repairing relationships",
+     "forgetting the past",
+     "winning a game",
+     "moving to a new city"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It begins with facing the truth.",
+     "zh": "从正视真相开始，修复关系。"
+    },
+    "id": "sin-7",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Why do you think it is important to learn about treaties and residential schools?",
+    "zh": {
+     "zh": "你认为为什么要了解条约和寄宿学校的历史？"
+    },
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2,
+     "useAny": [
+      "because",
+      "so"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I used a fact from the article.",
+      "zh": "用了文章中的事实"
+     },
+     {
+      "en": "I explained my thinking.",
+      "zh": "解释了看法"
+     },
+     {
+      "en": "I wrote respectfully.",
+      "zh": "语气尊重"
+     }
+    ],
+    "id": "sin-8",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "social-world",
+  "subject": "social",
+  "title": {
+   "en": "Canada and the world",
+   "zh": "加拿大与世界"
+  },
+  "passage": {
+   "title": "Connected to Other Countries",
+   "sentences": [
+    "Canada is connected to other countries in many ways.",
+    "It trades goods and services around the world.",
+    "The United States is Canada's largest trading partner.",
+    "Canada sends out products such as oil, wheat, potash and lumber.",
+    "It also buys goods that are made in other places, such as many kinds of fruit in winter.",
+    "Canada is a member of the United Nations, which works for peace and cooperation.",
+    "It also belongs to the Commonwealth and La Francophonie.",
+    "People connect countries too.",
+    "Newcomers bring languages, foods and ideas, and these help shape Canadian communities.",
+    "Canadians also send help when disasters happen in other parts of the world."
+   ],
+   "paragraphs": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "summary": {
+    "zh": "加拿大通过贸易、国际组织和人员往来与世界相连。美国是最大贸易伙伴；加拿大是联合国、英联邦和法语国家组织成员。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who is Canada's largest trading partner?",
+    "options": [
+     "the United States",
+     "Brazil",
+     "Egypt",
+     "Australia"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the third sentence.",
+     "zh": "见第三句。"
+    },
+    "id": "swd-1",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is something Canada sends to other countries?",
+    "options": [
+     "wheat",
+     "bananas",
+     "coffee beans",
+     "pineapples"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Canada grows a lot of wheat.",
+     "zh": "加拿大大量出口小麦。"
+    },
+    "id": "swd-2",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "“Export” means…",
+    "options": [
+     "to sell goods to another country",
+     "to buy goods from another country",
+     "to keep goods at home",
+     "to throw goods away"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Ex- means out.",
+     "zh": "出口。"
+    },
+    "id": "swd-3",
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the United Nations work for?",
+    "options": [
+     "peace and cooperation",
+     "selling cars",
+     "making movies",
+     "one single language"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the third paragraph.",
+     "zh": "见第三段。"
+    },
+    "id": "swd-4",
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Why does Canada buy some fruit from other places in winter?",
+    "options": [
+     "Many fruits cannot grow outdoors here in winter",
+     "Canadians do not like fruit",
+     "Trade is not allowed",
+     "Fruit is made in factories"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Climate affects what can grow.",
+     "zh": "气候限制种植。"
+    },
+    "id": "swd-5",
+    "level": 3
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells how newcomers help shape communities.",
+    "answer": 8,
+    "explain": {
+     "en": "They bring languages, foods and ideas.",
+     "zh": "带来语言、饮食和想法。"
+    },
+    "id": "swd-6",
+    "level": 2
+   },
+   {
+    "type": "write",
+    "prompt": "Name one way you are connected to another country. Explain it.",
+    "zh": {
+     "zh": "写一种你与另一个国家的联系并说明"
+    },
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2,
+     "useAny": [
+      "because",
+      "also",
+      "for example"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I named a country.",
+      "zh": "写出了国家"
+     },
+     {
+      "en": "I described the connection.",
+      "zh": "描述了联系"
+     },
+     {
+      "en": "I gave a detail.",
+      "zh": "给了细节"
+     }
+    ],
+    "id": "swd-7",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "social-brazil",
+  "subject": "social",
+  "title": {
+   "en": "Atlantic neighbour: Brazil",
+   "zh": "大西洋邻国：巴西"
+  },
+  "passage": {
+   "title": "Brazil",
+   "sentences": [
+    "Brazil is the largest country in South America, and its eastern coast faces the Atlantic Ocean.",
+    "Its capital city is Brasília.",
+    "Portuguese is the official language.",
+    "Brazil's culture has been shaped by Indigenous, Portuguese, African and many other peoples.",
+    "Music and dance such as samba are well known, especially at Carnival.",
+    "Much of the Amazon rainforest lies in Brazil.",
+    "Many Indigenous communities live there and have deep knowledge of the forest.",
+    "People disagree about how to use the land while protecting it."
+   ],
+   "paragraphs": [
+    2,
+    3,
+    3
+   ],
+   "summary": {
+    "zh": "巴西是南美最大国家，官方语言葡萄牙语，文化多元，亚马孙雨林大部分在其境内。"
+   }
+  },
+  "items": [
+   {
+    "id": "sbr-1",
+    "type": "choice",
+    "prompt": "What is the capital of Brazil?",
+    "options": [
+     "Brasília",
+     "Rio de Janeiro",
+     "Lisbon",
+     "Accra"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the first paragraph.",
+     "zh": "见第一段。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-2",
+    "type": "choice",
+    "prompt": "What is the official language of Brazil?",
+    "options": [
+     "Portuguese",
+     "Spanish",
+     "English",
+     "French"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second paragraph.",
+     "zh": "见第二段。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Brazil has diverse roots.",
+    "explain": {
+     "en": "It names several groups of peoples.",
+     "zh": "列出了多个族群。"
+    },
+    "level": 2,
+    "answer": 3
+   },
+   {
+    "id": "sbr-4",
+    "type": "choice",
+    "prompt": "Why might Indigenous knowledge help protect the rainforest?",
+    "options": [
+     "People who live there understand how the forest works",
+     "The forest has no animals",
+     "It only snows there",
+     "Nobody lives nearby"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Long experience builds deep knowledge.",
+     "zh": "长期生活积累知识。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sbr-5",
+    "type": "write",
+    "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
+    "zh": {
+     "zh": "比较该国与你社区的一项生活或文化：一个相同点、一个不同点"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 3,
+     "useAny": [
+      "both",
+      "however",
+      "but",
+      "also"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I gave one similarity.",
+      "zh": "写了一个相同点"
+     },
+     {
+      "en": "I gave one difference.",
+      "zh": "写了一个不同点"
+     },
+     {
+      "en": "I avoided saying one is better.",
+      "zh": "没有评判高下"
+     }
+    ]
+   }
+  ],
+  "focus": "Saskatchewan focus"
+ },
+ {
+  "id": "social-iceland",
+  "subject": "social",
+  "title": {
+   "en": "Atlantic neighbour: Iceland",
+   "zh": "大西洋邻国：冰岛"
+  },
+  "passage": {
+   "title": "Iceland",
+   "sentences": [
+    "Iceland is an island country in the North Atlantic Ocean.",
+    "Its capital is Reykjavík, and its main language is Icelandic.",
+    "The land has volcanoes, glaciers and hot springs.",
+    "People use heat from under the ground, called geothermal energy, to warm many homes.",
+    "Iceland's parliament, the Althing, was first formed around the year 930.",
+    "Fishing has long been important to the way of life, and old stories called sagas are still read today."
+   ],
+   "paragraphs": [
+    2,
+    2,
+    2
+   ],
+   "summary": {
+    "zh": "冰岛是北大西洋岛国，有火山、冰川和温泉，用地热供暖；议会约 930 年建立。"
+   }
+  },
+  "items": [
+   {
+    "id": "sic-1",
+    "type": "choice",
+    "prompt": "What is the capital of Iceland?",
+    "options": [
+     "Reykjavík",
+     "Oslo",
+     "Brasília",
+     "Accra"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the first paragraph.",
+     "zh": "见第一段。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sic-2",
+    "type": "choice",
+    "prompt": "What is geothermal energy?",
+    "options": [
+     "heat from under the ground",
+     "power from the wind",
+     "light from the moon",
+     "heat from burning paper"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The sentence defines the term.",
+     "zh": "句中给出定义。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sic-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows how the land helps people stay warm.",
+    "explain": {
+     "en": "Underground heat warms homes.",
+     "zh": "地热供暖。"
+    },
+    "level": 2,
+    "answer": 3
+   },
+   {
+    "id": "sic-4",
+    "type": "choice",
+    "prompt": "How does Iceland's natural environment affect daily life?",
+    "options": [
+     "People can use underground heat in their homes",
+     "People cannot fish",
+     "There is no water",
+     "Everyone lives in a rainforest"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Environment shapes ways of life.",
+     "zh": "环境影响生活方式。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sic-5",
+    "type": "write",
+    "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
+    "zh": {
+     "zh": "比较该国与你社区的一项生活或文化：一个相同点、一个不同点"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 3,
+     "useAny": [
+      "both",
+      "however",
+      "but",
+      "also"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I gave one similarity.",
+      "zh": "写了一个相同点"
+     },
+     {
+      "en": "I gave one difference.",
+      "zh": "写了一个不同点"
+     },
+     {
+      "en": "I avoided saying one is better.",
+      "zh": "没有评判高下"
+     }
+    ]
+   }
+  ],
+  "focus": "Saskatchewan focus"
+ },
+ {
+  "id": "social-ghana",
+  "subject": "social",
+  "title": {
+   "en": "Atlantic neighbour: Ghana",
+   "zh": "大西洋邻国：加纳"
+  },
+  "passage": {
+   "title": "Ghana",
+   "sentences": [
+    "Ghana is a country in West Africa on the Atlantic coast.",
+    "Its capital is Accra.",
+    "English is the official language, and many people also speak Twi, Ewe, Ga or other languages.",
+    "Kente is a colourful woven cloth, and its patterns can carry meanings.",
+    "Ghana is one of the world's major growers of cocoa, which is used to make chocolate.",
+    "In 1957, Ghana became independent from British rule."
+   ],
+   "paragraphs": [
+    2,
+    2,
+    2
+   ],
+   "summary": {
+    "zh": "加纳位于西非大西洋沿岸，官方语言英语，另有多种语言；肯特布有名；可可主产国之一；1957 年独立。"
+   }
+  },
+  "items": [
+   {
+    "id": "sgh-1",
+    "type": "choice",
+    "prompt": "What is the capital of Ghana?",
+    "options": [
+     "Accra",
+     "Kente",
+     "Brasília",
+     "Reykjavík"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the first paragraph.",
+     "zh": "见第一段。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgh-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year did Ghana become independent?",
+    "accept": [
+     "1957"
+    ],
+    "explain": {
+     "en": "See the last sentence.",
+     "zh": "见最后一句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgh-3",
+    "type": "choice",
+    "prompt": "Cocoa is used to make…",
+    "options": [
+     "chocolate",
+     "glass",
+     "paper",
+     "steel"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage says so.",
+     "zh": "文中说明。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgh-4",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows many languages are spoken.",
+    "explain": {
+     "en": "It lists several languages.",
+     "zh": "列出多种语言。"
+    },
+    "level": 2,
+    "answer": 2
+   },
+   {
+    "id": "sgh-5",
+    "type": "choice",
+    "prompt": "What does “its patterns can carry meanings” suggest about kente?",
+    "options": [
+     "It can express ideas as well as look beautiful",
+     "It is only used as paper",
+     "It has no colour",
+     "Everyone must wear it daily"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Patterns communicate ideas.",
+     "zh": "图案可表达含义。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sgh-6",
+    "type": "write",
+    "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
+    "zh": {
+     "zh": "比较该国与你社区的一项生活或文化：一个相同点、一个不同点"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 3,
+     "useAny": [
+      "both",
+      "however",
+      "but",
+      "also"
+     ],
+     "useMin": 1
+    },
+    "selfCheck": [
+     {
+      "en": "I gave one similarity.",
+      "zh": "写了一个相同点"
+     },
+     {
+      "en": "I gave one difference.",
+      "zh": "写了一个不同点"
+     },
+     {
+      "en": "I avoided saying one is better.",
+      "zh": "没有评判高下"
+     }
+    ]
+   }
+  ],
+  "focus": "Saskatchewan focus"
+ },
+ {
+  "id": "social-values",
+  "subject": "social",
+  "title": {
+   "en": "Beliefs, culture and place",
+   "zh": "信念、文化与地方"
+  },
+  "passage": {
+   "title": "What shapes our values",
+   "sentences": [
+    "A value is something a person believes is important, such as honesty or sharing.",
+    "Families, language, faith, friends and community can all shape values.",
+    "Place matters too.",
+    "Where winters are long and hard, people may especially value helping neighbours.",
+    "Values can differ, and people can learn from one another."
+   ],
+   "summary": {
+    "zh": "价值观受家庭、语言、信仰、朋友、社区和地理环境影响，各不相同。"
+   }
+  },
+  "items": [
+   {
+    "id": "svl-1",
+    "type": "choice",
+    "prompt": "What is a value?",
+    "options": [
+     "something a person believes is important",
+     "a price in a store",
+     "a kind of map",
+     "a law of nature"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The first sentence defines it.",
+     "zh": "首句定义。"
+    },
+    "level": 1
+   },
+   {
+    "id": "svl-2",
+    "type": "choice",
+    "prompt": "How can place shape values?",
+    "options": [
+     "Hard winters may make helping neighbours important",
+     "Place never matters",
+     "Maps choose values",
+     "Weather writes laws"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage gives this example.",
+     "zh": "文中例子。"
+    },
+    "level": 2
+   },
+   {
+    "id": "svl-3",
+    "type": "choice",
+    "prompt": "Two classmates value different things. What is respectful?",
+    "options": [
+     "listen and ask why it matters to them",
+     "say one is wrong",
+     "stop talking to them",
+     "laugh"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Understanding comes from listening.",
+     "zh": "先倾听。"
+    },
+    "level": 2
+   },
+   {
+    "id": "svl-4",
+    "type": "write",
+    "prompt": "Name one value you hold. How did your family or a place help shape it?",
+    "zh": {
+     "zh": "说一个你的价值观，以及家庭或地方如何影响它"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-trade",
+  "subject": "social",
+  "title": {
+   "en": "A connected world",
+   "zh": "相互依存的世界"
+  },
+  "passage": {
+   "title": "Where things come from",
+   "sentences": [
+    "Many things you use each day travel long distances.",
+    "Bananas in a Saskatoon store may be grown in Central or South America.",
+    "Saskatchewan sells wheat, canola and potash to other countries.",
+    "Trade means countries depend on one another.",
+    "When a storm or other problem stops shipments, prices and choices can change far away."
+   ],
+   "summary": {
+    "zh": "贸易使各国相互依存：香蕉进口、萨省出口小麦、油菜籽和钾肥。"
+   }
+  },
+  "items": [
+   {
+    "id": "str-1",
+    "type": "choice",
+    "prompt": "Which is something Saskatchewan sells to the world?",
+    "options": [
+     "potash",
+     "bananas",
+     "cocoa",
+     "pineapples"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the third sentence.",
+     "zh": "见第三句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "str-2",
+    "type": "choice",
+    "prompt": "What does interdependence mean?",
+    "options": [
+     "countries rely on one another",
+     "every country works alone",
+     "no one trades",
+     "only one country has food"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Trade creates reliance.",
+     "zh": "相互依赖。"
+    },
+    "level": 2
+   },
+   {
+    "id": "str-3",
+    "type": "choice",
+    "prompt": "A drought lowers a crop in one country. What might happen elsewhere?",
+    "options": [
+     "prices could rise",
+     "nothing can ever change",
+     "the sun gets hotter",
+     "schools must close"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Less supply can raise prices.",
+     "zh": "供应少价格涨。"
+    },
+    "level": 3
+   },
+   {
+    "id": "str-4",
+    "type": "choice",
+    "prompt": "Fair trade mainly tries to…",
+    "options": [
+     "give producers fairer pay and conditions",
+     "make goods free",
+     "stop all trade",
+     "hide where goods come from"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It focuses on producers.",
+     "zh": "关注生产者待遇。"
+    },
+    "level": 2
+   },
+   {
+    "id": "str-5",
+    "type": "write",
+    "prompt": "Find a label on food or clothing. Where was it made, and how does that connect you to that place?",
+    "zh": {
+     "zh": "找一个产地标签，说说它如何把你和那里联系起来"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-change",
+  "subject": "social",
+  "title": {
+   "en": "Cultural change",
+   "zh": "文化变迁"
+  },
+  "passage": {
+   "title": "Cultures change",
+   "sentences": [
+    "Cultures are not frozen.",
+    "They change when people move, trade, invent new tools or share ideas.",
+    "Phones changed how many young people talk with friends.",
+    "Some change brings new choices, while some can make a language or tradition harder to keep.",
+    "Young people often help by learning from Elders or grandparents and sharing in new ways."
+   ],
+   "summary": {
+    "zh": "文化因迁移、贸易、技术和交流而变化；青年可以向长辈学习并传承。"
+   }
+  },
+  "items": [
+   {
+    "id": "scg-1",
+    "type": "choice",
+    "prompt": "Which can cause cultural change?",
+    "options": [
+     "new technology",
+     "nothing at all",
+     "only the weather in one day",
+     "a single pencil"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage lists causes.",
+     "zh": "文中列出原因。"
+    },
+    "level": 1
+   },
+   {
+    "id": "scg-2",
+    "type": "choice",
+    "prompt": "What example of change is given?",
+    "options": [
+     "phones changed how youth talk",
+     "mountains moved",
+     "school ended",
+     "rivers froze"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the third sentence.",
+     "zh": "见第三句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "scg-3",
+    "type": "choice",
+    "prompt": "Why might a language become harder to keep?",
+    "options": [
+     "fewer people use it every day",
+     "dictionaries are heavy",
+     "it has too many vowels",
+     "maps change"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use keeps a language alive.",
+     "zh": "缺少日常使用。"
+    },
+    "level": 3
+   },
+   {
+    "id": "scg-4",
+    "type": "choice",
+    "prompt": "How can young people respond?",
+    "options": [
+     "learn from Elders or grandparents and share",
+     "forget everything",
+     "refuse all change",
+     "copy only others"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The last sentence says so.",
+     "zh": "末句。"
+    },
+    "level": 2
+   },
+   {
+    "id": "scg-5",
+    "type": "write",
+    "prompt": "Describe one tradition in your family that has changed or stayed the same.",
+    "zh": {
+     "zh": "描述家里一个变了或保留下来的传统"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-settlement",
+  "subject": "social",
+  "title": {
+   "en": "Land and settlement",
+   "zh": "土地与定居"
+  },
+  "passage": {
+   "title": "Where people live",
+   "sentences": [
+    "People have often settled near fresh water, good soil and routes for travel.",
+    "Rivers provided drinking water and transportation.",
+    "On the Prairies, many towns grew along railway lines.",
+    "Mountains, deserts and very cold places usually have fewer people.",
+    "People also change the land by building dams, farms, roads and cities."
+   ],
+   "summary": {
+    "zh": "人们多在水源、沃土和交通线附近定居；草原城镇沿铁路发展；人类也改变土地。"
+   }
+  },
+  "items": [
+   {
+    "id": "sst-1",
+    "type": "choice",
+    "prompt": "Why were rivers important?",
+    "options": [
+     "drinking water and travel",
+     "they stopped all travel",
+     "they made mountains",
+     "they grew railways"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "见第二句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-2",
+    "type": "choice",
+    "prompt": "Along what did many Prairie towns grow?",
+    "options": [
+     "railway lines",
+     "glaciers",
+     "coral reefs",
+     "volcanoes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Railways moved people and grain.",
+     "zh": "铁路。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-3",
+    "type": "choice",
+    "prompt": "Which is a way people change the land?",
+    "options": [
+     "building a dam",
+     "a sunrise",
+     "the tide",
+     "an earthquake"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A dam is built by people.",
+     "zh": "人为改变。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sst-4",
+    "type": "choice",
+    "prompt": "A new town is planned. Which site is likely best?",
+    "options": [
+     "near fresh water and a road",
+     "on steep bare rock far from water",
+     "in the middle of a glacier",
+     "where nothing can be delivered"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Water and transport support life.",
+     "zh": "水和交通。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sst-5",
+    "type": "write",
+    "prompt": "Why do you think your town or city grew where it is?",
+    "zh": {
+     "zh": "你的城镇为什么建在那里"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-time-space",
+  "subject": "social",
+  "title": {
+   "en": "Finding our way in time and space",
+   "zh": "时间与方位"
+  },
+  "passage": {
+   "title": "Knowing where and when",
+   "sentences": [
+    "People have found many ways to know where they are and what time it is.",
+    "The sun, stars and landmarks helped travellers find direction.",
+    "Many Indigenous peoples have named months or moons after events in nature.",
+    "Calendars, clocks, compasses and maps are other tools.",
+    "Today, satellites help phones show our location."
+   ],
+   "summary": {
+    "zh": "人们用太阳、星星、地标、月相名称、历法、指南针、地图和卫星来定位和计时。"
+   }
+  },
+  "items": [
+   {
+    "id": "sts-1",
+    "type": "choice",
+    "prompt": "Where does the sun rise, roughly?",
+    "options": [
+     "in the east",
+     "in the north",
+     "in the west",
+     "in the south"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The sun rises in the east.",
+     "zh": "日出东方。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sts-2",
+    "type": "choice",
+    "prompt": "What does a map legend show?",
+    "options": [
+     "what the symbols mean",
+     "the author's age",
+     "tomorrow's weather",
+     "the price"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A legend explains symbols.",
+     "zh": "图例。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sts-3",
+    "type": "choice",
+    "prompt": "Lines of latitude run…",
+    "options": [
+     "east and west",
+     "north and south",
+     "only through Canada",
+     "up and down in a building"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They measure distance north or south of the equator.",
+     "zh": "纬线东西走向。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sts-4",
+    "type": "choice",
+    "prompt": "1867 is in which century?",
+    "options": [
+     "19th",
+     "18th",
+     "17th",
+     "20th"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "1801–1900 is the 19th century.",
+     "zh": "19 世纪。"
+    },
+    "level": 3
+   },
+   {
+    "id": "sts-5",
+    "type": "choice",
+    "prompt": "On a timeline, which comes first?",
+    "options": [
+     "1867",
+     "1982",
+     "2015",
+     "1999"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Smaller years are earlier.",
+     "zh": "年份小的在前。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sts-6",
+    "type": "write",
+    "prompt": "Compare two tools for finding your way. When is each useful?",
+    "zh": {
+     "zh": "比较两种定位工具及适用场合"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-roots",
+  "subject": "social",
+  "title": {
+   "en": "Today’s issues, past roots",
+   "zh": "现实问题的历史根源"
+  },
+  "passage": {
+   "title": "Looking back to understand",
+   "sentences": [
+    "Many issues today have roots in the past.",
+    "For many years, Indian residential schools separated Indigenous children from their families and tried to stop their languages and cultures.",
+    "This harm still affects people today.",
+    "Communities now work to bring languages back.",
+    "Understanding history helps people choose fair actions."
+   ],
+   "summary": {
+    "zh": "许多现实问题源于历史，例如寄宿学校的伤害影响至今；社区正努力复兴语言。"
+   }
+  },
+  "items": [
+   {
+    "id": "srt-1",
+    "type": "choice",
+    "prompt": "Why study the past when looking at an issue today?",
+    "options": [
+     "it helps explain how the issue began",
+     "the past never matters",
+     "it changes the date",
+     "it removes all problems"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Roots explain causes.",
+     "zh": "理解成因。"
+    },
+    "level": 1
+   },
+   {
+    "id": "srt-2",
+    "type": "choice",
+    "prompt": "What did residential schools try to stop?",
+    "options": [
+     "Indigenous languages and cultures",
+     "all farming",
+     "railway travel",
+     "winter sports"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the second sentence.",
+     "zh": "见第二句。"
+    },
+    "level": 2
+   },
+   {
+    "id": "srt-3",
+    "type": "choice",
+    "prompt": "What are many communities doing now?",
+    "options": [
+     "working to bring languages back",
+     "closing libraries",
+     "forgetting history",
+     "banning maps"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "第四句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "srt-4",
+    "type": "choice",
+    "prompt": "Which is a good question for finding an issue's roots?",
+    "options": [
+     "What happened earlier that led to this?",
+     "What colour is it?",
+     "How can I ignore it?",
+     "Who is tallest?"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It looks for causes over time.",
+     "zh": "追问之前发生了什么。"
+    },
+    "level": 3
+   },
+   {
+    "id": "srt-5",
+    "type": "write",
+    "prompt": "Choose an issue you know. What happened in the past that connects to it?",
+    "zh": {
+     "zh": "选一个问题，说说它和过去的联系"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-power",
+  "subject": "social",
+  "title": {
+   "en": "Power, fairness and privilege",
+   "zh": "权力、公平与特权"
+  },
+  "passage": {
+   "title": "Who has a say",
+   "sentences": [
+    "Power is the ability to influence what happens.",
+    "Authority is power that people or rules recognize, such as a referee's.",
+    "You also have power: you can include someone, speak up or help.",
+    "Privilege is an advantage some people have that others do not.",
+    "In Canada, citizens aged 18 or older can vote, and the Charter of Rights and Freedoms protects basic rights."
+   ],
+   "summary": {
+    "zh": "权力是影响事情的能力；权威是被认可的权力；特权是部分人拥有的优势；加拿大 18 岁以上公民可投票，宪章保护基本权利。"
+   }
+  },
+  "items": [
+   {
+    "id": "spw-1",
+    "type": "choice",
+    "prompt": "Which person has authority in a game?",
+    "options": [
+     "the referee",
+     "a passing bird",
+     "the ball",
+     "a spectator's coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The rules give the referee authority.",
+     "zh": "规则赋予。"
+    },
+    "level": 1
+   },
+   {
+    "id": "spw-2",
+    "type": "choice",
+    "prompt": "Which is a use of your own power?",
+    "options": [
+     "inviting someone who is left out",
+     "hiding a friend's bag",
+     "ignoring unfairness",
+     "breaking rules secretly"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Positive influence.",
+     "zh": "正面影响他人。"
+    },
+    "level": 2
+   },
+   {
+    "id": "spw-3",
+    "type": "choice",
+    "prompt": "Which is an example of privilege?",
+    "options": [
+     "speaking the main language when others are still learning it",
+     "having a name",
+     "being a person",
+     "breathing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It makes many things easier.",
+     "zh": "语言优势。"
+    },
+    "level": 3
+   },
+   {
+    "id": "spw-4",
+    "type": "choice",
+    "prompt": "What protects basic rights in Canada?",
+    "options": [
+     "the Charter of Rights and Freedoms",
+     "a bus schedule",
+     "a hockey rule book",
+     "a shopping list"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "末句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "spw-5",
+    "type": "choice",
+    "prompt": "How can power be shared fairly in a group?",
+    "options": [
+     "everyone gets a turn to speak and decide",
+     "the loudest decides",
+     "only one person talks",
+     "no rules at all"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Shared voice.",
+     "zh": "人人有发言权。"
+    },
+    "level": 2
+   },
+   {
+    "id": "spw-6",
+    "type": "write",
+    "prompt": "Tell about a time you or a character used power in a fair way.",
+    "zh": {
+     "zh": "讲一次公平使用权力的事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-injustice",
+  "subject": "social",
+  "title": {
+   "en": "When power is abused",
+   "zh": "权力滥用与受害者"
+  },
+  "passage": {
+   "title": "Remember and stand up",
+   "sentences": [
+    "Sometimes governments or groups use power to treat people unjustly.",
+    "During the Holocaust, Nazi Germany and its helpers murdered six million Jews, as well as many other people.",
+    "In Canada during the Second World War, Japanese Canadians were forced from their homes; the government apologized in 1988.",
+    "Remembering these events helps people notice unfair treatment early.",
+    "Speaking up and telling a trusted adult are ways to act."
+   ],
+   "summary": {
+    "zh": "权力滥用的例子：大屠杀中六百万犹太人遇害；二战时加拿大日裔被迫离家，政府 1988 年道歉。铭记并发声。"
+   }
+  },
+  "items": [
+   {
+    "id": "sij-1",
+    "type": "choice",
+    "prompt": "Who were forced from their homes in Canada during the Second World War?",
+    "options": [
+     "Japanese Canadians",
+     "all hockey players",
+     "all farmers",
+     "visitors from space"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "第三句。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sij-2",
+    "type": "choice",
+    "prompt": "When did the Canadian government apologize to them?",
+    "options": [
+     "1988",
+     "1867",
+     "1945",
+     "2015"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "1988 年。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sij-3",
+    "type": "choice",
+    "prompt": "Why do people remember the Holocaust?",
+    "options": [
+     "to honour victims and help prevent such crimes",
+     "to celebrate it",
+     "to forget it faster",
+     "to learn a game"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Remembrance honours and warns.",
+     "zh": "纪念与警示。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sij-4",
+    "type": "choice",
+    "prompt": "You see someone treated unfairly because of who they are. What is a safe action?",
+    "options": [
+     "tell a trusted adult and support the person",
+     "join in",
+     "film it to laugh",
+     "pretend it is fine"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Safe action with help.",
+     "zh": "告诉可信的大人并支持对方。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sij-5",
+    "type": "write",
+    "prompt": "Why is it important to speak up early when people are treated unfairly?",
+    "zh": {
+     "zh": "为什么要及早为不公发声"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-quality",
+  "subject": "social",
+  "title": {
+   "en": "Quality of life and action",
+   "zh": "生活质量与行动"
+  },
+  "passage": {
+   "title": "What makes a good life",
+   "sentences": [
+    "Quality of life means how well people can live.",
+    "Material factors are things such as food, housing and money.",
+    "Non-material factors include friendship, safety, belonging and free time.",
+    "A sustainable choice meets needs today without taking away what people will need later.",
+    "Small groups can start change by finding a need, making a plan and checking the results."
+   ],
+   "summary": {
+    "zh": "生活质量包括物质与非物质因素；可持续指满足当下而不损害未来；行动：找需求、定计划、查结果。"
+   }
+  },
+  "items": [
+   {
+    "id": "sql-1",
+    "type": "choice",
+    "prompt": "Which is a non-material factor?",
+    "options": [
+     "friendship",
+     "a house",
+     "bread",
+     "a coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It is not an object.",
+     "zh": "非物质。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-2",
+    "type": "choice",
+    "prompt": "Which is a material factor?",
+    "options": [
+     "housing",
+     "belonging",
+     "kindness",
+     "safety feelings"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A physical need.",
+     "zh": "物质。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-3",
+    "type": "choice",
+    "prompt": "A sustainable choice…",
+    "options": [
+     "meets needs now and protects the future",
+     "uses everything at once",
+     "ignores later needs",
+     "only saves money today"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "第四句。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sql-4",
+    "type": "order",
+    "prompt": "Put an action project in order.",
+    "tokens": [
+     "Find a need.",
+     "Make a plan.",
+     "Do the project.",
+     "Check the results."
+    ],
+    "explain": {
+     "en": "Need, plan, act, check.",
+     "zh": "需求、计划、行动、检查。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sql-5",
+    "type": "write",
+    "prompt": "Plan a small project to improve your school or neighbourhood. Say the need, two steps, and how you will check success.",
+    "zh": {
+     "zh": "策划一个小行动：需求、两个步骤、如何检验"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I named a need.",
+      "zh": "写出需求"
+     },
+     {
+      "en": "I gave two steps.",
+      "zh": "两个步骤"
+     },
+     {
+      "en": "I said how to check.",
+      "zh": "如何检验"
+     }
+    ]
+   }
+  ]
+ }
+]

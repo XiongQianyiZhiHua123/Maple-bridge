@@ -1,0 +1,382 @@
+{
+ "check": {
+  "en": "Check",
+  "sub": "检查"
+ },
+ "next": {
+  "en": "Next",
+  "sub": "下一题"
+ },
+ "skip": {
+  "en": "Skip for now",
+  "sub": "先跳过"
+ },
+ "back": {
+  "en": "Back",
+  "sub": "返回"
+ },
+ "listen": {
+  "en": "Listen",
+  "sub": "听"
+ },
+ "correct": {
+  "en": "Correct!",
+  "sub": "答对了"
+ },
+ "notYet": {
+  "en": "Not yet",
+  "sub": "还不对"
+ },
+ "answerIs": {
+  "en": "Answer",
+  "sub": "参考答案"
+ },
+ "iWasRight": {
+  "en": "I think I was right",
+  "sub": "我觉得我对了"
+ },
+ "sent": {
+  "en": "Saved for a parent",
+  "sub": "已记下，请家长看"
+ },
+ "needNumber": {
+  "en": "Type a number, like 3/4 or 0.75.",
+  "sub": "请输入数字"
+ },
+ "needSimplest": {
+  "en": "Right value! Now write it in simplest form.",
+  "sub": "数值对了，请化成最简形式"
+ },
+ "needFraction": {
+  "en": "Write it as a fraction.",
+  "sub": "请写成分数"
+ },
+ "needDecimal": {
+  "en": "Write it as a decimal.",
+  "sub": "请写成小数"
+ },
+ "otherForm": {
+  "en": "Counted as correct. The form used here is “{x}”.",
+  "sub": "算对。这里用的形式是 {x}"
+ },
+ "synonym": {
+  "en": "Good word! We are practising another one: it starts with “{x}”.",
+  "sub": "意思可以，但这次练的是另一个词"
+ },
+ "roundDone": {
+  "en": "Round complete",
+  "sub": "本轮完成"
+ },
+ "firstTry": {
+  "en": "right on the first try",
+  "sub": "第一次就答对"
+ },
+ "another": {
+  "en": "Another round",
+  "sub": "再来一轮"
+ },
+ "home": {
+  "en": "Home",
+  "sub": "回首页"
+ },
+ "due": {
+  "en": "Review",
+  "sub": "待复习"
+ },
+ "new": {
+  "en": "New",
+  "sub": "新题"
+ },
+ "learned": {
+  "en": "Learned",
+  "sub": "已掌握"
+ },
+ "parents": {
+  "en": "Parents",
+  "sub": "家长"
+ },
+ "checkWriting": {
+  "en": "Check my writing",
+  "sub": "检查"
+ },
+ "selfCheck": {
+  "en": "Check it yourself",
+  "sub": "自己检查"
+ },
+ "finish": {
+  "en": "Finish",
+  "sub": "完成"
+ },
+ "copyForParent": {
+  "en": "Copy for a parent",
+  "sub": "复制给家长"
+ },
+ "copied": {
+  "en": "Copied",
+  "sub": "已复制"
+ },
+ "ckWords": {
+  "en": "At least {x} words",
+  "sub": "至少 {x} 个词"
+ },
+ "ckSentences": {
+  "en": "At least {x} sentences",
+  "sub": "至少 {x} 句"
+ },
+ "ckCapital": {
+  "en": "Every sentence starts with a capital",
+  "sub": "每句首字母大写"
+ },
+ "ckEnd": {
+  "en": "Ends with punctuation",
+  "sub": "结尾有标点"
+ },
+ "ckUse": {
+  "en": "Use at least {x}",
+  "sub": "使用指定词"
+ },
+ "todayStats": {
+  "en": "Today",
+  "sub": "今天"
+ },
+ "review": {
+  "en": "Answers to review",
+  "sub": "待复核的答案"
+ },
+ "childSaid": {
+  "en": "Child answered",
+  "sub": "孩子的答案"
+ },
+ "accept": {
+  "en": "Mark correct",
+  "sub": "判为正确"
+ },
+ "reject": {
+  "en": "Keep as wrong",
+  "sub": "维持判错"
+ },
+ "nothing": {
+  "en": "Nothing yet",
+  "sub": "暂无"
+ },
+ "writings": {
+  "en": "Writing",
+  "sub": "写作记录"
+ },
+ "backup": {
+  "en": "Backup",
+  "sub": "备份"
+ },
+ "backupWhy": {
+  "en": "Progress is stored only on this device. Back it up now and then.",
+  "sub": "记录只存在这台设备上，请定期备份"
+ },
+ "copyBackup": {
+  "en": "Copy backup",
+  "sub": "复制备份"
+ },
+ "downloadBackup": {
+  "en": "Download file",
+  "sub": "下载备份文件"
+ },
+ "pasteBackup": {
+  "en": "Paste a backup here to restore",
+  "sub": "粘贴备份内容以恢复"
+ },
+ "restore": {
+  "en": "Restore",
+  "sub": "恢复"
+ },
+ "confirmRestore": {
+  "en": "Tap again to replace progress",
+  "sub": "再点一次覆盖当前记录"
+ },
+ "restored": {
+  "en": "Restored",
+  "sub": "已恢复"
+ },
+ "badBackup": {
+  "en": "This is not a valid backup",
+  "sub": "备份内容无效"
+ },
+ "noStorage": {
+  "en": "This browser is not saving progress.",
+  "sub": "当前浏览器无法保存记录"
+ },
+ "slow": {
+  "en": "Slow",
+  "sub": "慢速"
+ },
+ "dictation": {
+  "en": "Dictation",
+  "sub": "单词听写"
+ },
+ "readAloud": {
+  "en": "Read aloud",
+  "sub": "朗读"
+ },
+ "stop": {
+  "en": "Stop",
+  "sub": "停止"
+ },
+ "gist": {
+  "en": "Summary",
+  "sub": "中文大意"
+ },
+ "tracker": {
+  "en": "Study tracker",
+  "sub": "学习跟踪"
+ },
+ "todayMin": {
+  "en": "Today: {x} min",
+  "sub": "今天 {x} 分钟"
+ },
+ "level": {
+  "en": "Level",
+  "sub": "难度"
+ },
+ "level_basic": {
+  "en": "Basic",
+  "sub": "基础"
+ },
+ "level_standard": {
+  "en": "All",
+  "sub": "全部"
+ },
+ "level_challenge": {
+  "en": "Challenge",
+  "sub": "提高"
+ },
+ "challenge": {
+  "en": "Challenge",
+  "sub": "提高题"
+ },
+ "manualOn": {
+  "en": "A manual timer is running in the tracker, so this practice is not timed twice.",
+  "sub": "跟踪器里正在手动计时，本次练习不重复记录"
+ },
+ "record": {
+  "en": "Record",
+  "sub": "录音"
+ },
+ "noMic": {
+  "en": "No microphone. You can still practise out loud.",
+  "sub": "无法使用麦克风，仍可开口练习"
+ },
+ "startReading": {
+  "en": "Start reading",
+  "sub": "开始朗读"
+ },
+ "mistakes": {
+  "en": "Words read incorrectly",
+  "sub": "读错的词数"
+ },
+ "wcpm": {
+  "en": "correct words per minute",
+  "sub": "每分钟正确词数"
+ },
+ "showText": {
+  "en": "Show the text",
+  "sub": "查看听力原文"
+ },
+ "report": {
+  "en": "Progress report",
+  "sub": "学习报告"
+ },
+ "overview": {
+  "en": "Overview",
+  "sub": "总览"
+ },
+ "period": {
+  "en": "Period",
+  "sub": "时间"
+ },
+ "p_today": {
+  "en": "Today",
+  "sub": "今天"
+ },
+ "p_week": {
+  "en": "7 days",
+  "sub": "7 天"
+ },
+ "p_month": {
+  "en": "30 days",
+  "sub": "30 天"
+ },
+ "accuracy": {
+  "en": "Accuracy",
+  "sub": "正确率"
+ },
+ "selfDone": {
+  "en": "Self-checked tasks",
+  "sub": "自查任务"
+ },
+ "toImprove": {
+  "en": "What to work on",
+  "sub": "需要加强"
+ },
+ "practise": {
+  "en": "Practise",
+  "sub": "去练习"
+ },
+ "noWeak": {
+  "en": "No weak units so far.",
+  "sub": "目前没有明显薄弱的单元"
+ },
+ "notEnough": {
+  "en": "Not enough answers yet to judge.",
+  "sub": "做题还太少，暂不判断"
+ },
+ "bySubject": {
+  "en": "By subject (all time)",
+  "sub": "按科目（累计）"
+ },
+ "byUnit": {
+  "en": "By unit, weakest first",
+  "sub": "按单元（弱项在前）"
+ },
+ "subjectCol": {
+  "en": "Subject",
+  "sub": "科目"
+ },
+ "unitCol": {
+  "en": "Unit",
+  "sub": "单元"
+ },
+ "few": {
+  "en": "too few",
+  "sub": "题数少"
+ },
+ "mistakeBook": {
+  "en": "Mistakes to fix",
+  "sub": "错题本"
+ },
+ "practiseWrong": {
+  "en": "Practise these mistakes",
+  "sub": "只练这些错题"
+ },
+ "skippedOften": {
+  "en": "Often skipped",
+  "sub": "经常跳过"
+ },
+ "reportNote": {
+  "en": "The top section counts all grades; the rest shows the selected grade. The line on each bar marks 80%; ⚠ means below it. Accuracy counts the first try in each round. Writing, speaking and reading aloud are not scored.",
+  "sub": "顶部总览包含所有年级，其余只看当前年级。条上的竖线是 80%，⚠ 表示低于它。正确率按每轮第一次作答计算；写作、口语和朗读不打分"
+ },
+ "daily": {
+  "en": "Questions answered, last 14 days",
+  "sub": "最近 14 天做题数"
+ },
+ "rightWord": {
+  "en": "right",
+  "sub": "答对"
+ },
+ "wrongWord": {
+  "en": "wrong",
+  "sub": "答错"
+ },
+ "asTable": {
+  "en": "Show as table",
+  "sub": "查看表格"
+ }
+}

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "g5-vocab-classroom",
+  "grade": 5,
+  "subject": "vocab",
+  "title": {
+   "en": "Classroom words",
+   "zh": "课堂词汇"
+  },
+  "words": [
+   {
+    "id": "g5wc-1",
+    "word": "borrow",
+    "zh": "借入",
+    "def": "to use something and give it back later",
+    "example": "May I ___ your ruler?",
+    "zhExample": "我可以借你的尺子吗？"
+   },
+   {
+    "id": "g5wc-2",
+    "word": "return",
+    "zh": "归还",
+    "def": "to give something back",
+    "example": "Please ___ the library book on Friday.",
+    "zhExample": "请周五归还图书馆的书。"
+   },
+   {
+    "id": "g5wc-3",
+    "word": "partner",
+    "zh": "搭档",
+    "def": "a person who works with you",
+    "example": "My ___ and I made a poster.",
+    "zhExample": "我和搭档做了一张海报。"
+   },
+   {
+    "id": "g5wc-4",
+    "word": "quietly",
+    "zh": "安静地",
+    "def": "without making much noise",
+    "example": "We read ___ for ten minutes.",
+    "zhExample": "我们安静地读了十分钟。"
+   },
+   {
+    "id": "g5wc-5",
+    "word": "explain",
+    "zh": "解释",
+    "def": "to make something clear",
+    "example": "Can you ___ the rule again?",
+    "zhExample": "你能再解释一下规则吗？"
+   },
+   {
+    "id": "g5wc-6",
+    "word": "complete",
+    "zh": "完成",
+    "def": "to finish all of something",
+    "example": "I need to ___ my homework.",
+    "zhExample": "我需要完成作业。"
+   },
+   {
+    "id": "g5wc-7",
+    "word": "raise",
+    "zh": "举起",
+    "def": "to lift something up",
+    "example": "Please ___ your hand before speaking.",
+    "zhExample": "发言前请举手。"
+   },
+   {
+    "id": "g5wc-8",
+    "word": "share",
+    "zh": "分享",
+    "def": "to let others use or have part",
+    "example": "We ___ the markers at our table.",
+    "zhExample": "我们这桌共用马克笔。"
+   },
+   {
+    "id": "g5wc-9",
+    "word": "remind",
+    "zh": "提醒",
+    "def": "to help someone remember",
+    "example": "Please ___ me to bring my gym shoes.",
+    "zhExample": "请提醒我带运动鞋。"
+   },
+   {
+    "id": "g5wc-10",
+    "word": "improve",
+    "zh": "提高",
+    "def": "to make or become better",
+    "example": "Practice will ___ your reading.",
+    "zhExample": "练习会提高你的阅读。"
+   }
+  ]
+ },
+ {
+  "id": "g5-vocab-math",
+  "grade": 5,
+  "subject": "vocab",
+  "title": {
+   "en": "Math words",
+   "zh": "数学词汇"
+  },
+  "words": [
+   {
+    "id": "g5wm-1",
+    "word": "digit",
+    "zh": "数字",
+    "def": "any one of the symbols 0 to 9",
+    "example": "The number 482 has three ___s.",
+    "zhExample": "482 这个数有三位数字。"
+   },
+   {
+    "id": "g5wm-2",
+    "word": "product",
+    "zh": "积",
+    "def": "the answer to a multiplication",
+    "example": "The ___ of 6 and 7 is 42.",
+    "zhExample": "6 和 7 的积是 42。"
+   },
+   {
+    "id": "g5wm-3",
+    "word": "quotient",
+    "zh": "商",
+    "def": "the answer to a division",
+    "example": "The ___ of 20 and 4 is 5.",
+    "zhExample": "20 除以 4 的商是 5。"
+   },
+   {
+    "id": "g5wm-4",
+    "word": "remainder",
+    "zh": "余数",
+    "def": "the amount left over after dividing",
+    "example": "Seven divided by two has a ___ of one.",
+    "zhExample": "7 除以 2 余 1。"
+   },
+   {
+    "id": "g5wm-5",
+    "word": "perimeter",
+    "zh": "周长",
+    "def": "the distance around a shape",
+    "example": "We measured the ___ of the garden.",
+    "zhExample": "我们量了花园的周长。"
+   },
+   {
+    "id": "g5wm-6",
+    "word": "volume",
+    "zh": "体积",
+    "def": "the space an object takes up",
+    "example": "Find the ___ of the box.",
+    "zhExample": "求盒子的体积。"
+   },
+   {
+    "id": "g5wm-7",
+    "word": "equivalent",
+    "zh": "等值的",
+    "def": "equal in value",
+    "example": "One half is ___ to two quarters.",
+    "zhExample": "二分之一等于四分之二。"
+   },
+   {
+    "id": "g5wm-8",
+    "word": "estimate",
+    "zh": "估计",
+    "def": "to find a close answer without exact work",
+    "example": "Please ___ the total cost.",
+    "zhExample": "请估计总价。"
+   },
+   {
+    "id": "g5wm-9",
+    "word": "parallel",
+    "zh": "平行的",
+    "def": "never meeting and always the same distance apart",
+    "example": "The two rails are ___.",
+    "zhExample": "两条铁轨是平行的。"
+   },
+   {
+    "id": "g5wm-10",
+    "word": "predict",
+    "zh": "预测",
+    "def": "to say what you think will happen",
+    "example": "I ___ the coin will land on heads.",
+    "zhExample": "我预测硬币正面朝上。"
+   }
+  ]
+ },
+ {
+  "id": "g5-vocab-canada",
+  "grade": 5,
+  "subject": "vocab",
+  "title": {
+   "en": "Canada and community",
+   "zh": "加拿大与社区"
+  },
+  "words": [
+   {
+    "id": "g5wa-1",
+    "word": "province",
+    "zh": "省",
+    "def": "a main region of Canada with its own government",
+    "example": "Saskatchewan is a ___.",
+    "zhExample": "萨省是一个省。"
+   },
+   {
+    "id": "g5wa-2",
+    "word": "territory",
+    "zh": "地区",
+    "def": "a northern region of Canada that is not a province",
+    "example": "Nunavut is a ___.",
+    "zhExample": "努纳武特是一个地区。"
+   },
+   {
+    "id": "g5wa-3",
+    "word": "treaty",
+    "zh": "条约",
+    "def": "a formal agreement between nations",
+    "example": "The ___ made promises that still matter today.",
+    "zhExample": "条约中的承诺今天仍然重要。"
+   },
+   {
+    "id": "g5wa-4",
+    "word": "government",
+    "zh": "政府",
+    "def": "the group that leads and makes decisions",
+    "example": "The ___ builds roads.",
+    "zhExample": "政府修路。"
+   },
+   {
+    "id": "g5wa-5",
+    "word": "citizen",
+    "zh": "公民",
+    "def": "a person who legally belongs to a country",
+    "example": "A Canadian ___ may vote at age 18.",
+    "zhExample": "加拿大公民 18 岁可投票。"
+   },
+   {
+    "id": "g5wa-6",
+    "word": "heritage",
+    "zh": "传统遗产",
+    "def": "traditions and history passed down",
+    "example": "We shared food from our ___.",
+    "zhExample": "我们分享了传统食物。"
+   },
+   {
+    "id": "g5wa-7",
+    "word": "settler",
+    "zh": "定居者",
+    "def": "a person who moves to a place to live",
+    "example": "A ___ built a small house near the river.",
+    "zhExample": "一位定居者在河边盖了小屋。"
+   },
+   {
+    "id": "g5wa-8",
+    "word": "trade",
+    "zh": "交易",
+    "def": "to exchange one thing for another",
+    "example": "People would ___ furs for tools.",
+    "zhExample": "人们用毛皮换工具。"
+   },
+   {
+    "id": "g5wa-9",
+    "word": "resource",
+    "zh": "资源",
+    "def": "something useful that people can use",
+    "example": "Water is an important ___.",
+    "zhExample": "水是重要资源。"
+   },
+   {
+    "id": "g5wa-10",
+    "word": "protect",
+    "zh": "保护",
+    "def": "to keep something safe",
+    "example": "We must ___ our forests.",
+    "zhExample": "我们必须保护森林。"
+   }
+  ]
+ },
+ {
+  "id": "g5-vocab-reading",
+  "grade": 5,
+  "subject": "vocab",
+  "title": {
+   "en": "Reading and writing words",
+   "zh": "读写词汇"
+  },
+  "words": [
+   {
+    "id": "g5wr-1",
+    "word": "character",
+    "zh": "人物",
+    "def": "a person or animal in a story",
+    "example": "The main ___ is a young girl.",
+    "zhExample": "主角是一个小女孩。"
+   },
+   {
+    "id": "g5wr-2",
+    "word": "setting",
+    "zh": "背景",
+    "def": "where and when a story happens",
+    "example": "The ___ is a farm in winter.",
+    "zhExample": "故事背景是冬天的农场。"
+   },
+   {
+    "id": "g5wr-3",
+    "word": "problem",
+    "zh": "问题",
+    "def": "something difficult that needs an answer",
+    "example": "The ___ in the story is a lost dog.",
+    "zhExample": "故事里的问题是狗丢了。"
+   },
+   {
+    "id": "g5wr-4",
+    "word": "solution",
+    "zh": "解决办法",
+    "def": "the way a problem is fixed",
+    "example": "They found a ___ together.",
+    "zhExample": "他们一起找到了办法。"
+   },
+   {
+    "id": "g5wr-5",
+    "word": "detail",
+    "zh": "细节",
+    "def": "a small piece of information",
+    "example": "Add one more ___ to your sentence.",
+    "zhExample": "给句子再加一个细节。"
+   },
+   {
+    "id": "g5wr-6",
+    "word": "compare",
+    "zh": "比较",
+    "def": "to show how things are alike",
+    "example": "Let us ___ the two animals.",
+    "zhExample": "我们比较这两种动物。"
+   },
+   {
+    "id": "g5wr-7",
+    "word": "persuade",
+    "zh": "说服",
+    "def": "to get someone to agree",
+    "example": "I want to ___ you to join.",
+    "zhExample": "我想说服你加入。"
+   },
+   {
+    "id": "g5wr-8",
+    "word": "opinion",
+    "zh": "观点",
+    "def": "what someone thinks or feels",
+    "example": "In my ___, winter is fun.",
+    "zhExample": "我认为冬天很有趣。"
+   },
+   {
+    "id": "g5wr-9",
+    "word": "paragraph",
+    "zh": "段落",
+    "def": "a group of sentences about one idea",
+    "example": "Start a new ___ for a new idea.",
+    "zhExample": "新想法另起一段。"
+   },
+   {
+    "id": "g5wr-10",
+    "word": "revise",
+    "zh": "修改",
+    "def": "to change writing to make it better",
+    "example": "I will ___ my story tonight.",
+    "zhExample": "我今晚修改故事。"
+   }
+  ]
+ }
+]
