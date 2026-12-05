@@ -378,5 +378,17 @@
  "asTable": {
   "en": "Show as table",
   "sub": "查看表格"
+ },
+ "resources": {
+  "en": "Read and watch",
+  "sub": "推荐阅读与观看"
+ },
+ "resourcesNote": {
+  "en": "Optional, outside this app. Adults, please preview first. Some links need the internet or may not work in every place.",
+  "sub": "应用外的选读内容。请大人先看过；链接需要联网，部分内容可能受地区限制"
+ },
+ "fullscreen": {
+  "en": "Full screen",
+  "sub": "全屏"
  }
 }

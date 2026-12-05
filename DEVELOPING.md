@@ -61,7 +61,7 @@ A small study app for elementary students in Canada. No account, no AI, no serve
 
 ## 难度与图形
 - 题目 `level`：1 基础 / 2 达标（默认）/ 3 提高。首页可选：基础 = 1+2，全部 = 1+2+3，提高 = 2+3。
-- 题目 `figure`：rect、triangle、box、angle、bar、line、grid、table（见 `js/figures.js`）。
+- 题目 `figure`：rect、triangle、box、angle、bar、dbar（双条形图）、shapes（带标号图形）、line、grid、table（见 `js/figures.js`）。
 
 ## 内容说明
 - 当前 69 个单元。标 “Saskatchewan focus” 的是大西洋邻国专题。
@@ -81,3 +81,6 @@ A small study app for elementary students in Canada. No account, no AI, no serve
 
 ## 单元文件
 单元按“年级-科目”合并，例如 `content/units/g6-math.json` 是一个数组，每个元素是一个单元。增删单元就是增删数组元素；新文件要在 `manifest.json` 登记。单元和题目的 `id` 不要改。
+
+## 推荐阅读与观看
+单元里可选字段 `resources`：`{ "kind": "book|video|website", "title", "note", "url"（网站和视频）, "by"（书） }`。链接必须是 https。标题和说明目前只有英文。请定期点开检查链接是否还有效。

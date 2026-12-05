@@ -1152,6 +1152,642 @@
      "zh": "12 条棱。"
     },
     "level": 2
+   },
+   {
+    "id": "g5sh-9",
+    "type": "choice",
+    "prompt": "Which shape has exactly one pair of parallel sides?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Only C has just one pair of parallel sides.",
+     "zh": "只有 C 恰好一组对边平行。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         10,
+         10
+        ],
+        [
+         90,
+         10
+        ],
+        [
+         90,
+         90
+        ],
+        [
+         10,
+         90
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         100,
+         22
+        ],
+        [
+         72,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         72,
+         22
+        ],
+        [
+         100,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         50,
+         10
+        ],
+        [
+         95,
+         88
+        ],
+        [
+         5,
+         88
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5sh-10",
+    "type": "choice",
+    "prompt": "Which shape is a rhombus that is not a square?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Four equal sides and no right angles.",
+     "zh": "四条边相等，但没有直角。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         10,
+         10
+        ],
+        [
+         90,
+         10
+        ],
+        [
+         90,
+         90
+        ],
+        [
+         10,
+         90
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         50
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         50
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         0,
+         25
+        ],
+        [
+         100,
+         25
+        ],
+        [
+         100,
+         75
+        ],
+        [
+         0,
+         75
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         72,
+         22
+        ],
+        [
+         100,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5sh-11",
+    "type": "choice",
+    "prompt": "Which shape is a rectangle that is not a square?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Four right angles, with two long and two short sides.",
+     "zh": "四个直角，长短边各两条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         0,
+         25
+        ],
+        [
+         100,
+         25
+        ],
+        [
+         100,
+         75
+        ],
+        [
+         0,
+         75
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         10,
+         10
+        ],
+        [
+         90,
+         10
+        ],
+        [
+         90,
+         90
+        ],
+        [
+         10,
+         90
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         100,
+         22
+        ],
+        [
+         72,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         32
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         32
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5sh-12",
+    "type": "choice",
+    "prompt": "Which shape is a parallelogram with no right angles?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Two pairs of parallel sides and slanted corners.",
+     "zh": "两组对边平行，角是斜的。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         10,
+         10
+        ],
+        [
+         90,
+         10
+        ],
+        [
+         90,
+         90
+        ],
+        [
+         10,
+         90
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         72,
+         22
+        ],
+        [
+         100,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         32
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         32
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         100,
+         22
+        ],
+        [
+         72,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5sh-13",
+    "type": "choice",
+    "prompt": "Which shape is a kite?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Two pairs of equal sides that are next to each other.",
+     "zh": "两组相邻的边相等。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         100,
+         22
+        ],
+        [
+         72,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         0,
+         25
+        ],
+        [
+         100,
+         25
+        ],
+        [
+         100,
+         75
+        ],
+        [
+         0,
+         75
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         32
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         32
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         72,
+         22
+        ],
+        [
+         100,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5sh-14",
+    "type": "choice",
+    "prompt": "Which shape is not a quadrilateral?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A quadrilateral has exactly four sides; B has five.",
+     "zh": "四边形正好四条边，B 有五条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         32
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         32
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         50,
+         5
+        ],
+        [
+         95,
+         40
+        ],
+        [
+         78,
+         92
+        ],
+        [
+         22,
+         92
+        ],
+        [
+         5,
+         40
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50,
+         0
+        ],
+        [
+         85,
+         50
+        ],
+        [
+         50,
+         100
+        ],
+        [
+         15,
+         50
+        ]
+       ]
+      },
+      {
+       "label": "D",
+       "points": [
+        [
+         28,
+         22
+        ],
+        [
+         72,
+         22
+        ],
+        [
+         100,
+         78
+        ],
+        [
+         0,
+         78
+        ]
+       ]
+      }
+     ]
+    }
    }
   ]
  },
@@ -1530,6 +2166,186 @@
      "en": "Match each number.",
      "zh": "和表中数值一致。"
     }
+   },
+   {
+    "id": "g5da-9",
+    "type": "choice",
+    "prompt": "On which day did Class A read more books than Class B?",
+    "options": [
+     "Mon",
+     "Tue",
+     "Wed"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Compare the two bars side by side for each day.",
+     "zh": "每一天比较并排的两根条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "dbar",
+     "title": "Books read",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed"
+     ],
+     "max": 20,
+     "series": [
+      {
+       "name": "Class A",
+       "values": [
+        8,
+        12,
+        16
+       ]
+      },
+      {
+       "name": "Class B",
+       "values": [
+        12,
+        8,
+        20
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5da-10",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many books did the two classes read altogether on Wednesday?",
+    "accept": [
+     "36"
+    ],
+    "explain": {
+     "en": "16 + 20 = 36.",
+     "zh": "16 + 20。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "dbar",
+     "title": "Books read",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed"
+     ],
+     "max": 20,
+     "series": [
+      {
+       "name": "Class A",
+       "values": [
+        8,
+        12,
+        16
+       ]
+      },
+      {
+       "name": "Class B",
+       "values": [
+        12,
+        8,
+        20
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5da-11",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Over all three days, how many more books did Class B read than Class A?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "B: 40, A: 36.",
+     "zh": "B 共 40，A 共 36。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "dbar",
+     "title": "Books read",
+     "labels": [
+      "Mon",
+      "Tue",
+      "Wed"
+     ],
+     "max": 20,
+     "series": [
+      {
+       "name": "Class A",
+       "values": [
+        8,
+        12,
+        16
+       ]
+      },
+      {
+       "name": "Class B",
+       "values": [
+        12,
+        8,
+        20
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "g5da-12",
+    "type": "bars",
+    "prompt": "Build a double bar graph from the table.",
+    "title": "Students by sport",
+    "labels": [
+     "Soccer",
+     "Hockey",
+     "Swimming"
+    ],
+    "max": 10,
+    "series": [
+     {
+      "name": "Grade 5",
+      "values": [
+       8,
+       6,
+       4
+      ]
+     },
+     {
+      "name": "Grade 6",
+      "values": [
+       5,
+       9,
+       3
+      ]
+     }
+    ],
+    "explain": {
+     "en": "Each sport has two bars, one for each grade.",
+     "zh": "每项运动有两根条，每个年级一根。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5da-13",
+    "type": "choice",
+    "prompt": "When is a double bar graph useful?",
+    "options": [
+     "To show one number",
+     "To draw a shape",
+     "To compare two groups across the same categories",
+     "To show only a total"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Two bars sit side by side in each category.",
+     "zh": "每个类别里两根条并排比较。"
+    },
+    "level": 2
    },
    {
     "id": "g5da-8",

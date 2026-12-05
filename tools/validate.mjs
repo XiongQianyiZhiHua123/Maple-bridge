@@ -14,6 +14,9 @@ for (const [file, u] of all) {
   const bad = (id, msg) => errors.push(`${file} [${id}] ${msg}`);
   if (!manifest.subjects[u.subject]) bad(u.id, `unknown subject ${u.subject}`);
   if (u.grade !== undefined && !(u.grade >= 1 && u.grade <= 12)) bad(u.id, 'bad grade');
+  for (const r of u.resources || [])
+    if (!['book', 'video', 'website'].includes(r.kind) || !r.title || !r.note || (r.url ? !r.url.startsWith('https://') : !r.by))
+      bad(u.id, `bad resource ${r.title}`);
   for (const w of u.words || []) {
     for (const k of ['id', 'word', 'zh', 'def', 'example']) if (!w[k]) bad(w.id, `missing ${k}`);
     if (!w.example?.includes('___')) bad(w.id, 'example needs ___');
@@ -35,7 +38,7 @@ for (const [file, u] of all) {
     else if (it.type === 'fluency' && !it.text) bad(it.id, 'need text');
     else if (it.type === 'angle' && judge(it, it.target).result !== 'right') bad(it.id, 'bad angle');
     else if (it.type === 'plot' && !it.points?.every(p => p.every(v => v >= 0 && v <= 10))) bad(it.id, 'bad points');
-    else if (it.type === 'bars' && !(it.labels?.length === it.values?.length && it.values.every(v => v <= it.max))) bad(it.id, 'bad bars');
+    else if (it.type === 'bars' && !(it.series || [it]).every(g => it.labels?.length === g.values?.length && g.values.every(v => v >= 0 && v <= it.max))) bad(it.id, 'bad bars');
     else if (!['choice', 'evidence', 'order', 'input', 'write', 'speak', 'fluency', 'angle', 'plot', 'bars'].includes(it.type)) bad(it.id, `unknown type ${it.type}`);
   }
 }

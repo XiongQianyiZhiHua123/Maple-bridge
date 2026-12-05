@@ -46,7 +46,7 @@ select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--
 svg.figure{display:block;width:100%;max-width:440px;margin:8px auto}
 .figure text{fill:var(--ink);font-size:13px}.figure .shape{fill:rgba(47,111,178,.18);stroke:var(--ink);stroke-width:2}
 .figure .axis{stroke:var(--ink);stroke-width:1.5}.figure .grid{stroke:var(--line)}.figure .dash{stroke:var(--ink);stroke-dasharray:6 5}
-.figure .ray{stroke:#2f6fb2;stroke-width:3;fill:none}.figure .bar-fill{fill:#2f6fb2}
+.figure .s0{fill:var(--c-right)}.figure .s1{fill:var(--c-wrong)}.figure .ray{stroke:#2f6fb2;stroke-width:3;fill:none}.figure .bar-fill{fill:#2f6fb2}
 table.data{border-collapse:collapse;margin:8px 0}table.data th,table.data td{border:1px solid var(--line);padding:6px 14px;text-align:center}
 .figure .ray{vector-effect:non-scaling-stroke}
 .unit.grammar{border-left-color:#b0475f}.unit.listening{border-left-color:#1f7f8c}.unit.speaking{border-left-color:#d2603a}
@@ -67,3 +67,13 @@ table.wide-table{width:100%}table.wide-table td:first-child,table.wide-table th:
 .track{position:relative;height:12px;background:var(--line);border-radius:4px;margin:4px 0}.track i{position:absolute;left:0;top:0;bottom:0;background:var(--c-right);border-radius:0 4px 4px 0}
 .track b{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
 .support{unicode-bidi:plaintext}
+.resources{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px}.resources summary{cursor:pointer;min-height:32px}.resources ul{padding-left:0;list-style:none}.resources li{margin:10px 0;overflow-wrap:anywhere}.resources a{color:inherit}.resources small{display:block}
+/* 适配各种屏幕：刘海和圆角留边、小手机、大 iPad */
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main{padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr))}
+select{max-width:100%}
+iframe.tracker{height:calc(100vh - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom));height:calc(100dvh - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
+@media (max-width:400px){body{font-size:16px}main{padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}button,.button{padding:8px 12px}.card,.passage{padding:14px}.bar-label{min-width:0;flex-basis:100%}}
+@media (min-width:700px) and (min-height:700px){body{font-size:19px}}
+@media (min-width:1000px){main{max-width:900px}main:has(.grid){max-width:1180px}}

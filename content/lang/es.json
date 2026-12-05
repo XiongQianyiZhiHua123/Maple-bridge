@@ -94,7 +94,10 @@
   "daily": "Preguntas respondidas, últimos 14 días",
   "rightWord": "correctas",
   "wrongWord": "incorrectas",
-  "asTable": "Ver como tabla"
+  "asTable": "Ver como tabla",
+  "resources": "Leer y ver",
+  "resourcesNote": "Opcional y fuera de la aplicación. Adultos: revisen primero. Los enlaces requieren internet y algunos pueden no funcionar en todas partes.",
+  "fullscreen": "Pantalla completa"
  },
  "subjects": {
   "math": "Matemáticas",

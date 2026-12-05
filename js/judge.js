@@ -26,7 +26,7 @@ export function judge(item, answer) {
   const verdict = ok => ({ result: ok ? 'right' : 'wrong', note: null });
   if (item.type === 'angle') return verdict(Math.abs(answer - item.target) <= 3);
   if (item.type === 'plot') return verdict([...answer].sort().join(';') === item.points.map(p => p.join(',')).sort().join(';'));
-  if (item.type === 'bars') return verdict(answer.join() === item.values.join());
+  if (item.type === 'bars') return verdict(answer.join() === (item.series ? item.series.flatMap(g => g.values) : item.values).join());
   if (item.type === 'choice' || item.type === 'evidence')
     return { result: answer === item.answer || (item.also || []).includes(answer) ? 'right' : 'wrong' };
 

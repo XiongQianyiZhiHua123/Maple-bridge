@@ -35,12 +35,27 @@ export function home(root, content, go) {
           u.focus && h('span', { class: 'badge' }, u.focus),
           h('progress', { max: s.total, value: s.learned, 'aria-label': 'learned' }),
           h('small', {}, `${t('due')}: ${s.due}\n${t('new')}: ${s.fresh}\n${t('learned')}: ${s.learned}/${s.total}`));
-        return h('div', { class: 'cell' }, card,
+        // 推荐阅读与观看（书目和外部链接）
+        const more = u.resources && h('details', { class: 'resources' }, h('summary', {}, '📖 ' + t('resources')),
+          h('p', {}, h('small', {}, t('resourcesNote'))),
+          h('ul', {}, u.resources.map(r => h('li', {}, r.kind === 'video' ? '🎬 ' : r.kind === 'book' ? '📕 ' : '🔗 ',
+            r.url ? h('a', { href: r.url, target: '_blank', rel: 'noopener' }, r.title) : h('strong', {}, r.title),
+            r.by ? ` — ${r.by}` : '', h('small', {}, ' ' + r.note)))));
+        return h('div', { class: 'cell' }, card, more || '',
           u.items.some(i => i.listen) && h('button', { onclick: () => go.dictation(u) }, '🎧 ' + t('dictation')));
       })));
   });
+  // 全屏按钮：从主屏幕打开时本来就没有地址栏，不显示；不支持的设备（如 iPhone Safari）也不显示
+  const page = document.documentElement;
+  const enter = page.requestFullscreen || page.webkitRequestFullscreen;
+  const installed = navigator.standalone || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches;
+  const full = enter && !installed && h('button', { class: 'quiet fullscreen', onclick: () => {
+    const on = document.fullscreenElement || document.webkitFullscreenElement;
+    const done = on ? (document.exitFullscreen || document.webkitExitFullscreen).call(document) : enter.call(page);
+    done?.catch?.(() => {});
+  } }, '⛶ ' + t('fullscreen'));
   root.replaceChildren(...[
-    h('header', { class: 'bar' }, h('h1', {}, 'Maple Bridge'), toggle,
+    h('header', { class: 'bar' }, h('h1', {}, 'Maple Bridge'), toggle, full,
       h('button', { class: 'quiet', onclick: go.parent }, t('parents'))),
     !store.persistent && h('p', { class: 'warn' }, t('noStorage')),
     content.problems.length > 0 && h('p', { class: 'warn' }, content.problems.join('; ')),

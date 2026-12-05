@@ -74,6 +74,65 @@
     "level": 2
    },
    {
+    "id": "g5ih-5",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows there are many different Indigenous cultures.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "原住民不是单一文化。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ih-6",
+    "type": "choice",
+    "prompt": "Many Inuit communities are in…",
+    "options": [
+     "the southern cities only",
+     "another country only",
+     "the northern regions"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: the northern regions.",
+     "zh": "许多因纽特社区在北部。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ih-7",
+    "type": "choice",
+    "prompt": "The Métis are…",
+    "options": [
+     "a distinct people with their own history and culture",
+     "the same as the Inuit",
+     "people with no language of their own"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: a distinct people with their own history and culture.",
+     "zh": "梅蒂是独立的民族。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ih-8",
+    "type": "choice",
+    "prompt": "“Living cultures” means the cultures…",
+    "options": [
+     "exist only in museums",
+     "are practised today and keep growing",
+     "ended long ago"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: are practised today and keep growing.",
+     "zh": "今天仍在延续。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5ih-4",
     "type": "write",
     "prompt": "Find the name of an Indigenous nation or community connected to where you live, from a trusted source. What did you learn?",
@@ -95,6 +154,26 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "video",
+    "title": "NFB: Indigenous Cinema in the Classroom",
+    "url": "https://www.nfb.ca/playlist/indigenous-cinema-classroom-ages-611/",
+    "note": "Short films by Indigenous filmmakers, for younger learners."
+   },
+   {
+    "kind": "website",
+    "title": "Government of Canada: learning resources about First Nations, Inuit and Métis",
+    "url": "https://rcaanc-cirnac.gc.ca/eng/1621447127773/1621447157184",
+    "note": "A list of videos, timelines and activities."
+   },
+   {
+    "kind": "book",
+    "title": "The Barren Grounds (The Misewa Saga, Book 1)",
+    "by": "David A. Robertson",
+    "note": "Fantasy novel by a Cree author, about ages 9–12."
    }
   ]
  },
@@ -173,6 +252,65 @@
     "level": 2
    },
    {
+    "id": "g5mc-5",
+    "type": "choice",
+    "prompt": "In what year did Canada announce a policy of multiculturalism?",
+    "options": [
+     "1867",
+     "1971",
+     "1905",
+     "1999"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: 1971.",
+     "zh": "1971 年宣布政策。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says why some later newcomers came.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "务农、工作、学习或寻求安全。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-7",
+    "type": "order",
+    "prompt": "Put these in time order.",
+    "tokens": [
+     "French and British people arrived",
+     "Multiculturalism policy announced",
+     "Multiculturalism Act became law"
+    ],
+    "explain": {
+     "en": "Arrival, then 1971, then 1988.",
+     "zh": "先到来，再 1971 政策，再 1988 立法。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-8",
+    "type": "choice",
+    "prompt": "Which is an example of keeping heritage while joining community life?",
+    "options": [
+     "Never speaking to neighbours",
+     "Giving up every family tradition",
+     "Sharing a family dish at a school event"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: Sharing a family dish at a school event.",
+     "zh": "保留传统同时参与社区。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5mc-4",
     "type": "write",
     "prompt": "What is one tradition your family brought or keeps? How could you share it?",
@@ -194,6 +332,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Multiculturalism in Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/multiculturalism-in-canada",
+    "note": "Communities and cultures in Canada. Written for older readers; read together."
+   },
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Immigration and the Communities of Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada",
+    "note": "Who came to Canada and when. Read together."
    }
   ]
  },
@@ -283,6 +435,54 @@
     "level": 2
    },
    {
+    "id": "g5rg-6",
+    "type": "choice",
+    "prompt": "Which map would best show mountains and rivers?",
+    "options": [
+     "a physical map",
+     "a political map",
+     "a calendar"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: a physical map.",
+     "zh": "地形图显示山川。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-7",
+    "type": "choice",
+    "prompt": "Which region has much farmland?",
+    "options": [
+     "the Western Cordillera",
+     "the Interior Plains",
+     "the Canadian Shield"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: the Interior Plains.",
+     "zh": "内陆平原多农田。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-8",
+    "type": "choice",
+    "prompt": "A town or city government is called…",
+    "options": [
+     "federal",
+     "royal",
+     "municipal"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: municipal.",
+     "zh": "市镇政府。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5rg-5",
     "type": "write",
     "prompt": "Which region do you live in? Describe two things about the land.",
@@ -304,6 +504,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions and physical and human geography."
    }
   ]
  },
@@ -381,6 +589,65 @@
     "level": 1
    },
    {
+    "id": "g5ev-5",
+    "type": "evidence",
+    "prompt": "Tap the sentence that describes how winter affects life in the North.",
+    "answer": 3,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "北方长冬影响出行和住房。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-6",
+    "type": "choice",
+    "prompt": "People wear warmer clothes in winter. This is an example of…",
+    "options": [
+     "trading",
+     "adapting",
+     "voting"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: adapting.",
+     "zh": "适应环境。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-7",
+    "type": "choice",
+    "prompt": "Which is most affected by too little rain?",
+    "options": [
+     "a house number",
+     "a map legend",
+     "a farmer’s crop"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: a farmer’s crop.",
+     "zh": "缺雨影响庄稼。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-8",
+    "type": "choice",
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "The environment shapes how people live and work",
+     "Everyone in Canada does the same job",
+     "Weather never matters"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: The environment shapes how people live and work.",
+     "zh": "环境影响生活和工作。"
+    },
+    "level": 3
+   },
+   {
     "id": "g5ev-4",
     "type": "write",
     "prompt": "How does the weather where you live change what you do?",
@@ -402,6 +669,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
    }
   ]
  },
@@ -487,6 +762,54 @@
     "level": 2
    },
    {
+    "id": "g5eu-6",
+    "type": "choice",
+    "prompt": "In what year did the Hudson’s Bay Company receive its charter?",
+    "options": [
+     "1670",
+     "1608",
+     "1867",
+     "1905"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: 1670.",
+     "zh": "1670 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5eu-7",
+    "type": "order",
+    "prompt": "Put these in time order.",
+    "tokens": [
+     "Champlain founded a settlement at Quebec",
+     "Hudson’s Bay Company charter",
+     "Confederation"
+    ],
+    "explain": {
+     "en": "1608, 1670, 1867.",
+     "zh": "1608、1670、1867。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5eu-8",
+    "type": "choice",
+    "prompt": "At first, many Europeans came to…",
+    "options": [
+     "fish",
+     "mine for oil",
+     "build railways"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: fish.",
+     "zh": "最早来捕鱼。"
+    },
+    "level": 1
+   },
+   {
     "id": "g5eu-5",
     "type": "write",
     "prompt": "Name one change Europeans brought. Who was affected and how?",
@@ -508,6 +831,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Indigenous Peoples resources",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada",
+    "note": "Articles, timelines and videos."
    }
   ]
  },
@@ -598,6 +929,57 @@
     "level": 2
    },
    {
+    "id": "g5ep-6",
+    "type": "choice",
+    "prompt": "Which province joined in 1949?",
+    "options": [
+     "Manitoba",
+     "Alberta",
+     "Prince Edward Island",
+     "Newfoundland"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The passage points to: Newfoundland.",
+     "zh": "纽芬兰 1949 年加入。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-7",
+    "type": "choice",
+    "prompt": "When did Nunavut become a territory?",
+    "options": [
+     "1999",
+     "1867",
+     "1949",
+     "1982"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: 1999.",
+     "zh": "1999 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-8",
+    "type": "choice",
+    "prompt": "Which joined first?",
+    "options": [
+     "Saskatchewan",
+     "Manitoba",
+     "Newfoundland",
+     "Alberta"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: Manitoba.",
+     "zh": "曼尼托巴 1870 年。"
+    },
+    "level": 3
+   },
+   {
     "id": "g5ep-5",
     "type": "write",
     "prompt": "Make a short timeline of three events and explain why one matters.",
@@ -619,6 +1001,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "Parliament of Canada: Our Country, Our Parliament",
+    "url": "https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament",
+    "note": "How government and Parliament work."
    }
   ]
  },
@@ -714,6 +1104,49 @@
     "level": 2
    },
    {
+    "id": "g5gv2-6",
+    "type": "choice",
+    "prompt": "National defence is handled by the…",
+    "options": [
+     "municipal government",
+     "federal government",
+     "school council"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: federal government.",
+     "zh": "国防归联邦。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv2-7",
+    "type": "choice",
+    "prompt": "Health care is mainly the responsibility of…",
+    "options": [
+     "cities",
+     "the school",
+     "provinces"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: provinces.",
+     "zh": "医疗主要归省。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv2-8",
+    "type": "evidence",
+    "prompt": "Tap the sentence about the Westminster model.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "议会制度沿用威斯敏斯特模式。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5gv2-5",
     "type": "write",
     "prompt": "Which level of government would you contact about a broken park swing? Explain.",
@@ -735,6 +1168,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "Parliament of Canada: Our Country, Our Parliament",
+    "url": "https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament",
+    "note": "How government and Parliament work."
    }
   ]
  },
@@ -826,6 +1267,49 @@
     "level": 3
    },
    {
+    "id": "g5tt-6",
+    "type": "choice",
+    "prompt": "The Numbered Treaties were made between First Nations and…",
+    "options": [
+     "the United States",
+     "the Crown",
+     "a private school"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: the Crown.",
+     "zh": "与王室签订。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5tt-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says treaty responsibilities continue today.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "条约关系今天仍然存在。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5tt-8",
+    "type": "choice",
+    "prompt": "The written text and First Nations oral understandings…",
+    "options": [
+     "have not always been the same",
+     "are always identical",
+     "were never discussed"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: have not always been the same.",
+     "zh": "书面和口头理解不总一致。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5tt-5",
     "type": "write",
     "prompt": "Why does keeping a promise matter, between people and between nations?",
@@ -847,6 +1331,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "Office of the Treaty Commissioner (Saskatchewan): treaty resources",
+    "url": "https://otc.ca/?p=2760",
+    "note": "Readings and videos, including some for middle grades."
+   },
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Indigenous Peoples resources",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada",
+    "note": "Articles, timelines and videos."
    }
   ]
  },
@@ -924,6 +1422,65 @@
     "level": 1
    },
    {
+    "id": "g5sn-5",
+    "type": "choice",
+    "prompt": "Which is non-renewable?",
+    "options": [
+     "trees",
+     "oil",
+     "a planted forest"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: oil.",
+     "zh": "石油不可再生。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sn-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that gives examples of sustainable action.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "植树、节水、减废。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sn-7",
+    "type": "choice",
+    "prompt": "Why manage resources carefully?",
+    "options": [
+     "So future generations also have them",
+     "So they run out faster",
+     "So no one can ever use them"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: So future generations also have them.",
+     "zh": "让后代也有资源。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5sn-8",
+    "type": "choice",
+    "prompt": "A forest is cut and nothing is replanted. What is the likely problem?",
+    "options": [
+     "Oil will appear",
+     "The resource may not grow back well",
+     "The map will change colour"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: The resource may not grow back well.",
+     "zh": "不补种资源难以恢复。"
+    },
+    "level": 3
+   },
+   {
     "id": "g5sn-4",
     "type": "write",
     "prompt": "Name one resource used where you live and one way to use it more wisely.",
@@ -945,6 +1502,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
    }
   ]
  },
@@ -1039,6 +1604,49 @@
     "level": 3
    },
    {
+    "id": "g5ec-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains goods and services.",
+    "answer": 1,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "商品是实物，服务是为别人做事。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ec-7",
+    "type": "choice",
+    "prompt": "Why do economies change?",
+    "options": [
+     "Technology, resources or needs change",
+     "Nothing ever changes them",
+     "Maps get redrawn every day"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: Technology, resources or needs change.",
+     "zh": "技术、资源或需求变化。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ec-8",
+    "type": "choice",
+    "prompt": "Which could be a new kind of job that comes with new technology?",
+    "options": [
+     "a person who never works",
+     "someone who repairs robots",
+     "a river"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: someone who repairs robots.",
+     "zh": "新技术带来新工作。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5ec-5",
     "type": "write",
     "prompt": "What job might be important when you are an adult? Give one piece of evidence.",
@@ -1060,6 +1668,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "One Hen",
+    "by": "Katie Smith Milway",
+    "note": "A story set in Ghana about a small loan."
+   },
+   {
+    "kind": "book",
+    "title": "If the World Were a Village",
+    "by": "David J. Smith",
+    "note": "The world pictured as a village of 100 people."
    }
   ]
  }

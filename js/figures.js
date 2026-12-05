@@ -47,6 +47,22 @@ const DRAW = {
     const a = axes(s, f.labels, f.values, f.title, f.max);
     f.values.forEach((v, i) => s.append(el('rect', { x: a.x(i) - a.w / 2, y: a.y(v), width: a.w, height: 190 - a.y(v), class: 'bar-fill' })));
   },
+  // 双条形图：series 为两组数据，上方有图例
+  dbar: (s, f) => {
+    const a = axes(s, f.labels, f.series.flatMap(g => g.values), f.title, f.max);
+    f.series.forEach((g, k) => {
+      s.append(el('rect', { x: 100 + k * 110, y: 25, width: 11, height: 11, class: `s${k}` }), text(116 + k * 110, 35, g.name, 'start'));
+      g.values.forEach((v, i) => s.append(el('rect', { x: a.x(i) - a.w / 2 + k * (a.w / 2 + 1), y: a.y(v), width: a.w / 2 - 1, height: 190 - a.y(v), class: `s${k}` })));
+    });
+  },
+  // 带字母标号的平面图形，每个图形用 100×100 的坐标
+  shapes: (s, f) => {
+    const step = 360 / f.items.length, k = Math.min(step - 12, 110) / 100;
+    f.items.forEach((g, i) => {
+      const x = step * i + (step - 100 * k) / 2;
+      s.append(poly(g.points.map(([a, b]) => [x + a * k, 50 + b * k])), text(step * (i + 0.5), 195, g.label));
+    });
+  },
   line: (s, f) => {
     const a = axes(s, f.labels, f.values, f.title);
     s.append(el('polyline', { points: f.values.map((v, i) => `${a.x(i)},${a.y(v)}`).join(' '), class: 'ray' }));

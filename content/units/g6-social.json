@@ -168,6 +168,14 @@
     "id": "sgg-8",
     "level": 3
    }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions and physical and human geography."
+   }
   ]
  },
  {
@@ -349,6 +357,14 @@
     "id": "sgv-8",
     "level": 3
    }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "Parliament of Canada: Our Country, Our Parliament",
+    "url": "https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament",
+    "note": "How government and Parliament work."
+   }
   ]
  },
  {
@@ -522,6 +538,20 @@
     ],
     "id": "sct-8",
     "level": 3
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "UNICEF: Convention on the Rights of the Child, children's version",
+    "url": "https://www.unicef.org/child-rights-convention/convention-text-childrens-version",
+    "note": "Children's rights in plain language."
+   },
+   {
+    "kind": "website",
+    "title": "Parliament of Canada: Our Country, Our Parliament",
+    "url": "https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament",
+    "note": "How government and Parliament work."
    }
   ]
  },
@@ -700,6 +730,26 @@
     "id": "sin-8",
     "level": 3
    }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "I Am Not a Number",
+    "by": "Jenny Kay Dupuis and Kathy Kacer",
+    "note": "Picture book about residential school, about ages 7–11. Read it with an adult."
+   },
+   {
+    "kind": "website",
+    "title": "Office of the Treaty Commissioner (Saskatchewan): treaty resources",
+    "url": "https://otc.ca/?p=2760",
+    "note": "Readings and videos, including some for middle grades."
+   },
+   {
+    "kind": "website",
+    "title": "Government of Canada: learning resources about First Nations, Inuit and Métis",
+    "url": "https://rcaanc-cirnac.gc.ca/eng/1621447127773/1621447157184",
+    "note": "A list of videos, timelines and activities."
+   }
   ]
  },
  {
@@ -831,6 +881,22 @@
     "level": 2
    },
    {
+    "id": "swd-8",
+    "type": "choice",
+    "prompt": "Which is a group Canada belongs to?",
+    "options": [
+     "the European Union",
+     "the Commonwealth",
+     "the African Union"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: the Commonwealth.",
+     "zh": "加拿大是英联邦成员。"
+    },
+    "level": 2
+   },
+   {
     "type": "write",
     "prompt": "Name one way you are connected to another country. Explain it.",
     "zh": {
@@ -862,6 +928,14 @@
     ],
     "id": "swd-7",
     "level": 3
+   }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "If the World Were a Village",
+    "by": "David J. Smith",
+    "note": "The world pictured as a village of 100 people."
    }
   ]
  },
@@ -957,6 +1031,49 @@
     "level": 3
    },
    {
+    "id": "sbr-6",
+    "type": "choice",
+    "prompt": "Brazil is the largest country in…",
+    "options": [
+     "Europe",
+     "Africa",
+     "South America"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: South America.",
+     "zh": "南美最大国家。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-7",
+    "type": "choice",
+    "prompt": "Which ocean does Brazil’s eastern coast face?",
+    "options": [
+     "Atlantic",
+     "Pacific",
+     "Arctic"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: Atlantic.",
+     "zh": "东海岸面向大西洋。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-8",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows people disagree about land use.",
+    "answer": 7,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "土地使用有分歧。"
+    },
+    "level": 2
+   },
+   {
     "id": "sbr-5",
     "type": "write",
     "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
@@ -991,7 +1108,15 @@
     ]
    }
   ],
-  "focus": "Saskatchewan focus"
+  "focus": "Saskatchewan focus",
+  "resources": [
+   {
+    "kind": "website",
+    "title": "National Geographic Kids: Brazil",
+    "url": "https://kids.nationalgeographic.com/geography/countries/article/brazil",
+    "note": "Land, people and government."
+   }
+  ]
  },
  {
   "id": "social-iceland",
@@ -1083,6 +1208,49 @@
     "level": 3
    },
    {
+    "id": "sic-6",
+    "type": "choice",
+    "prompt": "Iceland is…",
+    "options": [
+     "a country in South America",
+     "a Canadian province",
+     "an island country"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: an island country.",
+     "zh": "冰岛是岛国。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sic-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence about Iceland’s old parliament.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "冰岛议会 Althing 历史悠久。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sic-8",
+    "type": "choice",
+    "prompt": "Which has long been important to the way of life in Iceland?",
+    "options": [
+     "growing cocoa",
+     "fishing",
+     "rainforest logging"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: fishing.",
+     "zh": "渔业很重要。"
+    },
+    "level": 1
+   },
+   {
     "id": "sic-5",
     "type": "write",
     "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
@@ -1117,7 +1285,15 @@
     ]
    }
   ],
-  "focus": "Saskatchewan focus"
+  "focus": "Saskatchewan focus",
+  "resources": [
+   {
+    "kind": "website",
+    "title": "National Geographic Kids: Iceland",
+    "url": "https://kids.nationalgeographic.com/explore/countries/iceland/",
+    "note": "Land, people and government."
+   }
+  ]
  },
  {
   "id": "social-ghana",
@@ -1223,6 +1399,38 @@
     "level": 3
    },
    {
+    "id": "sgh-7",
+    "type": "choice",
+    "prompt": "Ghana is on which part of Africa’s coast?",
+    "options": [
+     "East Africa, on the Indian Ocean",
+     "North Africa, on the Arctic",
+     "West Africa, on the Atlantic"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: West Africa, on the Atlantic.",
+     "zh": "西非大西洋沿岸。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sgh-8",
+    "type": "choice",
+    "prompt": "Kente is…",
+    "options": [
+     "a colourful woven cloth",
+     "a kind of boat",
+     "a capital city"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: a colourful woven cloth.",
+     "zh": "Kente 是彩色织布。"
+    },
+    "level": 1
+   },
+   {
     "id": "sgh-6",
     "type": "write",
     "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
@@ -1257,7 +1465,15 @@
     ]
    }
   ],
-  "focus": "Saskatchewan focus"
+  "focus": "Saskatchewan focus",
+  "resources": [
+   {
+    "kind": "book",
+    "title": "One Hen",
+    "by": "Katie Smith Milway",
+    "note": "A story set in Ghana about a small loan."
+   }
+  ]
  },
  {
   "id": "social-values",
@@ -1332,6 +1548,60 @@
     "level": 2
    },
    {
+    "id": "svl-5",
+    "type": "choice",
+    "prompt": "Which is a value?",
+    "options": [
+     "a bicycle",
+     "honesty",
+     "a postal code"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: honesty.",
+     "zh": "诚实是一种价值观。"
+    },
+    "level": 1
+   },
+   {
+    "id": "svl-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that lists things that can shape values.",
+    "answer": 1,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "家庭、语言、信仰、朋友、社区。"
+    },
+    "level": 2
+   },
+   {
+    "id": "svl-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that gives an example of place shaping values.",
+    "answer": 3,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "严冬地区重视邻里互助。"
+    },
+    "level": 2
+   },
+   {
+    "id": "svl-8",
+    "type": "choice",
+    "prompt": "When values differ, people can…",
+    "options": [
+     "only argue",
+     "learn from one another",
+     "stop talking forever"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: learn from one another.",
+     "zh": "可以互相学习。"
+    },
+    "level": 1
+   },
+   {
     "id": "svl-4",
     "type": "write",
     "prompt": "Name one value you hold. How did your family or a place help shape it?",
@@ -1353,6 +1623,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Multiculturalism in Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/multiculturalism-in-canada",
+    "note": "Communities and cultures in Canada. Written for older readers; read together."
+   },
+   {
+    "kind": "book",
+    "title": "If the World Were a Village",
+    "by": "David J. Smith",
+    "note": "The world pictured as a village of 100 people."
    }
   ]
  },
@@ -1446,6 +1730,49 @@
     "level": 2
    },
    {
+    "id": "str-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains what trade means for countries.",
+    "answer": 3,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "贸易使各国相互依赖。"
+    },
+    "level": 2
+   },
+   {
+    "id": "str-7",
+    "type": "choice",
+    "prompt": "Why might bananas in Saskatoon come from far away?",
+    "options": [
+     "They grow in warmer places",
+     "They are made in factories here",
+     "They grow best in snow"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: They grow in warmer places.",
+     "zh": "香蕉产自温暖地区。"
+    },
+    "level": 1
+   },
+   {
+    "id": "str-8",
+    "type": "choice",
+    "prompt": "Shipments stop because of a storm. What could happen in a store?",
+    "options": [
+     "Nothing can ever change",
+     "Prices or choices could change",
+     "The store becomes a country"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: Prices or choices could change.",
+     "zh": "价格或选择会变化。"
+    },
+    "level": 2
+   },
+   {
     "id": "str-5",
     "type": "write",
     "prompt": "Find a label on food or clothing. Where was it made, and how does that connect you to that place?",
@@ -1467,6 +1794,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "If the World Were a Village",
+    "by": "David J. Smith",
+    "note": "The world pictured as a village of 100 people."
    }
   ]
  },
@@ -1560,6 +1895,44 @@
     "level": 2
    },
    {
+    "id": "scg-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows change can have good and hard sides.",
+    "answer": 3,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "变化有利也有弊。"
+    },
+    "level": 2
+   },
+   {
+    "id": "scg-7",
+    "type": "choice",
+    "prompt": "“Cultures are not frozen” means they…",
+    "options": [
+     "can change over time",
+     "are very cold",
+     "never change"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: can change over time.",
+     "zh": "文化会随时间变化。"
+    },
+    "level": 1
+   },
+   {
+    "id": "scg-8",
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what young people can do.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "向长辈学习并用新方式分享。"
+    },
+    "level": 1
+   },
+   {
     "id": "scg-5",
     "type": "write",
     "prompt": "Describe one tradition in your family that has changed or stayed the same.",
@@ -1581,6 +1954,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Immigration and the Communities of Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada",
+    "note": "Who came to Canada and when. Read together."
    }
   ]
  },
@@ -1674,6 +2055,49 @@
     "level": 3
    },
    {
+    "id": "sst-6",
+    "type": "choice",
+    "prompt": "Which place usually has fewer people?",
+    "options": [
+     "a river valley with good soil",
+     "a town on a travel route",
+     "a very cold mountain area"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: a very cold mountain area.",
+     "zh": "严寒山区人少。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows people change the land.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "修坝、农场、道路、城市。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-8",
+    "type": "choice",
+    "prompt": "Why is good soil important for settlement?",
+    "options": [
+     "It makes rivers flow uphill",
+     "It helps people grow food",
+     "It replaces drinking water"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: It helps people grow food.",
+     "zh": "好土壤利于种粮。"
+    },
+    "level": 2
+   },
+   {
     "id": "sst-5",
     "type": "write",
     "prompt": "Why do you think your town or city grew where it is?",
@@ -1695,6 +2119,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
+   },
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Immigration and the Communities of Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada",
+    "note": "Who came to Canada and when. Read together."
    }
   ]
  },
@@ -1805,6 +2243,33 @@
     "level": 1
    },
    {
+    "id": "sts-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence about naming months or moons after nature.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "用自然现象给月份命名。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sts-8",
+    "type": "choice",
+    "prompt": "Which tool helps phones show our location today?",
+    "options": [
+     "satellites",
+     "sundials",
+     "paper calendars"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: satellites.",
+     "zh": "卫星定位。"
+    },
+    "level": 1
+   },
+   {
     "id": "sts-6",
     "type": "write",
     "prompt": "Compare two tools for finding your way. When is each useful?",
@@ -1826,6 +2291,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
    }
   ]
  },
@@ -1919,6 +2392,49 @@
     "level": 3
    },
    {
+    "id": "srt-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows the harm continues today.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "伤害至今仍有影响。"
+    },
+    "level": 2
+   },
+   {
+    "id": "srt-7",
+    "type": "choice",
+    "prompt": "Residential schools separated Indigenous children from their…",
+    "options": [
+     "pencils",
+     "weather",
+     "families"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: families.",
+     "zh": "与家人分离。"
+    },
+    "level": 1
+   },
+   {
+    "id": "srt-8",
+    "type": "choice",
+    "prompt": "What can understanding history help people do?",
+    "options": [
+     "choose fair actions",
+     "forget the issue",
+     "change what happened"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: choose fair actions.",
+     "zh": "帮助做出公平的行动。"
+    },
+    "level": 2
+   },
+   {
     "id": "srt-5",
     "type": "write",
     "prompt": "Choose an issue you know. What happened in the past that connects to it?",
@@ -1940,6 +2456,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "I Am Not a Number",
+    "by": "Jenny Kay Dupuis and Kathy Kacer",
+    "note": "Picture book about residential school, about ages 7–11. Read it with an adult."
+   },
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Indigenous Peoples resources",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada",
+    "note": "Articles, timelines and videos."
    }
   ]
  },
@@ -2050,6 +2580,33 @@
     "level": 2
    },
    {
+    "id": "spw-7",
+    "type": "choice",
+    "prompt": "How old must a citizen be to vote in Canada?",
+    "options": [
+     "12 or older",
+     "18 or older",
+     "30 or older"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The passage points to: 18 or older.",
+     "zh": "18 岁及以上。"
+    },
+    "level": 1
+   },
+   {
+    "id": "spw-8",
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows you have power too.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "你也有影响事情的能力。"
+    },
+    "level": 2
+   },
+   {
     "id": "spw-6",
     "type": "write",
     "prompt": "Tell about a time you or a character used power in a fair way.",
@@ -2071,6 +2628,14 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "UNICEF: Convention on the Rights of the Child, children's version",
+    "url": "https://www.unicef.org/child-rights-convention/convention-text-childrens-version",
+    "note": "Children's rights in plain language."
    }
   ]
  },
@@ -2164,6 +2729,49 @@
     "level": 1
    },
    {
+    "id": "sij-6",
+    "type": "choice",
+    "prompt": "During the Holocaust, how many Jews were murdered?",
+    "options": [
+     "six million",
+     "six thousand",
+     "sixty"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: six million.",
+     "zh": "六百万犹太人遇害。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sij-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that gives ways to act.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "说出来、告诉信任的大人。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sij-8",
+    "type": "choice",
+    "prompt": "Which is an example of unjust use of power?",
+    "options": [
+     "A referee applying the rules to everyone",
+     "A class voting on a game",
+     "Forcing people from their homes because of their background"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: Forcing people from their homes because of their background.",
+     "zh": "因出身强迫人离开家园。"
+    },
+    "level": 2
+   },
+   {
     "id": "sij-5",
     "type": "write",
     "prompt": "Why is it important to speak up early when people are treated unfairly?",
@@ -2185,6 +2793,20 @@
       "zh": "说明原因"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "book",
+    "title": "Hana's Suitcase",
+    "by": "Karen Levine",
+    "note": "A true story connected to the Holocaust. Read it with an adult."
+   },
+   {
+    "kind": "book",
+    "title": "I Am Not a Number",
+    "by": "Jenny Kay Dupuis and Kathy Kacer",
+    "note": "Picture book about residential school, about ages 7–11. Read it with an adult."
    }
   ]
  },
@@ -2277,6 +2899,49 @@
     "level": 2
    },
    {
+    "id": "sql-6",
+    "type": "choice",
+    "prompt": "Quality of life means…",
+    "options": [
+     "how well people can live",
+     "how much a car costs",
+     "how tall a building is"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The passage points to: how well people can live.",
+     "zh": "生活得好不好。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains non-material factors.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "友谊、安全、归属、闲暇。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-8",
+    "type": "choice",
+    "prompt": "After making and trying a plan, a group should…",
+    "options": [
+     "hide the results",
+     "never meet again",
+     "check the results"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The passage points to: check the results.",
+     "zh": "检查结果。"
+    },
+    "level": 1
+   },
+   {
     "id": "sql-5",
     "type": "write",
     "prompt": "Plan a small project to improve your school or neighbourhood. Say the need, two steps, and how you will check success.",
@@ -2302,6 +2967,20 @@
       "zh": "如何检验"
      }
     ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "UNICEF: Convention on the Rights of the Child, children's version",
+    "url": "https://www.unicef.org/child-rights-convention/convention-text-childrens-version",
+    "note": "Children's rights in plain language."
+   },
+   {
+    "kind": "book",
+    "title": "One Hen",
+    "by": "Katie Smith Milway",
+    "note": "A story set in Ghana about a small loan."
    }
   ]
  }

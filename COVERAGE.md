@@ -67,7 +67,7 @@
 
 ## Grade 5
 
-共 39 条：有练习 16，部分 16，需大人协助 6，缺口 1。
+共 39 条：有练习 18，部分 14，需大人协助 6，缺口 1。
 
 来源：https://curriculum.gov.sk.ca/CurriculumOutcomeContent?id=149（数学）、id=31（英语语文）、id=168（社会）。
 
@@ -86,11 +86,11 @@
 | SS5.2 | 毫米 | 部分 | 长度、体积与容量 | 缺实际测量 |
 | SS5.3 | 体积 | 部分 | 长度、体积与容量 | 缺动手搭建 |
 | SS5.4 | 容量 | 部分 | 长度、体积与容量 | 缺实际量取 |
-| SS5.5 | 平行、垂直等 | 部分 | 直线与四边形 | 缺图形辨认题 |
-| SS5.6 | 四边形分类 | 部分 | 直线与四边形 | 缺图形分类 |
+| SS5.5 | 平行、垂直等 | 部分 | 直线与四边形 | 缺立体图形上的线段关系和动手画 |
+| SS5.6 | 四边形分类 | 有练习 | 直线与四边形 |  |
 | SS5.7 | 单一变换 | 部分 | 平移、翻转与旋转 | 旋转练习少 |
 | SP5.1 | 一手与二手数据 | 有练习 | 数据与复式条形图 |  |
-| SP5.2 | 复式条形图 | 部分 | 数据与复式条形图 | 只能搭单组条形图 |
+| SP5.2 | 复式条形图 | 有练习 | 数据与复式条形图 |  |
 | SP5.3 | 可能性 | 有练习 | 可能性 |  |
 | CR5.1 | 身份、社区、社会责任主题文本 | 部分 | 故事：风筝、剧本：新同学 | 篇目少 |
 | CR5.2 | 视觉文本与说服技巧 | 部分 | 广告与说服技巧 | 无视频 |
@@ -117,3 +117,53 @@
 不是逐条对照，只补了下列主题：理财（安省、BC 数学大纲有此内容）、编程基础（安省数学大纲有此内容）、平行四边形与梯形面积（BC 6 年级）。
 社会课各省差异大，未做合并；阿省、魁省、大西洋各省未逐条核对。
 来源：https://www.ontario.ca/page/new-math-curriculum-grades-1-8 、https://curriculum.gov.bc.ca/curriculum/mathematics/6 、https://curriculum.gov.bc.ca/curriculum/search?page=784
+
+## 推荐阅读与观看
+
+每个社会单元和部分语文单元都配了选读内容。我只通过搜索确认过名称和出处，没有逐页看完内容，请大人先过目。推荐内容不计入上面的“有练习”。
+
+| 单元 | 类型 | 内容 |
+|---|---|---|
+| G5 听力：班级演讲 | 视频 | [NFB: Indigenous Cinema in the Classroom](https://www.nfb.ca/playlist/indigenous-cinema-classroom-ages-611/) |
+| G5 剧本：新同学 | 视频 | [NFB: Indigenous Cinema in the Classroom](https://www.nfb.ca/playlist/indigenous-cinema-classroom-ages-611/) |
+| G5 原住民传统 | 视频 | [NFB: Indigenous Cinema in the Classroom](https://www.nfb.ca/playlist/indigenous-cinema-classroom-ages-611/) |
+| G5 原住民传统 | 网站 | [Government of Canada: learning resources about First Nations, Inuit and Métis](https://rcaanc-cirnac.gc.ca/eng/1621447127773/1621447157184) |
+| G5 原住民传统 | 书 | The Barren Grounds (The Misewa Saga, Book 1)（David A. Robertson） |
+| G5 多元文化国家 | 网站 | [The Canadian Encyclopedia: Multiculturalism in Canada](https://thecanadianencyclopedia.ca/en/collection/multiculturalism-in-canada) |
+| G5 多元文化国家 | 网站 | [The Canadian Encyclopedia: Immigration and the Communities of Canada](https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada) |
+| G5 人与土地 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G5 环境与生活 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G5 建国前的欧洲影响 | 网站 | [The Canadian Encyclopedia: Indigenous Peoples resources](https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada) |
+| G5 加拿大的政治演变 | 网站 | [Parliament of Canada: Our Country, Our Parliament](https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament) |
+| G5 治理结构 | 网站 | [Parliament of Canada: Our Country, Our Parliament](https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament) |
+| G5 条约关系 | 网站 | [Office of the Treaty Commissioner (Saskatchewan): treaty resources](https://otc.ca/?p=2760) |
+| G5 条约关系 | 网站 | [The Canadian Encyclopedia: Indigenous Peoples resources](https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada) |
+| G5 可持续管理 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G5 未来经济变化 | 书 | One Hen（Katie Smith Milway） |
+| G5 未来经济变化 | 书 | If the World Were a Village（David J. Smith） |
+| G6 阅读：诗歌与剧本 | 书 | The Barren Grounds (The Misewa Saga, Book 1)（David A. Robertson） |
+| G6 加拿大的地理 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G6 政府与法律 | 网站 | [Parliament of Canada: Our Country, Our Parliament](https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament) |
+| G6 权利、责任与公民 | 网站 | [UNICEF: Convention on the Rights of the Child, children's version](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) |
+| G6 权利、责任与公民 | 网站 | [Parliament of Canada: Our Country, Our Parliament](https://lop.parl.ca/sites/Learn/default/en_CA/OurCountryOurParliament) |
+| G6 原住民与条约 | 书 | I Am Not a Number（Jenny Kay Dupuis and Kathy Kacer） |
+| G6 原住民与条约 | 网站 | [Office of the Treaty Commissioner (Saskatchewan): treaty resources](https://otc.ca/?p=2760) |
+| G6 原住民与条约 | 网站 | [Government of Canada: learning resources about First Nations, Inuit and Métis](https://rcaanc-cirnac.gc.ca/eng/1621447127773/1621447157184) |
+| G6 加拿大与世界 | 书 | If the World Were a Village（David J. Smith） |
+| G6 大西洋邻国：巴西 | 网站 | [National Geographic Kids: Brazil](https://kids.nationalgeographic.com/geography/countries/article/brazil) |
+| G6 大西洋邻国：冰岛 | 网站 | [National Geographic Kids: Iceland](https://kids.nationalgeographic.com/explore/countries/iceland/) |
+| G6 大西洋邻国：加纳 | 书 | One Hen（Katie Smith Milway） |
+| G6 信念、文化与地方 | 网站 | [The Canadian Encyclopedia: Multiculturalism in Canada](https://thecanadianencyclopedia.ca/en/collection/multiculturalism-in-canada) |
+| G6 信念、文化与地方 | 书 | If the World Were a Village（David J. Smith） |
+| G6 相互依存的世界 | 书 | If the World Were a Village（David J. Smith） |
+| G6 文化变迁 | 网站 | [The Canadian Encyclopedia: Immigration and the Communities of Canada](https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada) |
+| G6 土地与定居 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G6 土地与定居 | 网站 | [The Canadian Encyclopedia: Immigration and the Communities of Canada](https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada) |
+| G6 时间与方位 | 网站 | [The Canadian Encyclopedia: Geography](https://thecanadianencyclopedia.ca/en/collection/geography) |
+| G6 现实问题的历史根源 | 书 | I Am Not a Number（Jenny Kay Dupuis and Kathy Kacer） |
+| G6 现实问题的历史根源 | 网站 | [The Canadian Encyclopedia: Indigenous Peoples resources](https://thecanadianencyclopedia.ca/en/collection/educational-resources-indigenous-peoples-in-canada) |
+| G6 权力、公平与特权 | 网站 | [UNICEF: Convention on the Rights of the Child, children's version](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) |
+| G6 权力滥用与受害者 | 书 | Hana's Suitcase（Karen Levine） |
+| G6 权力滥用与受害者 | 书 | I Am Not a Number（Jenny Kay Dupuis and Kathy Kacer） |
+| G6 生活质量与行动 | 网站 | [UNICEF: Convention on the Rights of the Child, children's version](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) |
+| G6 生活质量与行动 | 书 | One Hen（Katie Smith Milway） |
