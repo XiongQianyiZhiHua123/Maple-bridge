@@ -49,13 +49,15 @@ export function stats(state, items) {
   return { due, fresh, learned, total: items.length };
 }
 // 先出到期的，有空位才加新题；复习积压多时自动少给新题
+const shuf = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 export function buildSession(state, items, size = SESSION_SIZE) {
-  const due = items.filter(i => state.items[i.id] && state.items[i.id].due <= today())
+  // 先随机打乱，再按熟悉程度稳定排序：同等熟悉度的题每次顺序不同；新题也是随机抽取
+  const due = shuf(items.filter(i => state.items[i.id] && state.items[i.id].due <= today()))
     .sort((a, b) => state.items[a.id].box - state.items[b.id].box);
-  const fresh = items.filter(i => !state.items[i.id]);
+  const fresh = shuf(items.filter(i => !state.items[i.id]));
   let pick = due.slice(0, size);
   pick = pick.concat(fresh.slice(0, size - pick.length));
   if (!pick.length) // 全部未到期：自由练习最不熟的
-    pick = [...items].sort((a, b) => state.items[a.id].box - state.items[b.id].box).slice(0, size);
-  return pick;
+    pick = shuf(items).sort((a, b) => state.items[a.id].box - state.items[b.id].box).slice(0, size);
+  return shuf(pick);
 }

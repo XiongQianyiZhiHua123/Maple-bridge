@@ -1,0 +1,421 @@
+[
+ {
+  "id": "g3-writing-sentences",
+  "grade": 3,
+  "subject": "writing",
+  "title": {
+   "en": "Writing good sentences",
+   "zh": "写好句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is clearer?",
+    "options": [
+     "The brown dog ran fast.",
+     "Dog ran.",
+     "Thing did stuff.",
+     "It went."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add details.",
+     "zh": "加细节。"
+    },
+    "level": 1,
+    "id": "g3wsn-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence starts correctly?",
+    "options": [
+     "on monday we went to the park",
+     "On Monday, we went to the park.",
+     "On Monday we went to the park",
+     "on Monday, we went to the park."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Capital letters and punctuation.",
+     "zh": "大写和标点。"
+    },
+    "level": 1,
+    "id": "g3wsn-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the words in order to make a sentence.",
+    "tokens": [
+     "The",
+     "cat",
+     "sat",
+     "on",
+     "the",
+     "mat."
+    ],
+    "explain": {
+     "en": "Subject, verb, place.",
+     "zh": "主语谓语地点。"
+    },
+    "level": 1,
+    "id": "g3wsn-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write four sentences about your favourite animal.",
+    "zh": {
+     "zh": "写四句关于你最喜欢动物的话"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "Each sentence starts with a capital letter.",
+      "zh": "首字母大写"
+     },
+     {
+      "en": "Each sentence ends with punctuation.",
+      "zh": "句末有标点"
+     },
+     {
+      "en": "I used describing words.",
+      "zh": "用了描写词"
+     }
+    ],
+    "id": "g3wsn-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which describing word fits “the ___ cat”?",
+    "options": [
+     "quickly",
+     "fluffy",
+     "run",
+     "under"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Adjective.",
+     "zh": "形容词。"
+    },
+    "level": 1,
+    "id": "g3-writing-sentences-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a command?",
+    "options": [
+     "I closed the door.",
+     "The door is red.",
+     "Close the door.",
+     "Is the door open?"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A command tells someone what to do.",
+     "zh": "命令句。"
+    },
+    "level": 1,
+    "id": "g3-writing-sentences-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you check when you finish writing?",
+    "options": [
+     "only the title",
+     "only the date",
+     "nothing",
+     "capitals and periods"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Proofread.",
+     "zh": "检查大写句号。"
+    },
+    "level": 1,
+    "id": "g3-writing-sentences-p3"
+   }
+  ]
+ },
+ {
+  "id": "g3-writing-story",
+  "grade": 3,
+  "subject": "writing",
+  "title": {
+   "en": "Writing a story",
+   "zh": "写故事"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "A story has…",
+    "options": [
+     "a beginning, middle and end",
+     "only an end",
+     "only a title",
+     "no characters"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Three parts.",
+     "zh": "三部分。"
+    },
+    "level": 1,
+    "id": "g3wst-1"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the story parts in order.",
+    "tokens": [
+     "beginning",
+     "problem",
+     "solution",
+     "ending"
+    ],
+    "explain": {
+     "en": "Story shape.",
+     "zh": "故事结构。"
+    },
+    "level": 1,
+    "id": "g3wst-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word shows time?",
+    "options": [
+     "because",
+     "red",
+     "then",
+     "happy"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Then shows what comes next.",
+     "zh": "then 表示接着。"
+    },
+    "level": 1,
+    "id": "g3wst-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write a short story about a day at the park. Tell what happened first, next and last.",
+    "zh": {
+     "zh": "写在公园的一天，先后顺序"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a beginning, middle and end.",
+      "zh": "有开头中间结尾"
+     },
+     {
+      "en": "I used first, next, last.",
+      "zh": "用了顺序词"
+     },
+     {
+      "en": "I used capital letters and periods.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g3wst-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence shows a problem?",
+    "options": [
+     "The kite is blue.",
+     "The kite got stuck in a tree.",
+     "I like kites.",
+     "The day was sunny."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Problem in the story.",
+     "zh": "问题。"
+    },
+    "level": 1,
+    "id": "g3-writing-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a good ending?",
+    "options": [
+     "First, we met.",
+     "The kite is red.",
+     "We were happy and went home.",
+     "What is a kite?"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "An ending closes the story.",
+     "zh": "结局。"
+    },
+    "level": 1,
+    "id": "g3-writing-story-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Story characters are…",
+    "options": [
+     "the page numbers",
+     "the title",
+     "the pictures only",
+     "the people or animals in it"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Characters.",
+     "zh": "人物。"
+    },
+    "level": 1,
+    "id": "g3-writing-story-p3"
+   }
+  ]
+ },
+ {
+  "id": "g3-writing-letter",
+  "grade": 3,
+  "subject": "writing",
+  "title": {
+   "en": "Writing a letter",
+   "zh": "写信"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "A letter starts with…",
+    "options": [
+     "a greeting like “Dear Grandma,”",
+     "the end",
+     "a title",
+     "a picture"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Greeting first.",
+     "zh": "问候开头。"
+    },
+    "level": 1,
+    "id": "g3wl-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How can a letter end?",
+    "options": [
+     "Dear Sam",
+     "With love, Sam",
+     "The End",
+     "Hello"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Closing and name.",
+     "zh": "结尾署名。"
+    },
+    "level": 1,
+    "id": "g3wl-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the letter parts in order.",
+    "tokens": [
+     "greeting",
+     "message",
+     "closing",
+     "name"
+    ],
+    "explain": {
+     "en": "Letter format.",
+     "zh": "信的格式。"
+    },
+    "level": 1,
+    "id": "g3wl-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write a short letter to a friend or family member. Tell them about your week.",
+    "zh": {
+     "zh": "给朋友或家人写信"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I started with Dear…",
+      "zh": "以 Dear 开头"
+     },
+     {
+      "en": "I wrote about my week.",
+      "zh": "写了一周"
+     },
+     {
+      "en": "I ended with a closing and my name.",
+      "zh": "有结尾和署名"
+     }
+    ],
+    "id": "g3wl-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a good greeting?",
+    "options": [
+     "Goodbye Mei",
+     "Dear Aunt Mei,",
+     "The End",
+     "Hello bus"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Dear + name.",
+     "zh": "Dear 加名字。"
+    },
+    "level": 1,
+    "id": "g3-writing-letter-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does the date go?",
+    "options": [
+     "in the middle",
+     "at the end",
+     "at the top",
+     "nowhere"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Letters often start with the date.",
+     "zh": "日期放最上面。"
+    },
+    "level": 1,
+    "id": "g3-writing-letter-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word shows love in a closing?",
+    "options": [
+     "Stop",
+     "Maybe",
+     "Never",
+     "Love"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Closing.",
+     "zh": "结束语。"
+    },
+    "level": 1,
+    "id": "g3-writing-letter-p3"
+   }
+  ]
+ }
+]

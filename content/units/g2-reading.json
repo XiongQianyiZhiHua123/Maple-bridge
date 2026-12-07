@@ -1,0 +1,497 @@
+[
+ {
+  "id": "g2-reading-story",
+  "grade": 2,
+  "subject": "reading",
+  "title": {
+   "en": "Story: Sam and the Snow",
+   "zh": "故事：Sam 和雪"
+  },
+  "passage": {
+   "title": "Sam and the Snow",
+   "sentences": [
+    "It snowed all night.",
+    "In the morning, Sam looked out the window.",
+    "The yard was white and soft.",
+    "Sam put on his boots and ran outside.",
+    "He made a snowball and threw it at a tree.",
+    "Then he rolled a big snowman.",
+    "Sam smiled. It was a happy day."
+   ],
+   "summary": {
+    "zh": "下了一夜雪，Sam 穿靴子跑到外面，扔雪球、堆雪人，度过开心的一天。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "When did it snow?",
+    "options": [
+     "all night",
+     "at noon",
+     "only in the morning",
+     "never"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "一整夜。"
+    },
+    "level": 1,
+    "id": "g2rk-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour was the yard?",
+    "options": [
+     "green",
+     "white",
+     "blue",
+     "red"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "白色。"
+    },
+    "level": 1,
+    "id": "g2rk-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence where Sam goes outside.",
+    "explain": {
+     "en": "He put on boots and ran outside.",
+     "zh": "出去。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2rk-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Sam make at the end?",
+    "options": [
+     "a cake",
+     "a boat",
+     "a snowman",
+     "a kite"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "雪人。"
+    },
+    "level": 1,
+    "id": "g2rk-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Sam feel?",
+    "options": [
+     "happy",
+     "sad",
+     "angry",
+     "scared"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "开心。"
+    },
+    "level": 1,
+    "id": "g2rk-5"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "It snowed.",
+     "Sam looked out the window.",
+     "Sam ran outside.",
+     "Sam made a snowman."
+    ],
+    "explain": {
+     "en": "Follow the story.",
+     "zh": "按顺序。"
+    },
+    "level": 1,
+    "id": "g2rk-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Sam throw?",
+    "options": [
+     "a ball",
+     "a snowball",
+     "a kite",
+     "a boot"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "雪球。"
+    },
+    "level": 1,
+    "id": "g2-reading-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does soft describe?",
+    "options": [
+     "the boots",
+     "the tree",
+     "the yard",
+     "the window"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "院子。"
+    },
+    "level": 1,
+    "id": "g2-reading-story-p2"
+   }
+  ]
+ },
+ {
+  "id": "g2-reading-info",
+  "grade": 2,
+  "subject": "reading",
+  "title": {
+   "en": "Information: Plants",
+   "zh": "说明文：植物"
+  },
+  "passage": {
+   "title": "Plants",
+   "sentences": [
+    "Plants need sunlight, water and air to grow.",
+    "Roots take in water from the soil.",
+    "Leaves use sunlight to make food for the plant.",
+    "Some plants give us food, like carrots and apples.",
+    "Other plants give us wood for houses.",
+    "Plants are important for people and animals."
+   ],
+   "summary": {
+    "zh": "植物需要阳光水和空气，根吸水，叶子用阳光制造养分，植物给我们食物和木材。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do plants need?",
+    "options": [
+     "sunlight, water and air",
+     "only candy",
+     "only toys",
+     "only music"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "阳光水空气。"
+    },
+    "level": 1,
+    "id": "g2ri-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do roots do?",
+    "options": [
+     "make wood",
+     "take in water",
+     "sing",
+     "drive"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "吸水。"
+    },
+    "level": 1,
+    "id": "g2ri-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about leaves.",
+    "explain": {
+     "en": "Leaves use sunlight.",
+     "zh": "叶子。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g2ri-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which food comes from plants?",
+    "options": [
+     "milk",
+     "cheese",
+     "apples",
+     "fish"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "苹果。"
+    },
+    "level": 1,
+    "id": "g2ri-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do we get from some plants for houses?",
+    "options": [
+     "wood",
+     "glass",
+     "plastic",
+     "sand"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "木材。"
+    },
+    "level": 1,
+    "id": "g2ri-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Plants are loud.",
+     "Plants are important.",
+     "Water is cold.",
+     "Houses are tall."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "植物重要。"
+    },
+    "level": 1,
+    "id": "g2ri-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do leaves use to make food?",
+    "options": [
+     "boots",
+     "sunlight",
+     "sand",
+     "paper"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "阳光。"
+    },
+    "level": 1,
+    "id": "g2-reading-info-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which plant food is named?",
+    "options": [
+     "bread",
+     "milk",
+     "carrots",
+     "eggs"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "胡萝卜。"
+    },
+    "level": 1,
+    "id": "g2-reading-info-p2"
+   }
+  ]
+ },
+ {
+  "id": "g2-reading-poem",
+  "grade": 2,
+  "subject": "reading",
+  "title": {
+   "en": "Poem: My Shadow Friend",
+   "zh": "诗歌：影子朋友"
+  },
+  "passage": {
+   "title": "My Shadow Friend",
+   "sentences": [
+    "I have a friend who follows me,",
+    "wherever I may go.",
+    "It runs and jumps and plays with me,",
+    "but never says hello.",
+    "When clouds come out, it hides away,",
+    "and then it comes again."
+   ],
+   "summary": {
+    "zh": "原创小诗：影子跟着我跑跳，从不说话；云来了就躲起来，云走了又回来。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who is the friend in the poem?",
+    "options": [
+     "a shadow",
+     "a dog",
+     "a cat",
+     "a bird"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Title.",
+     "zh": "影子。"
+    },
+    "level": 1,
+    "id": "g2rp-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the shadow do?",
+    "options": [
+     "sleeps all day",
+     "follows the speaker",
+     "sings",
+     "cooks"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First lines.",
+     "zh": "跟着。"
+    },
+    "level": 1,
+    "id": "g2rp-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which two words rhyme?",
+    "options": [
+     "friend and play",
+     "clouds and hides",
+     "go and hello",
+     "me and again"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Same ending sound.",
+     "zh": "押韵。"
+    },
+    "level": 1,
+    "id": "g2rp-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "When does the shadow hide?",
+    "options": [
+     "when clouds come out",
+     "at lunch",
+     "in the car",
+     "in a box"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth line.",
+     "zh": "云出来时。"
+    },
+    "level": 1,
+    "id": "g2rp-4"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line that says the shadow never speaks.",
+    "explain": {
+     "en": "“Never says hello”.",
+     "zh": "不说话。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g2rp-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the shadow do when clouds come?",
+    "options": [
+     "sings",
+     "hides away",
+     "dances",
+     "sleeps"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth line.",
+     "zh": "躲起来。"
+    },
+    "level": 1,
+    "id": "g2-reading-poem-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Does the shadow talk?",
+    "options": [
+     "no",
+     "yes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Never says hello.",
+     "zh": "不说话。"
+    },
+    "level": 1,
+    "id": "g2-reading-poem-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many lines?",
+    "options": [
+     "3",
+     "8",
+     "10",
+     "6"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Count them.",
+     "zh": "六行。"
+    },
+    "level": 1,
+    "id": "g2-reading-poem-p3"
+   }
+  ]
+ },
+ {
+  "id": "g2-reading-fluency",
+  "grade": 2,
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud",
+   "zh": "朗读练习"
+  },
+  "items": [
+   {
+    "id": "g2fl-1",
+    "type": "fluency",
+    "level": 1,
+    "prompt": "Read this aloud.",
+    "text": "I have a little dog. His name is Bo. Bo likes to run in the park. He likes to play with a red ball."
+   },
+   {
+    "id": "g2fl-2",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly.",
+    "text": "On Saturday we went to the lake. The water was cold, but we put our feet in. A duck swam by and we waved. Then we ate sandwiches on the grass."
+   },
+   {
+    "id": "g2-reading-fluency-p1",
+    "type": "fluency",
+    "level": 3,
+    "prompt": "Read this aloud with expression.",
+    "text": "“Wait for me!” called Nora. She ran up the hill as fast as she could. At the top, she stopped and smiled. The whole town looked small and bright below her."
+   }
+  ]
+ }
+]

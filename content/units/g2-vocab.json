@@ -1,0 +1,275 @@
+[
+ {
+  "id": "g2-vocab-school",
+  "grade": 2,
+  "subject": "vocab",
+  "title": {
+   "en": "School",
+   "zh": "学校"
+  },
+  "words": [
+   {
+    "id": "g2vs-1",
+    "word": "book",
+    "zh": "书",
+    "def": "pages you read",
+    "example": "I read a ___ at school.",
+    "zhExample": "我在学校读书。"
+   },
+   {
+    "id": "g2vs-2",
+    "word": "pencil",
+    "zh": "铅笔",
+    "def": "a tool for writing",
+    "example": "I write with a ___.",
+    "zhExample": "我用铅笔写字。"
+   },
+   {
+    "id": "g2vs-3",
+    "word": "paper",
+    "zh": "纸",
+    "def": "thin sheets for writing or drawing",
+    "example": "I draw on ___.",
+    "zhExample": "我在纸上画画。"
+   },
+   {
+    "id": "g2vs-4",
+    "word": "class",
+    "zh": "班级",
+    "def": "a group of students",
+    "example": "Our ___ has 22 children.",
+    "zhExample": "我们班有 22 个孩子。"
+   },
+   {
+    "id": "g2vs-5",
+    "word": "friend",
+    "zh": "朋友",
+    "def": "someone you like to be with",
+    "example": "My ___ plays with me.",
+    "zhExample": "我的朋友和我一起玩。"
+   },
+   {
+    "id": "g2vs-6",
+    "word": "read",
+    "zh": "读",
+    "def": "to look at words and say them",
+    "example": "I like to ___ stories.",
+    "zhExample": "我喜欢读故事。"
+   },
+   {
+    "id": "g2vs-7",
+    "word": "write",
+    "zh": "写",
+    "def": "to make words with a pencil",
+    "example": "Please ___ your name.",
+    "zhExample": "请写下你的名字。"
+   },
+   {
+    "id": "g2vs-8",
+    "word": "draw",
+    "zh": "画",
+    "def": "to make a picture with a pencil",
+    "example": "I can ___ a house.",
+    "zhExample": "我会画房子。"
+   },
+   {
+    "id": "g2vs-9",
+    "word": "share",
+    "zh": "分享",
+    "def": "to give some to others",
+    "example": "We ___ the crayons.",
+    "zhExample": "我们分享蜡笔。"
+   },
+   {
+    "id": "g2vs-10",
+    "word": "listen",
+    "zh": "听",
+    "def": "to pay attention to sounds",
+    "example": "Please ___ to the teacher.",
+    "zhExample": "请听老师讲。"
+   }
+  ]
+ },
+ {
+  "id": "g2-vocab-home",
+  "grade": 2,
+  "subject": "vocab",
+  "title": {
+   "en": "Home and family",
+   "zh": "家和家人"
+  },
+  "words": [
+   {
+    "id": "g2vh-1",
+    "word": "family",
+    "zh": "家人",
+    "def": "the people you live with",
+    "example": "My ___ eats supper together.",
+    "zhExample": "我家人一起吃晚饭。"
+   },
+   {
+    "id": "g2vh-2",
+    "word": "home",
+    "zh": "家",
+    "def": "the place where you live",
+    "example": "I go ___ after school.",
+    "zhExample": "放学后我回家。"
+   },
+   {
+    "id": "g2vh-3",
+    "word": "kitchen",
+    "zh": "厨房",
+    "def": "the room where food is made",
+    "example": "Mom cooks in the ___.",
+    "zhExample": "妈妈在厨房做饭。"
+   },
+   {
+    "id": "g2vh-4",
+    "word": "bed",
+    "zh": "床",
+    "def": "furniture for sleeping",
+    "example": "I sleep in my ___.",
+    "zhExample": "我睡在自己的床上。"
+   },
+   {
+    "id": "g2vh-5",
+    "word": "table",
+    "zh": "桌子",
+    "def": "furniture with a flat top",
+    "example": "We eat at the ___.",
+    "zhExample": "我们在桌子旁吃饭。"
+   },
+   {
+    "id": "g2vh-6",
+    "word": "door",
+    "zh": "门",
+    "def": "something you open to go in or out",
+    "example": "Please close the ___.",
+    "zhExample": "请关门。"
+   },
+   {
+    "id": "g2vh-7",
+    "word": "window",
+    "zh": "窗户",
+    "def": "glass in a wall that lets in light",
+    "example": "I look out the ___.",
+    "zhExample": "我从窗户往外看。"
+   },
+   {
+    "id": "g2vh-8",
+    "word": "breakfast",
+    "zh": "早餐",
+    "def": "the first meal of the day",
+    "example": "I eat ___ at seven.",
+    "zhExample": "我七点吃早餐。"
+   },
+   {
+    "id": "g2vh-9",
+    "word": "clock",
+    "zh": "钟",
+    "def": "a tool that shows the time",
+    "example": "The ___ says it is noon.",
+    "zhExample": "钟显示现在是中午。"
+   },
+   {
+    "id": "g2vh-10",
+    "word": "toy",
+    "zh": "玩具",
+    "def": "something you play with",
+    "example": "I put away my ___.",
+    "zhExample": "我收好玩具。"
+   }
+  ]
+ },
+ {
+  "id": "g2-vocab-nature",
+  "grade": 2,
+  "subject": "vocab",
+  "title": {
+   "en": "Animals and nature",
+   "zh": "动物与自然"
+  },
+  "words": [
+   {
+    "id": "g2vn-1",
+    "word": "animal",
+    "zh": "动物",
+    "def": "a living thing that moves",
+    "example": "A dog is an ___.",
+    "zhExample": "狗是一种动物。"
+   },
+   {
+    "id": "g2vn-2",
+    "word": "tree",
+    "zh": "树",
+    "def": "a tall plant with a trunk",
+    "example": "A bird sits in the ___.",
+    "zhExample": "鸟坐在树上。"
+   },
+   {
+    "id": "g2vn-3",
+    "word": "sun",
+    "zh": "太阳",
+    "def": "the star that gives us light",
+    "example": "The ___ is bright today.",
+    "zhExample": "今天太阳很亮。"
+   },
+   {
+    "id": "g2vn-4",
+    "word": "moon",
+    "zh": "月亮",
+    "def": "the light we see at night",
+    "example": "The ___ is round.",
+    "zhExample": "月亮是圆的。"
+   },
+   {
+    "id": "g2vn-5",
+    "word": "water",
+    "zh": "水",
+    "def": "a clear liquid we drink",
+    "example": "I drink ___ every day.",
+    "zhExample": "我每天喝水。"
+   },
+   {
+    "id": "g2vn-6",
+    "word": "cow",
+    "zh": "奶牛",
+    "def": "a farm animal that gives milk",
+    "example": "The ___ eats grass.",
+    "zhExample": "奶牛吃草。"
+   },
+   {
+    "id": "g2vn-7",
+    "word": "duck",
+    "zh": "鸭子",
+    "def": "a bird that swims",
+    "example": "The ___ swims on the pond.",
+    "zhExample": "鸭子在池塘里游。"
+   },
+   {
+    "id": "g2vn-8",
+    "word": "rabbit",
+    "zh": "兔子",
+    "def": "a small animal with long ears",
+    "example": "The ___ hops.",
+    "zhExample": "兔子蹦蹦跳。"
+   },
+   {
+    "id": "g2vn-9",
+    "word": "bear",
+    "zh": "熊",
+    "def": "a large furry animal",
+    "example": "The ___ sleeps in winter.",
+    "zhExample": "熊在冬天睡觉。"
+   },
+   {
+    "id": "g2vn-10",
+    "word": "winter",
+    "zh": "冬天",
+    "def": "the cold season",
+    "example": "We play in the snow in ___.",
+    "zhExample": "冬天我们在雪里玩。"
+   }
+  ]
+ }
+]

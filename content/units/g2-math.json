@@ -1,0 +1,939 @@
+[
+ {
+  "id": "g2-math-numbers",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Numbers to 100",
+   "zh": "100 以内的数"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2Place",
+    "level": 1,
+    "id": "g2n-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Skip",
+    "level": 1,
+    "id": "g2n-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Skip",
+    "level": 2,
+    "id": "g2n-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g2OddEven",
+    "level": 1,
+    "id": "g2n-4"
+   },
+   {
+    "type": "gen",
+    "gen": "g2OddEven",
+    "level": 2,
+    "id": "g2n-5"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Compare",
+    "level": 1,
+    "id": "g2n-6"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Compare",
+    "level": 2,
+    "id": "g2n-7"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the numbers in order from least to greatest.",
+    "tokens": [
+     "14",
+     "27",
+     "53",
+     "88"
+    ],
+    "explain": {
+     "en": "Compare tens first.",
+     "zh": "先比十位。"
+    },
+    "level": 1,
+    "id": "g2n-8"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which number is 4 tens and 6 ones?",
+    "options": [
+     "64",
+     "46",
+     "406",
+     "40"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "4 tens = 40, plus 6.",
+     "zh": "40 + 6。"
+    },
+    "level": 1,
+    "id": "g2n-9"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-addsub",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Add and subtract to 100",
+   "zh": "100 以内加减法"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2AddSub",
+    "level": 1,
+    "id": "g2as-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2AddSub",
+    "level": 1,
+    "id": "g2as-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g2AddSub",
+    "level": 2,
+    "id": "g2as-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g2AddSub",
+    "level": 2,
+    "id": "g2as-4"
+   },
+   {
+    "type": "input",
+    "prompt": "There are 24 red apples and 15 green apples. How many apples in all?",
+    "accept": [
+     "39"
+    ],
+    "explain": {
+     "en": "24 + 15 = 39.",
+     "zh": "24 + 15 = 39。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g2as-5"
+   },
+   {
+    "type": "input",
+    "prompt": "Mia had 50 stickers. She gave away 20. How many are left?",
+    "accept": [
+     "30"
+    ],
+    "explain": {
+     "en": "50 − 20 = 30.",
+     "zh": "50 − 20 = 30。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g2as-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is 36 + 0?",
+    "options": [
+     "36",
+     "0",
+     "37",
+     "360"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Adding zero changes nothing.",
+     "zh": "加零不变。"
+    },
+    "level": 1,
+    "id": "g2as-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the same as 7 + 5?",
+    "options": [
+     "7 − 5",
+     "5 − 7",
+     "5 + 7",
+     "75"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Order does not change the sum.",
+     "zh": "交换顺序和不变。"
+    },
+    "level": 1,
+    "id": "g2as-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-patterns",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Patterns and equality",
+   "zh": "规律与相等"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2Skip",
+    "level": 1,
+    "id": "g2pt-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Skip",
+    "level": 2,
+    "id": "g2pt-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What comes next? red, blue, blue, red, blue, blue, ___",
+    "options": [
+     "red",
+     "blue",
+     "green",
+     "yellow"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The pattern repeats: red, blue, blue.",
+     "zh": "重复：红蓝蓝。"
+    },
+    "level": 1,
+    "id": "g2pt-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which pattern is increasing?",
+    "options": [
+     "20, 15, 10, 5",
+     "5, 10, 15, 20",
+     "5, 5, 5, 5",
+     "1, 9, 2, 8"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Numbers get bigger by the same amount.",
+     "zh": "逐次变大。"
+    },
+    "level": 1,
+    "id": "g2pt-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is true?",
+    "options": [
+     "8 + 2 = 5 + 4",
+     "8 + 2 = 9",
+     "8 + 2 = 5 + 5",
+     "3 + 3 = 7"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Both sides equal 10.",
+     "zh": "两边都是 10。"
+    },
+    "level": 1,
+    "id": "g2pt-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sign fits? 15 ___ 12",
+    "options": [
+     "=",
+     "≠"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "15 and 12 are not equal.",
+     "zh": "15 与 12 不相等。"
+    },
+    "level": 1,
+    "id": "g2pt-6"
+   },
+   {
+    "type": "input",
+    "prompt": "What number makes this true? 7 + □ = 12",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "12 − 7 = 5.",
+     "zh": "12 − 7 = 5。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g2pt-7"
+   },
+   {
+    "type": "input",
+    "prompt": "Add 2 each time: 4, 6, 8, ___",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "8 + 2 = 10.",
+     "zh": "8 + 2 = 10。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g2pt-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-measure",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Measuring with units",
+   "zh": "用非标准单位测量"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "A pencil is about 6 paper clips long. A book is about 10 paper clips long. Which is longer?",
+    "options": [
+     "the book",
+     "the pencil",
+     "they are the same"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "10 is more than 6.",
+     "zh": "10 比 6 大。"
+    },
+    "level": 1,
+    "id": "g2ms-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "To measure a desk, which unit is better?",
+    "options": [
+     "raindrops",
+     "hand spans",
+     "clouds",
+     "sand grains"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Pick a unit that is the same size every time.",
+     "zh": "选大小固定的单位。"
+    },
+    "level": 1,
+    "id": "g2ms-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is heavier?",
+    "options": [
+     "a bag of apples",
+     "a feather",
+     "a paper clip"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Lift it in your mind.",
+     "zh": "苹果袋更重。"
+    },
+    "level": 1,
+    "id": "g2ms-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which unit could measure mass?",
+    "options": [
+     "minutes",
+     "a clock",
+     "marbles on a balance",
+     "a map"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A balance compares mass.",
+     "zh": "天平比较质量。"
+    },
+    "level": 1,
+    "id": "g2ms-4"
+   },
+   {
+    "type": "input",
+    "prompt": "A rope is 8 cubes long. A ribbon is 5 cubes long. How many cubes longer is the rope?",
+    "accept": [
+     "3"
+    ],
+    "explain": {
+     "en": "8 − 5 = 3.",
+     "zh": "8 − 5 = 3。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g2ms-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Estimate: How many cubes long is your pencil?",
+    "options": [
+     "about 100",
+     "about 1",
+     "about 8 to 12",
+     "about 1000"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A cube is small.",
+     "zh": "方块很小。"
+    },
+    "level": 1,
+    "id": "g2ms-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "To compare two lengths fairly you should…",
+    "options": [
+     "use different units",
+     "use the same unit for both",
+     "guess",
+     "skip measuring"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Same unit.",
+     "zh": "相同单位。"
+    },
+    "level": 2,
+    "id": "g2ms-7"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-shapes",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Shapes and objects",
+   "zh": "图形与物体"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which 3-D object is like a ball?",
+    "options": [
+     "sphere",
+     "cube",
+     "cone",
+     "pyramid"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A sphere is round.",
+     "zh": "球。"
+    },
+    "level": 1,
+    "id": "g2sh-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which 3-D object is like a box?",
+    "options": [
+     "sphere",
+     "cube",
+     "cylinder",
+     "cone"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "6 square faces.",
+     "zh": "正方体。"
+    },
+    "level": 1,
+    "id": "g2sh-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which 3-D object is like a can?",
+    "options": [
+     "cone",
+     "cube",
+     "cylinder",
+     "pyramid"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Two circles and a curved side.",
+     "zh": "圆柱。"
+    },
+    "level": 1,
+    "id": "g2sh-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape is a triangle?",
+    "options": [
+     "A",
+     "B",
+     "C"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "3 sides.",
+     "zh": "3 条边。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         93.30127018922194,
+         74.99999999999999
+        ],
+        [
+         6.698729810778083,
+         75.00000000000003
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         100.0,
+         50.0
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         0.0,
+         50.00000000000001
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         85.35533905932738,
+         14.644660940672622
+        ],
+        [
+         100.0,
+         50.0
+        ],
+        [
+         85.35533905932738,
+         85.35533905932738
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         14.64466094067263,
+         85.35533905932738
+        ],
+        [
+         0.0,
+         50.00000000000001
+        ],
+        [
+         14.644660940672615,
+         14.64466094067263
+        ]
+       ]
+      }
+     ]
+    },
+    "id": "g2sh-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape has 4 equal sides? (square)",
+    "options": [
+     "A",
+     "B",
+     "C"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Square.",
+     "zh": "正方形。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         93.30127018922194,
+         74.99999999999999
+        ],
+        [
+         6.698729810778083,
+         75.00000000000003
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         100,
+         100
+        ],
+        [
+         0,
+         100
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         85.35533905932738,
+         14.644660940672622
+        ],
+        [
+         100.0,
+         50.0
+        ],
+        [
+         85.35533905932738,
+         85.35533905932738
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         14.64466094067263,
+         85.35533905932738
+        ],
+        [
+         0.0,
+         50.00000000000001
+        ],
+        [
+         14.644660940672615,
+         14.64466094067263
+        ]
+       ]
+      }
+     ]
+    },
+    "id": "g2sh-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A circle has…",
+    "options": [
+     "3 corners",
+     "4 corners",
+     "no corners",
+     "5 corners"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "It is round.",
+     "zh": "没有角。"
+    },
+    "level": 1,
+    "id": "g2sh-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "If you trace the bottom of a cube you get a…",
+    "options": [
+     "square",
+     "circle",
+     "triangle",
+     "star"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Cube faces are squares.",
+     "zh": "正方形。"
+    },
+    "level": 1,
+    "id": "g2sh-7"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-data",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Graphs and pictographs",
+   "zh": "实物图与象形图"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which fruit got the most votes?",
+    "options": [
+     "Apple",
+     "Banana",
+     "Grape"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Count the stars.",
+     "zh": "最多的星。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Fruit",
+       "Votes (★ = 1)"
+      ],
+      [
+       "Apple",
+       "★★★★★"
+      ],
+      [
+       "Banana",
+       "★★★"
+      ],
+      [
+       "Grape",
+       "★★★★★★★"
+      ]
+     ]
+    },
+    "id": "g2da-1"
+   },
+   {
+    "type": "input",
+    "prompt": "How many votes did Banana get?",
+    "accept": [
+     "3"
+    ],
+    "explain": {
+     "en": "Count the stars.",
+     "zh": "数星星。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Fruit",
+       "Votes (★ = 1)"
+      ],
+      [
+       "Apple",
+       "★★★★★"
+      ],
+      [
+       "Banana",
+       "★★★"
+      ],
+      [
+       "Grape",
+       "★★★★★★★"
+      ]
+     ]
+    },
+    "id": "g2da-2"
+   },
+   {
+    "type": "input",
+    "prompt": "How many more votes did Grape get than Apple?",
+    "accept": [
+     "2"
+    ],
+    "explain": {
+     "en": "7 − 5 = 2.",
+     "zh": "7 − 5 = 2。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Fruit",
+       "Votes (★ = 1)"
+      ],
+      [
+       "Apple",
+       "★★★★★"
+      ],
+      [
+       "Banana",
+       "★★★"
+      ],
+      [
+       "Grape",
+       "★★★★★★★"
+      ]
+     ]
+    },
+    "id": "g2da-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which pet is the least common?",
+    "options": [
+     "Dog",
+     "Fish",
+     "Cat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Shortest bar.",
+     "zh": "最矮的条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "bar",
+     "title": "Our pets",
+     "labels": [
+      "Dog",
+      "Cat",
+      "Fish"
+     ],
+     "values": [
+      7,
+      5,
+      3
+     ],
+     "max": 8
+    },
+    "id": "g2da-4"
+   },
+   {
+    "type": "input",
+    "prompt": "How many dogs?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "Read the bar.",
+     "zh": "读条形。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "bar",
+     "title": "Our pets",
+     "labels": [
+      "Dog",
+      "Cat",
+      "Fish"
+     ],
+     "values": [
+      7,
+      5,
+      3
+     ],
+     "max": 8
+    },
+    "id": "g2da-5"
+   },
+   {
+    "type": "input",
+    "prompt": "How many pets in all?",
+    "accept": [
+     "15"
+    ],
+    "explain": {
+     "en": "7 + 5 + 3 = 15.",
+     "zh": "7 + 5 + 3 = 15。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "bar",
+     "title": "Our pets",
+     "labels": [
+      "Dog",
+      "Cat",
+      "Fish"
+     ],
+     "values": [
+      7,
+      5,
+      3
+     ],
+     "max": 8
+    },
+    "id": "g2da-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "A pictograph uses…",
+    "options": [
+     "pictures or symbols to show data",
+     "only numbers",
+     "only letters",
+     "no data"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Symbols stand for counts.",
+     "zh": "用符号表示数量。"
+    },
+    "level": 1,
+    "id": "g2da-7"
+   }
+  ]
+ }
+]

@@ -110,6 +110,18 @@
     "type": "gen",
     "gen": "g5Round",
     "level": 3
+   },
+   {
+    "id": "g5-math-placevalue-x1",
+    "type": "gen",
+    "gen": "g5Place",
+    "level": 1
+   },
+   {
+    "id": "g5-math-placevalue-x2",
+    "type": "gen",
+    "gen": "g5Round",
+    "level": 2
    }
   ]
  },
@@ -204,6 +216,18 @@
     "type": "gen",
     "gen": "g5Mult",
     "level": 2
+   },
+   {
+    "id": "g5-math-multiply-x1",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 1
+   },
+   {
+    "id": "g5-math-multiply-x2",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
    }
   ]
  },
@@ -295,6 +319,18 @@
    },
    {
     "id": "g5dv-8",
+    "type": "gen",
+    "gen": "g5Remainder",
+    "level": 2
+   },
+   {
+    "id": "g5-math-divide-x1",
+    "type": "gen",
+    "gen": "g5Div",
+    "level": 1
+   },
+   {
+    "id": "g5-math-divide-x2",
     "type": "gen",
     "gen": "g5Remainder",
     "level": 2
@@ -400,6 +436,18 @@
     "type": "gen",
     "gen": "g5Mult",
     "level": 3
+   },
+   {
+    "id": "g5-math-estimate-x1",
+    "type": "gen",
+    "gen": "g5Round",
+    "level": 1
+   },
+   {
+    "id": "g5-math-estimate-x2",
+    "type": "gen",
+    "gen": "g5Mult",
+    "level": 2
    }
   ]
  },
@@ -507,6 +555,18 @@
     "type": "gen",
     "gen": "g5Equivalent",
     "level": 3
+   },
+   {
+    "id": "g5-math-fractions-x1",
+    "type": "gen",
+    "gen": "fracOfNumber",
+    "level": 1
+   },
+   {
+    "id": "g5-math-fractions-x2",
+    "type": "gen",
+    "gen": "fracOfNumber",
+    "level": 2
    }
   ]
  },
@@ -628,6 +688,18 @@
     "type": "gen",
     "gen": "g5DecSub",
     "level": 3
+   },
+   {
+    "id": "g5-math-decimals-x1",
+    "type": "gen",
+    "gen": "g5DecAdd",
+    "level": 1
+   },
+   {
+    "id": "g5-math-decimals-x2",
+    "type": "gen",
+    "gen": "g5DecSub",
+    "level": 2
    }
   ]
  },
@@ -735,6 +807,18 @@
     "id": "g5pa-8",
     "type": "gen",
     "gen": "g5Solve",
+    "level": 2
+   },
+   {
+    "id": "g5-math-patterns-x1",
+    "type": "gen",
+    "gen": "g5Solve",
+    "level": 1
+   },
+   {
+    "id": "g5-math-patterns-x2",
+    "type": "gen",
+    "gen": "nextTerm",
     "level": 2
    }
   ]
@@ -879,6 +963,18 @@
     "type": "gen",
     "gen": "boxVolume",
     "level": 2
+   },
+   {
+    "id": "g5-math-measure-x1",
+    "type": "gen",
+    "gen": "unitConvert",
+    "level": 1
+   },
+   {
+    "id": "g5-math-measure-x2",
+    "type": "gen",
+    "gen": "unitConvert",
+    "level": 2
    }
   ]
  },
@@ -1004,6 +1100,18 @@
     "id": "g5re-8",
     "type": "gen",
     "gen": "g5Perimeter",
+    "level": 2
+   },
+   {
+    "id": "g5-math-rectangles-x1",
+    "type": "gen",
+    "gen": "g5Perimeter",
+    "level": 1
+   },
+   {
+    "id": "g5-math-rectangles-x2",
+    "type": "gen",
+    "gen": "rectArea",
     "level": 2
    }
   ]
@@ -2505,6 +2613,24 @@
       "zh": "记录 20 次"
      }
     ]
+   },
+   {
+    "id": "g5-math-chance-x1",
+    "type": "gen",
+    "gen": "probFraction",
+    "level": 1
+   },
+   {
+    "id": "g5-math-chance-x2",
+    "type": "gen",
+    "gen": "probFraction",
+    "level": 2
+   },
+   {
+    "id": "g5-math-chance-x3",
+    "type": "gen",
+    "gen": "probFraction",
+    "level": 2
    }
   ]
  },
@@ -2640,6 +2766,24 @@
      "zh": "借记卡。"
     },
     "level": 2
+   },
+   {
+    "id": "g5-math-money-x1",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 1
+   },
+   {
+    "id": "g5-math-money-x2",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 2
+   },
+   {
+    "id": "g5-math-money-x3",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 2
    }
   ]
  },
@@ -2743,6 +2887,37 @@
      "zh": "循环。"
     },
     "level": 1
+   },
+   {
+    "type": "input",
+    "prompt": "x = 10. Repeat 3 times: subtract 2 from x. What is x?",
+    "accept": [
+     "4"
+    ],
+    "mode": "number",
+    "explain": {
+     "en": "10 − 2 − 2 − 2 = 4.",
+     "zh": "10 − 6 = 4。"
+    },
+    "level": 2,
+    "id": "g5-math-coding-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does an “if” statement do in code?",
+    "options": [
+     "runs steps only when a condition is true",
+     "draws a picture",
+     "closes the program",
+     "repeats forever"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "If checks a condition.",
+     "zh": "if 判断条件。"
+    },
+    "level": 2,
+    "id": "g5-math-coding-p2"
    }
   ]
  }

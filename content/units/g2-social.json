@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "g2-social-community",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "What makes a community",
+   "zh": "社区由什么组成"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "What makes a community",
+   "sentences": [
+    "A community is a place where people live, work and play together.",
+    "It has people, homes, schools, stores and parks.",
+    "A community also has helpers, such as nurses, firefighters and bus drivers.",
+    "Some communities are small, and some are big.",
+    "Our class and school are part of a community too.",
+    "People in a community help each other."
+   ],
+   "summary": {
+    "zh": "社区是人们生活、工作、玩耍的地方，有人、房子、学校、商店、公园和帮手。大小不同。我们的班级学校也是社区的一部分。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a community?",
+    "options": [
+     "a place where people live, work and play together",
+     "only a school",
+     "only a store",
+     "a kind of food"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "第一句。"
+    },
+    "level": 1,
+    "id": "g2scommunity-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is part of a community?",
+    "options": [
+     "a spaceship",
+     "a park",
+     "an ocean floor",
+     "a cloud"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "公园。"
+    },
+    "level": 1,
+    "id": "g2scommunity-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that names community helpers.",
+    "explain": {
+     "en": "Nurses, firefighters, bus drivers.",
+     "zh": "帮手。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g2scommunity-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a community helper?",
+    "options": [
+     "a dragon",
+     "a robot toy",
+     "a statue",
+     "a firefighter"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "消防员。"
+    },
+    "level": 2,
+    "id": "g2scommunity-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Communities can be…",
+    "options": [
+     "small or big",
+     "only small",
+     "only big",
+     "only old"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "大小不一。"
+    },
+    "level": 1,
+    "id": "g2scommunity-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is your school part of a community?",
+    "options": [
+     "no",
+     "yes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "是。"
+    },
+    "level": 1,
+    "id": "g2scommunity-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "How do people in a community act?",
+    "options": [
+     "they help each other",
+     "they never talk",
+     "they fight"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "互相帮助。"
+    },
+    "level": 1,
+    "id": "g2scommunity-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Name one place and one helper in your community.",
+    "zh": {
+     "zh": "写你的社区里的一个地方和一位帮手"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2scommunity-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-culture",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Cultures in our community",
+   "zh": "我们社区的文化"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Cultures in our community",
+   "sentences": [
+    "People in our community come from many cultures.",
+    "They may speak different languages at home.",
+    "They may eat different foods and wear special clothes.",
+    "Families celebrate holidays in different ways.",
+    "We learn from each other when we share our stories.",
+    "Everyone should be treated with respect."
+   ],
+   "summary": {
+    "zh": "社区里有很多文化：语言、食物、服饰、节日各不相同。分享故事互相学习，彼此尊重。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Where do people in our community come from?",
+    "options": [
+     "many cultures",
+     "one culture only",
+     "no place",
+     "the moon"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "多元文化。"
+    },
+    "level": 1,
+    "id": "g2sculture-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What might families speak at home?",
+    "options": [
+     "only one language",
+     "different languages",
+     "no language",
+     "bird songs"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "不同语言。"
+    },
+    "level": 1,
+    "id": "g2sculture-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about holidays.",
+    "explain": {
+     "en": "Celebrate in different ways.",
+     "zh": "节日。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2sculture-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "How do we learn from each other?",
+    "options": [
+     "by hiding",
+     "by shouting",
+     "by running",
+     "by sharing stories"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "分享故事。"
+    },
+    "level": 2,
+    "id": "g2sculture-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How should we treat everyone?",
+    "options": [
+     "with respect",
+     "with anger",
+     "with laughter at them",
+     "by ignoring them"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "尊重。"
+    },
+    "level": 1,
+    "id": "g2sculture-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a cultural difference?",
+    "options": [
+     "the sky",
+     "foods",
+     "the sun",
+     "gravity"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "食物。"
+    },
+    "level": 1,
+    "id": "g2sculture-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why do we celebrate?",
+    "options": [
+     "to be unkind",
+     "to avoid friends",
+     "to share what matters to us",
+     "for no reason"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Holidays matter.",
+     "zh": "分享重要的事。"
+    },
+    "level": 1,
+    "id": "g2sculture-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Tell about a food or holiday that is special to your family.",
+    "zh": {
+     "zh": "写你家特别的食物或节日"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2sculture-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-history",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Stories of our community",
+   "zh": "社区的故事"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Stories of our community",
+   "sentences": [
+    "Every community has a past.",
+    "Long ago, other people lived where we live now.",
+    "They built the first homes, schools and roads.",
+    "Older people can tell us stories about the past.",
+    "Museums and old photos also show what life was like.",
+    "Their work still helps us today."
+   ],
+   "summary": {
+    "zh": "每个社区都有过去。早先居民建造了房屋学校和道路，老人讲故事，博物馆老照片也能显示过去。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who lived in our community long ago?",
+    "options": [
+     "other people",
+     "nobody",
+     "only animals",
+     "aliens"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "早先的人。"
+    },
+    "level": 1,
+    "id": "g2shistory-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did they build?",
+    "options": [
+     "only boats",
+     "homes, schools and roads",
+     "space rockets",
+     "nothing"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "房子学校路。"
+    },
+    "level": 1,
+    "id": "g2shistory-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about older people sharing stories.",
+    "explain": {
+     "en": "Older people tell stories.",
+     "zh": "老人讲故事。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2shistory-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where can we see old photos?",
+    "options": [
+     "in the sky",
+     "in a river",
+     "in a boot",
+     "in a museum"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "博物馆。"
+    },
+    "level": 1,
+    "id": "g2shistory-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the past still do?",
+    "options": [
+     "helps us today",
+     "hurts us",
+     "disappears",
+     "is unknown"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "仍帮助今天。"
+    },
+    "level": 1,
+    "id": "g2shistory-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the past?",
+    "options": [
+     "a time in the future",
+     "a time before now",
+     "a place",
+     "a food"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Before now.",
+     "zh": "以前。"
+    },
+    "level": 1,
+    "id": "g2shistory-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who can you ask about old times?",
+    "options": [
+     "a toy",
+     "a chair",
+     "a grandparent or Elder",
+     "a pencil case"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Older people.",
+     "zh": "长辈。"
+    },
+    "level": 1,
+    "id": "g2shistory-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Ask an older person about a story. Write one thing you learned.",
+    "zh": {
+     "zh": "向长辈问一个故事，写你学到的一件事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2shistory-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-environment",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Nature and our community",
+   "zh": "自然环境与社区"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Nature and our community",
+   "sentences": [
+    "The weather and land change how people live.",
+    "In cold winters, people wear warm coats and boots.",
+    "On the prairies, many families farm.",
+    "Rivers and lakes give us water and a place to play.",
+    "Trees and plants give us shade and clean air.",
+    "We should take care of nature."
+   ],
+   "summary": {
+    "zh": "天气和土地影响生活：冬天穿暖，草原上很多人务农，河湖提供水，树木提供阴凉和空气，我们要爱护自然。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do people wear in cold winters?",
+    "options": [
+     "warm coats and boots",
+     "swimsuits",
+     "sandals",
+     "shorts"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "保暖衣。"
+    },
+    "level": 1,
+    "id": "g2senvironment-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do many prairie families do?",
+    "options": [
+     "fish at sea",
+     "farm",
+     "sail ships",
+     "mine on the moon"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "务农。"
+    },
+    "level": 1,
+    "id": "g2senvironment-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about rivers and lakes.",
+    "explain": {
+     "en": "Water and play.",
+     "zh": "河湖。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2senvironment-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do trees give us?",
+    "options": [
+     "snow",
+     "traffic",
+     "noise",
+     "shade and clean air"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "阴凉空气。"
+    },
+    "level": 1,
+    "id": "g2senvironment-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should we do for nature?",
+    "options": [
+     "take care of it",
+     "break it",
+     "ignore it",
+     "waste it"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "爱护。"
+    },
+    "level": 1,
+    "id": "g2senvironment-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a way to help nature?",
+    "options": [
+     "drop litter",
+     "pick up litter",
+     "cut flowers for fun",
+     "waste water"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Take care.",
+     "zh": "捡垃圾。"
+    },
+    "level": 1,
+    "id": "g2senvironment-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "The land and weather change…",
+    "options": [
+     "nothing",
+     "the moon",
+     "how people live",
+     "numbers"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "影响生活。"
+    },
+    "level": 1,
+    "id": "g2senvironment-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one way you can help nature.",
+    "zh": {
+     "zh": "写一个你能帮助自然的方法"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2senvironment-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-models",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Maps and models",
+   "zh": "地图与模型"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Maps and models",
+   "sentences": [
+    "A model is a small copy of a real thing.",
+    "A toy car is a model of a real car.",
+    "A map is a flat picture that shows places from above.",
+    "A globe is a model of the Earth.",
+    "Maps use symbols, like a blue colour for water.",
+    "A map key tells what each symbol means."
+   ],
+   "summary": {
+    "zh": "模型是真实事物的缩小版；地图是俯视的平面图，地球仪是地球模型，地图用符号，图例解释符号。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a model?",
+    "options": [
+     "a small copy of a real thing",
+     "a big storm",
+     "a food",
+     "a song"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "缩小的复制品。"
+    },
+    "level": 1,
+    "id": "g2smodels-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "A toy car is a model of…",
+    "options": [
+     "a tree",
+     "a real car",
+     "a house",
+     "a river"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "真实汽车。"
+    },
+    "level": 1,
+    "id": "g2smodels-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about a globe.",
+    "explain": {
+     "en": "Model of the Earth.",
+     "zh": "地球仪。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2smodels-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour often shows water on a map?",
+    "options": [
+     "red",
+     "black",
+     "pink",
+     "blue"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "蓝色。"
+    },
+    "level": 1,
+    "id": "g2smodels-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a map key tell?",
+    "options": [
+     "what each symbol means",
+     "the weather",
+     "the time",
+     "the price"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "符号含义。"
+    },
+    "level": 1,
+    "id": "g2smodels-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A map shows places from…",
+    "options": [
+     "underground",
+     "above",
+     "inside",
+     "far away only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "上方。"
+    },
+    "level": 1,
+    "id": "g2smodels-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is a globe flat?",
+    "options": [
+     "no, it is round",
+     "yes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Round model.",
+     "zh": "圆的。"
+    },
+    "level": 1,
+    "id": "g2smodels-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Draw or describe a simple map of your classroom.",
+    "zh": {
+     "zh": "画或描述教室的简单地图"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2smodels-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-treaty",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "First Nations and Treaty peoples",
+   "zh": "第一民族与条约"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "First Nations and Treaty peoples",
+   "sentences": [
+    "First Nations peoples have lived in Saskatchewan for a very long time.",
+    "Treaties are agreements made between First Nations and the Crown.",
+    "Treaty people and First Nations have shared knowledge, food and languages.",
+    "Cree, Dene, Saulteaux, Dakota, Lakota and Nakota are some First Nations in our province.",
+    "Many places in Saskatchewan have First Nations names.",
+    "We are all Treaty people."
+   ],
+   "summary": {
+    "zh": "第一民族在萨省生活很久，条约是第一民族与王室的协议，分享知识食物语言，许多地名来自第一民族，我们都是条约的人。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How long have First Nations lived in Saskatchewan?",
+    "options": [
+     "a very long time",
+     "one year",
+     "a day",
+     "never"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "很久。"
+    },
+    "level": 1,
+    "id": "g2streaty-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a treaty?",
+    "options": [
+     "a kind of food",
+     "an agreement",
+     "a toy",
+     "a game"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "协议。"
+    },
+    "level": 1,
+    "id": "g2streaty-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that names some First Nations.",
+    "explain": {
+     "en": "Cree, Dene, Saulteaux...",
+     "zh": "列举。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2streaty-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a First Nation in Saskatchewan?",
+    "options": [
+     "Vikings",
+     "Romans",
+     "Pirates",
+     "Cree"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "Cree。"
+    },
+    "level": 1,
+    "id": "g2streaty-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do many places in Saskatchewan have?",
+    "options": [
+     "First Nations names",
+     "no names",
+     "only numbers",
+     "robot names"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "地名。"
+    },
+    "level": 1,
+    "id": "g2streaty-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What have Treaty people shared?",
+    "options": [
+     "only toys",
+     "knowledge, food and languages",
+     "nothing",
+     "only money"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "知识食物语言。"
+    },
+    "level": 1,
+    "id": "g2streaty-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "We are all…",
+    "options": [
+     "strangers",
+     "visitors only",
+     "Treaty people",
+     "lost"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "条约的人。"
+    },
+    "level": 1,
+    "id": "g2streaty-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one thing you learned about First Nations peoples.",
+    "zh": {
+     "zh": "写你了解到的关于第一民族的一件事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2streaty-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-decisions",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Making decisions",
+   "zh": "做决定"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Making decisions",
+   "sentences": [
+    "Communities make decisions in different ways.",
+    "In a class, we may vote by raising our hands.",
+    "In a town, people elect a mayor and councillors.",
+    "The leaders listen to people before they decide.",
+    "Rules help keep everyone safe and fair.",
+    "Good decisions think about everyone."
+   ],
+   "summary": {
+    "zh": "社区决策方式不同：班级举手投票，镇上选市长和议员，领导者先倾听，规则保证安全公平。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How can a class decide?",
+    "options": [
+     "by voting",
+     "by shouting",
+     "by running away",
+     "by hiding"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "投票。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who do people elect in a town?",
+    "options": [
+     "a dragon",
+     "a mayor and councillors",
+     "a clown",
+     "a sheep"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "市长议员。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about leaders listening.",
+    "explain": {
+     "en": "Listen before deciding.",
+     "zh": "倾听。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2sdecisions-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do rules help with?",
+    "options": [
+     "making noise",
+     "breaking things",
+     "being unfair",
+     "keeping everyone safe and fair"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "安全公平。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Good decisions think about…",
+    "options": [
+     "everyone",
+     "only one person",
+     "no one",
+     "only adults"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "所有人。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Voting means…",
+    "options": [
+     "guessing",
+     "choosing by counting votes",
+     "fighting",
+     "sleeping"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Counting.",
+     "zh": "点票选择。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who makes class rules?",
+    "options": [
+     "a robot",
+     "nobody",
+     "the class and teacher together",
+     "a stranger"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Together.",
+     "zh": "一起制定。"
+    },
+    "level": 1,
+    "id": "g2sdecisions-7"
+   },
+   {
+    "type": "write",
+    "prompt": "What is one rule in your classroom and why is it good?",
+    "zh": {
+     "zh": "写一条班规及其好处"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2sdecisions-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-conflict",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Solving problems together",
+   "zh": "一起解决问题"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Solving problems together",
+   "sentences": [
+    "Sometimes people want different things.",
+    "This can cause a problem.",
+    "We can stop and take a deep breath.",
+    "We can use kind words and listen.",
+    "We can take turns or share.",
+    "Asking a teacher for help is also a good idea."
+   ],
+   "summary": {
+    "zh": "人们想要不同的东西会有问题。深呼吸，用友善的话倾听，轮流分享，也可以请老师帮忙。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What can cause a problem?",
+    "options": [
+     "people wanting different things",
+     "a sunny day",
+     "a red apple",
+     "a quiet room"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "想要不同。"
+    },
+    "level": 1,
+    "id": "g2sconflict-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we do first?",
+    "options": [
+     "shout",
+     "stop and take a deep breath",
+     "hit",
+     "run"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "深呼吸。"
+    },
+    "level": 1,
+    "id": "g2sconflict-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about kind words.",
+    "explain": {
+     "en": "Kind words and listen.",
+     "zh": "友善的话。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2sconflict-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a fair way to solve a problem?",
+    "options": [
+     "grab the toy",
+     "say mean words",
+     "walk on",
+     "take turns"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "轮流。"
+    },
+    "level": 1,
+    "id": "g2sconflict-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who can help us?",
+    "options": [
+     "a teacher",
+     "a stranger only",
+     "no one",
+     "a toy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "老师。"
+    },
+    "level": 1,
+    "id": "g2sconflict-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A good listener…",
+    "options": [
+     "talks loudly",
+     "looks at the speaker",
+     "covers ears",
+     "walks away"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Listening.",
+     "zh": "看着说话人。"
+    },
+    "level": 1,
+    "id": "g2sconflict-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a kind word?",
+    "options": [
+     "Give it",
+     "Mine!",
+     "Please",
+     "No!"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Polite.",
+     "zh": "请。"
+    },
+    "level": 1,
+    "id": "g2sconflict-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write what you can do when you and a friend want the same toy.",
+    "zh": {
+     "zh": "写想要同一个玩具时能怎么做"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2sconflict-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-rights",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Rights and responsibilities",
+   "zh": "权利与责任"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Rights and responsibilities",
+   "sentences": [
+    "A right is something every child should have.",
+    "Children have the right to learn, to be safe and to play.",
+    "A responsibility is a job we should do.",
+    "At school, our responsibilities are to listen, follow rules and be kind.",
+    "At home, we may help tidy up.",
+    "Rights and responsibilities go together."
+   ],
+   "summary": {
+    "zh": "权利是每个孩子应有的；责任是我们该做的事：听讲、守规矩、友善、帮忙收拾。权利和责任同在。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a right?",
+    "options": [
+     "something every child should have",
+     "a toy",
+     "a rule only for adults",
+     "a snack"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "应享有。"
+    },
+    "level": 1,
+    "id": "g2srights-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a child’s right?",
+    "options": [
+     "to hurt others",
+     "to learn",
+     "to skip every rule",
+     "to ignore friends"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "学习。"
+    },
+    "level": 1,
+    "id": "g2srights-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what responsibility means.",
+    "explain": {
+     "en": "A job we should do.",
+     "zh": "责任。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g2srights-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a school responsibility?",
+    "options": [
+     "break rules",
+     "shout in class",
+     "take things",
+     "follow rules"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "守规矩。"
+    },
+    "level": 1,
+    "id": "g2srights-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a job at home?",
+    "options": [
+     "tidy up",
+     "make a mess",
+     "hide chores",
+     "never help"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "收拾。"
+    },
+    "level": 1,
+    "id": "g2srights-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Rights and responsibilities…",
+    "options": [
+     "never meet",
+     "go together",
+     "are the same",
+     "are for animals"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "同在。"
+    },
+    "level": 1,
+    "id": "g2srights-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Being kind is a…",
+    "options": [
+     "problem",
+     "mistake",
+     "responsibility",
+     "tool"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "责任。"
+    },
+    "level": 1,
+    "id": "g2srights-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one right you have and one responsibility.",
+    "zh": {
+     "zh": "写一项你的权利和一项责任"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2srights-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-needs",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Needs and wants",
+   "zh": "需要与想要"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Needs and wants",
+   "sentences": [
+    "Needs are things we must have to live, like food, water, clothes and a home.",
+    "Wants are things we like but can live without, like toys.",
+    "Our community helps meet our needs.",
+    "Farmers grow food, and stores sell it.",
+    "Workers build homes and roads.",
+    "People trade or buy things with money."
+   ],
+   "summary": {
+    "zh": "需要是必须有的（食物水衣服家）；想要是喜欢但可以没有的（玩具）。社区帮助满足需要：农民种粮，商店卖，工人建房，人们用钱买。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which is a need?",
+    "options": [
+     "food",
+     "a toy",
+     "a game",
+     "a sticker"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "食物。"
+    },
+    "level": 1,
+    "id": "g2sneeds-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a want?",
+    "options": [
+     "water",
+     "a toy",
+     "a home",
+     "clothes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "玩具。"
+    },
+    "level": 1,
+    "id": "g2sneeds-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about farmers and stores.",
+    "explain": {
+     "en": "Farmers grow, stores sell.",
+     "zh": "农民商店。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2sneeds-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who builds homes and roads?",
+    "options": [
+     "clouds",
+     "toys",
+     "pets",
+     "workers"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "工人。"
+    },
+    "level": 1,
+    "id": "g2sneeds-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How do people get things?",
+    "options": [
+     "buy or trade",
+     "magic",
+     "never",
+     "by shouting"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "买或换。"
+    },
+    "level": 1,
+    "id": "g2sneeds-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Water is a…",
+    "options": [
+     "want",
+     "need",
+     "game",
+     "toy"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Need.",
+     "zh": "需要。"
+    },
+    "level": 1,
+    "id": "g2sneeds-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who helps meet our needs?",
+    "options": [
+     "nobody",
+     "only toys",
+     "our community",
+     "only pets"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "社区。"
+    },
+    "level": 1,
+    "id": "g2sneeds-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write two needs and two wants.",
+    "zh": {
+     "zh": "写两个需要和两个想要"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2sneeds-8"
+   }
+  ]
+ }
+]

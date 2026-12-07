@@ -84,3 +84,16 @@ A small study app for elementary students in Canada. No account, no AI, no serve
 
 ## 推荐阅读与观看
 单元里可选字段 `resources`：`{ "kind": "book|video|website", "title", "note", "url"（网站和视频）, "by"（书） }`。链接必须是 https。标题和说明目前只有英文。请定期点开检查链接是否还有效。
+
+## 出题顺序与随机题
+- 每轮 12 题：先出到期的，再补新题，同等熟悉度的题随机排序，新题随机抽取（`js/scheduler.js`）。
+- 想让某单元每次都有新题：在单元里多放几个 `"type": "gen"` 的题（`id` 各不相同），或在 `js/generators.js` 加新题型。
+- 单元题目比 12 题多，“再来一组”才会出现不同的题。
+
+## Language generators (all grades)
+
+`elaPast`, `elaPlural`, `elaOpposite`, `elaPrefix`, `elaAgree`, `elaHomophone` give endless grammar practice. Reference them from a grammar unit as `{"id":"<unit>-xN","type":"gen","gen":"elaPast","level":2}`. Figures added for Grades 3–4: `clock`, `fracbar`, `cells`, `array`, `sym`.
+
+## 读题喇叭与点词释义
+- 每道题右上角有 🔊（js/session.js 的 `say()`）：读题干，选择题连选项一起读，符号读成英文单词。浏览器不支持语音时自动隐藏。
+- 点词释义（js/glossary.js）：词表 = `content/glossary.json`（课程关键词，格式 `词: {def, zh}`）+ 各单元单词表。文章和题干里命中的词带虚线下划线，点开显示英文释义；中文只在开启「中文辅助」时出现。问词义的题（含 means/synonym/opposite 或单词题）不开放点词，避免泄露答案。新增词只需往 glossary.json 加一行。

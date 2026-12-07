@@ -1,0 +1,902 @@
+{
+ "indigenous": {
+  "def": "the first peoples of a land and their descendants",
+  "zh": "原住民"
+ },
+ "nations": {
+  "def": "groups of people with their own land and government",
+  "zh": "民族；国家"
+ },
+ "nation": {
+  "def": "a group of people with their own land and government",
+  "zh": "民族；国家"
+ },
+ "treaties": {
+  "def": "agreements between nations or groups",
+  "zh": "条约"
+ },
+ "communities": {
+  "def": "groups of people who live or work together",
+  "zh": "社区"
+ },
+ "community": {
+  "def": "a group of people who live or work together",
+  "zh": "社区"
+ },
+ "cultures": {
+  "def": "the ways of life that groups of people share",
+  "zh": "文化"
+ },
+ "culture": {
+  "def": "the way of life a group of people share",
+  "zh": "文化"
+ },
+ "tradition": {
+  "def": "something done again and again over many years",
+  "zh": "传统"
+ },
+ "traditions": {
+  "def": "things done again and again over many years",
+  "zh": "传统"
+ },
+ "language": {
+  "def": "words people use to speak and write",
+  "zh": "语言"
+ },
+ "languages": {
+  "def": "words people use to speak and write",
+  "zh": "语言"
+ },
+ "elders": {
+  "def": "older people who teach and guide others",
+  "zh": "长者"
+ },
+ "farmers": {
+  "def": "people who grow crops or raise animals",
+  "zh": "农民"
+ },
+ "farming": {
+  "def": "growing crops or raising animals",
+  "zh": "务农"
+ },
+ "resources": {
+  "def": "useful things that come from nature",
+  "zh": "资源"
+ },
+ "environment": {
+  "def": "the land, water, air and living things around us",
+  "zh": "环境"
+ },
+ "sustainable": {
+  "def": "using resources so there is enough for the future",
+  "zh": "可持续的"
+ },
+ "technology": {
+  "def": "tools and machines made to solve problems",
+  "zh": "科技"
+ },
+ "government": {
+  "def": "the group of people who make decisions for a country or place",
+  "zh": "政府"
+ },
+ "governments": {
+  "def": "groups that make decisions for places",
+  "zh": "政府"
+ },
+ "federal": {
+  "def": "of the whole country",
+  "zh": "联邦的"
+ },
+ "provincial": {
+  "def": "of a province",
+  "zh": "省的"
+ },
+ "national": {
+  "def": "of the whole country",
+  "zh": "国家的"
+ },
+ "parliament": {
+  "def": "the group that makes laws for Canada",
+  "zh": "议会"
+ },
+ "premier": {
+  "def": "the leader of a province",
+  "zh": "省长"
+ },
+ "governor": {
+  "def": "a person who represents the Crown",
+  "zh": "总督"
+ },
+ "minister": {
+  "def": "a leader in charge of a government department",
+  "zh": "部长"
+ },
+ "senate": {
+  "def": "a group that reviews laws in Canada",
+  "zh": "参议院"
+ },
+ "constitution": {
+  "def": "the main rules and laws of a country",
+  "zh": "宪法"
+ },
+ "charter": {
+  "def": "a document that lists rights and freedoms",
+  "zh": "宪章"
+ },
+ "freedoms": {
+  "def": "rights to act or speak without being stopped",
+  "zh": "自由"
+ },
+ "freedom": {
+  "def": "the right to act or speak freely",
+  "zh": "自由"
+ },
+ "responsibilities": {
+  "def": "jobs or duties we should do",
+  "zh": "责任"
+ },
+ "responsibility": {
+  "def": "a job or duty we should do",
+  "zh": "责任"
+ },
+ "respect": {
+  "def": "to treat someone or something with care",
+  "zh": "尊重"
+ },
+ "citizens": {
+  "def": "people who belong to a country",
+  "zh": "公民"
+ },
+ "decisions": {
+  "def": "choices made after thinking",
+  "zh": "决定"
+ },
+ "decide": {
+  "def": "to make a choice",
+  "zh": "决定"
+ },
+ "voting": {
+  "def": "choosing by marking a ballot or raising a hand",
+  "zh": "投票"
+ },
+ "elected": {
+  "def": "chosen by voting",
+  "zh": "选举出的"
+ },
+ "elections": {
+  "def": "times when people vote for leaders",
+  "zh": "选举"
+ },
+ "conflict": {
+  "def": "a disagreement or fight",
+  "zh": "冲突"
+ },
+ "compromise": {
+  "def": "each side gives up a little to agree",
+  "zh": "妥协"
+ },
+ "consensus": {
+  "def": "everyone agrees after talking",
+  "zh": "共识"
+ },
+ "interdependent": {
+  "def": "depending on each other",
+  "zh": "相互依赖的"
+ },
+ "depend": {
+  "def": "to need something or someone",
+  "zh": "依靠"
+ },
+ "needs": {
+  "def": "things we must have to live",
+  "zh": "需要"
+ },
+ "wants": {
+  "def": "things we would like but can live without",
+  "zh": "想要"
+ },
+ "trading": {
+  "def": "swapping or buying and selling goods",
+  "zh": "贸易；交换"
+ },
+ "wealth": {
+  "def": "having enough resources to live well",
+  "zh": "财富"
+ },
+ "goods": {
+  "def": "things you can touch and buy",
+  "zh": "商品"
+ },
+ "services": {
+  "def": "work done for other people",
+  "zh": "服务"
+ },
+ "products": {
+  "def": "things that are made or grown to sell",
+  "zh": "产品"
+ },
+ "economy": {
+  "def": "how a place makes, buys and sells things",
+  "zh": "经济"
+ },
+ "prices": {
+  "def": "amounts of money things cost",
+  "zh": "价格"
+ },
+ "dollars": {
+  "def": "units of money in Canada",
+  "zh": "加元"
+ },
+ "nickel": {
+  "def": "a Canadian coin worth 5 cents",
+  "zh": "5 分硬币"
+ },
+ "loonie": {
+  "def": "a Canadian coin worth one dollar",
+  "zh": "1 元硬币"
+ },
+ "quarter": {
+  "def": "a coin worth 25 cents; also one fourth",
+  "zh": "25 分硬币；四分之一"
+ },
+ "history": {
+  "def": "what happened in the past",
+  "zh": "历史"
+ },
+ "settlers": {
+  "def": "people who move to a new land to live",
+  "zh": "移民；定居者"
+ },
+ "settlement": {
+  "def": "a place where people have come to live",
+  "zh": "定居点"
+ },
+ "residential": {
+  "def": "(school) a boarding school run for First Nations, Inuit and Métis children",
+  "zh": "寄宿的（学校）"
+ },
+ "reconciliation": {
+  "def": "making peace and building trust again",
+  "zh": "和解"
+ },
+ "prairies": {
+  "def": "large flat grasslands",
+  "zh": "大草原"
+ },
+ "plains": {
+  "def": "large flat areas of land",
+  "zh": "平原"
+ },
+ "mountains": {
+  "def": "very high areas of land",
+  "zh": "山脉"
+ },
+ "mountain": {
+  "def": "a very high area of land",
+  "zh": "山"
+ },
+ "glaciers": {
+  "def": "huge slow rivers of ice",
+  "zh": "冰川"
+ },
+ "arctic": {
+  "def": "the very cold area near the North Pole",
+  "zh": "北极的"
+ },
+ "climate": {
+  "def": "the usual weather in a place over many years",
+  "zh": "气候"
+ },
+ "region": {
+  "def": "a large area with something in common",
+  "zh": "地区"
+ },
+ "regions": {
+  "def": "large areas with something in common",
+  "zh": "地区"
+ },
+ "capital": {
+  "def": "the city where a government sits",
+  "zh": "首都；省会"
+ },
+ "capitals": {
+  "def": "cities where governments sit",
+  "zh": "首都；省会"
+ },
+ "province": {
+  "def": "a large part of Canada with its own government",
+  "zh": "省"
+ },
+ "provinces": {
+  "def": "large parts of Canada with their own governments",
+  "zh": "省"
+ },
+ "territories": {
+  "def": "parts of Canada in the north with their own governments",
+  "zh": "地区（北部）"
+ },
+ "border": {
+  "def": "the line between two places",
+  "zh": "边界"
+ },
+ "borders": {
+  "def": "lines between places",
+  "zh": "边界"
+ },
+ "equator": {
+  "def": "an imaginary line around the middle of the Earth",
+  "zh": "赤道"
+ },
+ "compass": {
+  "def": "a tool that shows direction",
+  "zh": "指南针"
+ },
+ "legend": {
+  "def": "a key that explains map symbols",
+  "zh": "图例"
+ },
+ "symbols": {
+  "def": "pictures or marks that stand for something",
+  "zh": "符号"
+ },
+ "continent": {
+  "def": "one of seven huge areas of land",
+  "zh": "大洲"
+ },
+ "oceans": {
+  "def": "huge areas of salt water",
+  "zh": "海洋"
+ },
+ "weather": {
+  "def": "what the air outside is like: sunny, rainy, snowy",
+  "zh": "天气"
+ },
+ "blizzard": {
+  "def": "a storm with strong wind and heavy snow",
+  "zh": "暴风雪"
+ },
+ "drought": {
+  "def": "a long time with very little rain",
+  "zh": "干旱"
+ },
+ "recycling": {
+  "def": "turning old things into new things",
+  "zh": "回收"
+ },
+ "reduce": {
+  "def": "to make smaller or use less",
+  "zh": "减少"
+ },
+ "reuse": {
+  "def": "to use again",
+  "zh": "重复使用"
+ },
+ "renewable": {
+  "def": "able to be used again and again, like wind and sun",
+  "zh": "可再生的"
+ },
+ "garbage": {
+  "def": "things we throw away",
+  "zh": "垃圾"
+ },
+ "litter": {
+  "def": "trash left on the ground",
+  "zh": "乱扔的垃圾"
+ },
+ "adjective": {
+  "def": "a word that describes a noun",
+  "zh": "形容词"
+ },
+ "noun": {
+  "def": "a word for a person, place or thing",
+  "zh": "名词"
+ },
+ "verb": {
+  "def": "a word for an action",
+  "zh": "动词"
+ },
+ "adverb": {
+  "def": "a word that tells how, when or where",
+  "zh": "副词"
+ },
+ "pronoun": {
+  "def": "a word that takes the place of a noun",
+  "zh": "代词"
+ },
+ "plural": {
+  "def": "more than one",
+  "zh": "复数"
+ },
+ "prefix": {
+  "def": "letters added to the start of a word",
+  "zh": "前缀"
+ },
+ "suffix": {
+  "def": "letters added to the end of a word",
+  "zh": "后缀"
+ },
+ "synonym": {
+  "def": "a word with almost the same meaning",
+  "zh": "近义词"
+ },
+ "antonym": {
+  "def": "a word with the opposite meaning",
+  "zh": "反义词"
+ },
+ "sentence": {
+  "def": "a group of words that tells a complete idea",
+  "zh": "句子"
+ },
+ "sentences": {
+  "def": "groups of words that tell complete ideas",
+  "zh": "句子"
+ },
+ "paragraph": {
+  "def": "a group of sentences about one idea",
+  "zh": "段落"
+ },
+ "paragraphs": {
+  "def": "groups of sentences about one idea",
+  "zh": "段落"
+ },
+ "punctuation": {
+  "def": "marks like . , ? !",
+  "zh": "标点"
+ },
+ "comma": {
+  "def": "a mark , used to separate parts of a sentence",
+  "zh": "逗号"
+ },
+ "apostrophe": {
+  "def": "a mark ’ used for owning or short forms",
+  "zh": "撇号"
+ },
+ "contraction": {
+  "def": "a short form like don’t",
+  "zh": "缩写"
+ },
+ "simile": {
+  "def": "comparing two things using like or as",
+  "zh": "明喻"
+ },
+ "personification": {
+  "def": "giving human feelings or actions to things",
+  "zh": "拟人"
+ },
+ "metaphor": {
+  "def": "saying one thing is another",
+  "zh": "隐喻"
+ },
+ "poster": {
+  "def": "a large printed sign with words and pictures",
+  "zh": "海报"
+ },
+ "audience": {
+  "def": "the people who read, watch or listen",
+  "zh": "读者；观众"
+ },
+ "persuade": {
+  "def": "to make someone agree or act",
+  "zh": "说服"
+ },
+ "technique": {
+  "def": "a special way of doing something",
+  "zh": "技巧"
+ },
+ "evidence": {
+  "def": "facts that show something is true",
+  "zh": "证据"
+ },
+ "character": {
+  "def": "a person or animal in a story",
+  "zh": "人物"
+ },
+ "characters": {
+  "def": "people or animals in a story",
+  "zh": "人物"
+ },
+ "setting": {
+  "def": "where and when a story happens",
+  "zh": "背景"
+ },
+ "theme": {
+  "def": "the big message of a story",
+  "zh": "主题"
+ },
+ "narrator": {
+  "def": "the voice that tells a story",
+  "zh": "叙述者"
+ },
+ "stanza": {
+  "def": "a group of lines in a poem",
+  "zh": "诗节"
+ },
+ "rhyme": {
+  "def": "words with the same ending sound",
+  "zh": "押韵"
+ },
+ "rhymes": {
+  "def": "words with the same ending sound",
+  "zh": "押韵"
+ },
+ "predict": {
+  "def": "to say what will happen next",
+  "zh": "预测"
+ },
+ "summary": {
+  "def": "a short retelling of the main ideas",
+  "zh": "概要"
+ },
+ "fraction": {
+  "def": "a number that names part of a whole",
+  "zh": "分数"
+ },
+ "fractions": {
+  "def": "numbers that name parts of a whole",
+  "zh": "分数"
+ },
+ "decimal": {
+  "def": "a number with a decimal point",
+  "zh": "小数"
+ },
+ "percent": {
+  "def": "out of 100",
+  "zh": "百分数"
+ },
+ "perimeter": {
+  "def": "the distance around a shape",
+  "zh": "周长"
+ },
+ "area": {
+  "def": "the space inside a shape",
+  "zh": "面积"
+ },
+ "angle": {
+  "def": "the space where two lines meet",
+  "zh": "角"
+ },
+ "angles": {
+  "def": "spaces where two lines meet",
+  "zh": "角"
+ },
+ "parallel": {
+  "def": "always the same distance apart",
+  "zh": "平行的"
+ },
+ "vertical": {
+  "def": "straight up and down",
+  "zh": "垂直的"
+ },
+ "horizontal": {
+  "def": "straight across, left to right",
+  "zh": "水平的"
+ },
+ "symmetry": {
+  "def": "two halves that match exactly",
+  "zh": "对称"
+ },
+ "rectangle": {
+  "def": "a shape with 4 sides and 4 square corners",
+  "zh": "长方形"
+ },
+ "rectangular": {
+  "def": "shaped like a rectangle",
+  "zh": "长方形的"
+ },
+ "square": {
+  "def": "a shape with 4 equal sides and 4 square corners",
+  "zh": "正方形"
+ },
+ "triangle": {
+  "def": "a shape with 3 sides",
+  "zh": "三角形"
+ },
+ "hexagon": {
+  "def": "a shape with 6 sides",
+  "zh": "六边形"
+ },
+ "pentagon": {
+  "def": "a shape with 5 sides",
+  "zh": "五边形"
+ },
+ "octagon": {
+  "def": "a shape with 8 sides",
+  "zh": "八边形"
+ },
+ "cylinder": {
+  "def": "a solid shape like a can",
+  "zh": "圆柱"
+ },
+ "sphere": {
+  "def": "a round solid shape like a ball",
+  "zh": "球"
+ },
+ "pyramid": {
+  "def": "a solid shape with a flat base and triangle sides",
+  "zh": "棱锥"
+ },
+ "cube": {
+  "def": "a solid shape with 6 square faces",
+  "zh": "立方体"
+ },
+ "trapezoid": {
+  "def": "a shape with exactly one pair of parallel sides",
+  "zh": "梯形"
+ },
+ "parallelogram": {
+  "def": "a shape with two pairs of parallel sides",
+  "zh": "平行四边形"
+ },
+ "quadrilateral": {
+  "def": "a shape with 4 sides",
+  "zh": "四边形"
+ },
+ "rhombus": {
+  "def": "a shape with 4 equal sides",
+  "zh": "菱形"
+ },
+ "isosceles": {
+  "def": "having two equal sides",
+  "zh": "等腰的"
+ },
+ "equilateral": {
+  "def": "having all sides equal",
+  "zh": "等边的"
+ },
+ "probability": {
+  "def": "how likely something is to happen",
+  "zh": "概率"
+ },
+ "pictograph": {
+  "def": "a graph that uses pictures to show data",
+  "zh": "象形图"
+ },
+ "vertex": {
+  "def": "a corner of a shape",
+  "zh": "顶点"
+ },
+ "total": {
+  "def": "all added together",
+  "zh": "总数"
+ },
+ "difference": {
+  "def": "the answer when you subtract",
+  "zh": "差"
+ },
+ "multiply": {
+  "def": "to add a number again and again",
+  "zh": "乘"
+ },
+ "multiplication": {
+  "def": "adding equal groups",
+  "zh": "乘法"
+ },
+ "subtract": {
+  "def": "to take away",
+  "zh": "减"
+ },
+ "estimate": {
+  "def": "to make a close guess",
+  "zh": "估计"
+ },
+ "equal": {
+  "def": "the same in amount",
+  "zh": "相等的"
+ },
+ "equally": {
+  "def": "in the same amount",
+  "zh": "平均地"
+ },
+ "thousandths": {
+  "def": "parts of a whole divided into 1000 equal parts",
+  "zh": "千分位"
+ },
+ "transformation": {
+  "def": "a move such as a slide, flip or turn",
+  "zh": "变换"
+ },
+ "rotation": {
+  "def": "a turn around a point",
+  "zh": "旋转"
+ },
+ "degrees": {
+  "def": "units for measuring angles or temperature",
+  "zh": "度"
+ },
+ "nectar": {
+  "def": "the sweet liquid in flowers",
+  "zh": "花蜜"
+ },
+ "pollen": {
+  "def": "tiny yellow dust from flowers that makes seeds",
+  "zh": "花粉"
+ },
+ "pollination": {
+  "def": "moving pollen from flower to flower",
+  "zh": "授粉"
+ },
+ "predators": {
+  "def": "animals that hunt other animals",
+  "zh": "捕食者"
+ },
+ "beavers": {
+  "def": "animals that build dams with sticks",
+  "zh": "河狸"
+ },
+ "lodge": {
+  "def": "a beaver’s home",
+  "zh": "河狸巢穴"
+ },
+ "vapour": {
+  "def": "water as a gas",
+  "zh": "水蒸气"
+ },
+ "evaporation": {
+  "def": "liquid water turning into a gas",
+  "zh": "蒸发"
+ },
+ "condensation": {
+  "def": "gas turning into liquid drops",
+  "zh": "凝结"
+ },
+ "precipitation": {
+  "def": "rain, snow or hail falling",
+  "zh": "降水"
+ },
+ "biomimicry": {
+  "def": "copying nature to solve problems",
+  "zh": "仿生学"
+ },
+ "geothermal": {
+  "def": "heat from inside the Earth",
+  "zh": "地热的"
+ },
+ "uranium": {
+  "def": "a metal used to make nuclear power",
+  "zh": "铀"
+ },
+ "potash": {
+  "def": "a mineral salt used in fertilizer",
+  "zh": "钾盐"
+ },
+ "canola": {
+  "def": "a yellow crop grown for oil",
+  "zh": "油菜籽"
+ },
+ "program": {
+  "def": "a set of instructions for a computer",
+  "zh": "程序"
+ },
+ "command": {
+  "def": "an order for a computer or robot",
+  "zh": "命令"
+ },
+ "algorithm": {
+  "def": "a set of steps to solve a problem",
+  "zh": "算法"
+ },
+ "loop": {
+  "def": "steps that repeat",
+  "zh": "循环"
+ },
+ "variable": {
+  "def": "a name that stores a number in code",
+  "zh": "变量"
+ },
+ "code": {
+  "def": "instructions for a computer",
+  "zh": "代码"
+ },
+ "museum": {
+  "def": "a place that shows old or important things",
+  "zh": "博物馆"
+ },
+ "library": {
+  "def": "a place with many books to borrow",
+  "zh": "图书馆"
+ },
+ "hospital": {
+  "def": "a place where sick people get care",
+  "zh": "医院"
+ },
+ "neighbours": {
+  "def": "people who live near you",
+  "zh": "邻居"
+ },
+ "relatives": {
+  "def": "people in your family",
+  "zh": "亲戚"
+ },
+ "grandparents": {
+  "def": "your parents’ parents",
+  "zh": "祖父母"
+ },
+ "newcomers": {
+  "def": "people who have just arrived",
+  "zh": "新来的人"
+ },
+ "stranger": {
+  "def": "a person you do not know",
+  "zh": "陌生人"
+ },
+ "strangers": {
+  "def": "people you do not know",
+  "zh": "陌生人"
+ },
+ "referee": {
+  "def": "a person who makes sure game rules are followed",
+  "zh": "裁判"
+ },
+ "athlete": {
+  "def": "a person who plays sports",
+  "zh": "运动员"
+ },
+ "hockey": {
+  "def": "a sport played on ice with sticks and a puck",
+  "zh": "冰球"
+ },
+ "recipe": {
+  "def": "instructions for cooking food",
+  "zh": "食谱"
+ },
+ "calendar": {
+  "def": "a chart of days and months",
+  "zh": "日历"
+ },
+ "directions": {
+  "def": "instructions on how to do or find something",
+  "zh": "指示；方向"
+ },
+ "permission": {
+  "def": "saying yes to something",
+  "zh": "许可"
+ },
+ "slip": {
+  "def": "a small piece of paper",
+  "zh": "纸条"
+ },
+ "worldviews": {
+  "def": "ways of seeing the world",
+  "zh": "世界观"
+ },
+ "views": {
+  "def": "what people think about something",
+  "zh": "看法"
+ },
+ "privilege": {
+  "def": "a special advantage or right",
+  "zh": "特权"
+ },
+ "reflection": {
+  "def": "thinking carefully about something",
+  "zh": "反思"
+ },
+ "authority": {
+  "def": "the power to make decisions",
+  "zh": "权力；权威"
+ },
+ "relationships": {
+  "def": "the ways people are connected",
+  "zh": "关系"
+ },
+ "safety": {
+  "def": "being free from danger",
+  "zh": "安全"
+ },
+ "honesty": {
+  "def": "telling the truth",
+  "zh": "诚实"
+ },
+ "challenge": {
+  "def": "something difficult to try",
+  "zh": "挑战"
+ },
+ "purpose": {
+  "def": "the reason for something",
+  "zh": "目的"
+ },
+ "expression": {
+  "def": "showing feelings in your voice or face",
+  "zh": "表情；语气"
+ }
+}

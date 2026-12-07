@@ -136,6 +136,54 @@
     "level": 3
    },
    {
+    "id": "sgg-9",
+    "type": "choice",
+    "prompt": "Canada is the ___ largest country in the world by area.",
+    "options": [
+     "first",
+     "second",
+     "fifth"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: second.",
+     "zh": "第二大。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgg-10",
+    "type": "choice",
+    "prompt": "Where do most Canadians live?",
+    "options": [
+     "in the far north",
+     "on the ice",
+     "in the south, near the US border"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: in the south, near the US border.",
+     "zh": "南部靠近美国边境。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgg-11",
+    "type": "choice",
+    "prompt": "Which region has ancient rock, lakes and forests?",
+    "options": [
+     "the Canadian Shield",
+     "the Prairies",
+     "the mountains"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: the Canadian Shield.",
+     "zh": "加拿大地盾。"
+    },
+    "level": 2
+   },
+   {
     "type": "write",
     "prompt": "How does the land or climate where you live change daily life? Give an example.",
     "zh": {
@@ -325,6 +373,54 @@
     "level": 2
    },
    {
+    "id": "sgv-9",
+    "type": "choice",
+    "prompt": "Parliament has three parts: the Crown, the Senate and…",
+    "options": [
+     "the Supreme Court",
+     "the House of Commons",
+     "city council"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the House of Commons.",
+     "zh": "众议院。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgv-10",
+    "type": "choice",
+    "prompt": "Who leads the federal government?",
+    "options": [
+     "the Governor General",
+     "the mayor",
+     "the Prime Minister"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: the Prime Minister.",
+     "zh": "总理。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgv-11",
+    "type": "choice",
+    "prompt": "Senators are…",
+    "options": [
+     "appointed",
+     "elected by students",
+     "chosen by lottery"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: appointed.",
+     "zh": "参议员是任命的。"
+    },
+    "level": 2
+   },
+   {
     "type": "write",
     "prompt": "Why do you think a country needs different levels of government?",
     "zh": {
@@ -505,6 +601,54 @@
      "zh": "志愿服务不拿报酬。"
     },
     "id": "sct-7",
+    "level": 2
+   },
+   {
+    "id": "sct-9",
+    "type": "choice",
+    "prompt": "Which freedom does the Charter protect?",
+    "options": [
+     "freedom from homework",
+     "freedom of expression",
+     "freedom to ignore laws"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: freedom of expression.",
+     "zh": "表达自由。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sct-10",
+    "type": "choice",
+    "prompt": "Rights come with…",
+    "options": [
+     "no rules",
+     "prizes",
+     "responsibilities"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: responsibilities.",
+     "zh": "责任。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sct-11",
+    "type": "choice",
+    "prompt": "Children can take part by…",
+    "options": [
+     "sharing ideas or joining school councils",
+     "voting in federal elections",
+     "running for Prime Minister"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: sharing ideas or joining school councils.",
+     "zh": "分享想法、加入学生会。"
+    },
     "level": 2
    },
    {
@@ -696,6 +840,54 @@
      "zh": "从正视真相开始，修复关系。"
     },
     "id": "sin-7",
+    "level": 2
+   },
+   {
+    "id": "sin-9",
+    "type": "choice",
+    "prompt": "Treaties are agreements between Indigenous nations and…",
+    "options": [
+     "a school",
+     "the Crown",
+     "a bank"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the Crown.",
+     "zh": "王室。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sin-10",
+    "type": "choice",
+    "prompt": "When is the National Day for Truth and Reconciliation?",
+    "options": [
+     "July 1",
+     "November 11",
+     "September 30"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: September 30.",
+     "zh": "9 月 30 日。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sin-11",
+    "type": "choice",
+    "prompt": "In 2015 the Commission shared…",
+    "options": [
+     "94 Calls to Action",
+     "9 Calls to Action",
+     "1867 new laws"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: 94 Calls to Action.",
+     "zh": "94 项行动呼吁。"
+    },
     "level": 2
    },
    {
@@ -897,6 +1089,54 @@
     "level": 2
    },
    {
+    "id": "swd-9",
+    "type": "choice",
+    "prompt": "Which does Canada export?",
+    "options": [
+     "bananas",
+     "wheat and lumber",
+     "coffee"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: wheat and lumber.",
+     "zh": "小麦和木材。"
+    },
+    "level": 1
+   },
+   {
+    "id": "swd-10",
+    "type": "choice",
+    "prompt": "Canada is a member of…",
+    "options": [
+     "a single company",
+     "no groups",
+     "the United Nations"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: the United Nations.",
+     "zh": "联合国。"
+    },
+    "level": 1
+   },
+   {
+    "id": "swd-11",
+    "type": "choice",
+    "prompt": "Newcomers help shape communities by bringing…",
+    "options": [
+     "languages, foods and ideas",
+     "nothing",
+     "only taxes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: languages, foods and ideas.",
+     "zh": "语言、食物和想法。"
+    },
+    "level": 2
+   },
+   {
     "type": "write",
     "prompt": "Name one way you are connected to another country. Explain it.",
     "zh": {
@@ -1074,6 +1314,54 @@
     "level": 2
    },
    {
+    "id": "sbr-9",
+    "type": "choice",
+    "prompt": "Brasília is…",
+    "options": [
+     "a river",
+     "the capital",
+     "a food"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the capital.",
+     "zh": "首都。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-10",
+    "type": "choice",
+    "prompt": "Samba is linked to…",
+    "options": [
+     "fishing",
+     "hockey",
+     "music and dance at Carnival"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: music and dance at Carnival.",
+     "zh": "狂欢节的音乐舞蹈。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sbr-11",
+    "type": "choice",
+    "prompt": "Where does much of the Amazon rainforest lie?",
+    "options": [
+     "Brazil",
+     "Iceland",
+     "Canada"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Brazil.",
+     "zh": "巴西。"
+    },
+    "level": 1
+   },
+   {
     "id": "sbr-5",
     "type": "write",
     "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
@@ -1249,6 +1537,54 @@
      "zh": "渔业很重要。"
     },
     "level": 1
+   },
+   {
+    "id": "sic-9",
+    "type": "choice",
+    "prompt": "Iceland’s main language is…",
+    "options": [
+     "Portuguese",
+     "Icelandic",
+     "Twi"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Icelandic.",
+     "zh": "冰岛语。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sic-10",
+    "type": "choice",
+    "prompt": "Geothermal energy comes from…",
+    "options": [
+     "the wind",
+     "coal",
+     "heat under the ground"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: heat under the ground.",
+     "zh": "地下的热。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sic-11",
+    "type": "choice",
+    "prompt": "The Althing is…",
+    "options": [
+     "Iceland’s parliament",
+     "a volcano",
+     "a fish"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Iceland’s parliament.",
+     "zh": "冰岛议会。"
+    },
+    "level": 2
    },
    {
     "id": "sic-5",
@@ -1431,6 +1767,54 @@
     "level": 1
    },
    {
+    "id": "sgh-9",
+    "type": "choice",
+    "prompt": "The official language of Ghana is…",
+    "options": [
+     "Portuguese",
+     "English",
+     "Icelandic"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: English.",
+     "zh": "英语。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgh-10",
+    "type": "choice",
+    "prompt": "Ghana is a major grower of…",
+    "options": [
+     "maple syrup",
+     "potash",
+     "cocoa"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: cocoa.",
+     "zh": "可可。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sgh-11",
+    "type": "choice",
+    "prompt": "In 1957 Ghana became independent from…",
+    "options": [
+     "British rule",
+     "Portuguese rule",
+     "Canadian rule"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: British rule.",
+     "zh": "英国统治。"
+    },
+    "level": 2
+   },
+   {
     "id": "sgh-6",
     "type": "write",
     "prompt": "Compare one part of daily life or culture in this country with your community in Canada. Give one similarity and one difference.",
@@ -1598,6 +1982,54 @@
     "explain": {
      "en": "The passage points to: learn from one another.",
      "zh": "可以互相学习。"
+    },
+    "level": 1
+   },
+   {
+    "id": "svl-9",
+    "type": "choice",
+    "prompt": "Honesty and sharing are examples of…",
+    "options": [
+     "maps",
+     "values",
+     "taxes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: values.",
+     "zh": "价值观。"
+    },
+    "level": 1
+   },
+   {
+    "id": "svl-10",
+    "type": "choice",
+    "prompt": "Where winters are hard, people may especially value…",
+    "options": [
+     "staying inside alone",
+     "travel",
+     "helping neighbours"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: helping neighbours.",
+     "zh": "互相帮助。"
+    },
+    "level": 2
+   },
+   {
+    "id": "svl-11",
+    "type": "choice",
+    "prompt": "What can shape values?",
+    "options": [
+     "family, language, faith, friends and community",
+     "only the weather",
+     "nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: family, language, faith, friends and community.",
+     "zh": "家庭、语言、信仰、朋友和社区。"
     },
     "level": 1
    },
@@ -1773,6 +2205,54 @@
     "level": 2
    },
    {
+    "id": "str-9",
+    "type": "choice",
+    "prompt": "Saskatchewan sells wheat, canola and…",
+    "options": [
+     "bananas",
+     "potash",
+     "chocolate"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: potash.",
+     "zh": "钾盐。"
+    },
+    "level": 1
+   },
+   {
+    "id": "str-10",
+    "type": "choice",
+    "prompt": "Trade means countries…",
+    "options": [
+     "never talk",
+     "make no goods",
+     "depend on one another"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: depend on one another.",
+     "zh": "相互依赖。"
+    },
+    "level": 2
+   },
+   {
+    "id": "str-11",
+    "type": "choice",
+    "prompt": "Where might bananas in Saskatoon be grown?",
+    "options": [
+     "Central or South America",
+     "Saskatchewan",
+     "Iceland"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Central or South America.",
+     "zh": "中南美洲。"
+    },
+    "level": 1
+   },
+   {
     "id": "str-5",
     "type": "write",
     "prompt": "Find a label on food or clothing. Where was it made, and how does that connect you to that place?",
@@ -1929,6 +2409,54 @@
     "explain": {
      "en": "Reread the passage and find the sentence with this idea.",
      "zh": "向长辈学习并用新方式分享。"
+    },
+    "level": 1
+   },
+   {
+    "id": "scg-9",
+    "type": "choice",
+    "prompt": "Cultures change when people…",
+    "options": [
+     "stay still forever",
+     "move, trade or share ideas",
+     "never meet"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: move, trade or share ideas.",
+     "zh": "迁移、贸易或交流。"
+    },
+    "level": 1
+   },
+   {
+    "id": "scg-10",
+    "type": "choice",
+    "prompt": "Which example of change is given?",
+    "options": [
+     "horses replaced cars",
+     "candles replaced phones",
+     "phones changed how young people talk with friends"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: phones changed how young people talk with friends.",
+     "zh": "手机改变交流方式。"
+    },
+    "level": 2
+   },
+   {
+    "id": "scg-11",
+    "type": "choice",
+    "prompt": "Young people can help keep traditions by…",
+    "options": [
+     "learning from Elders",
+     "ignoring Elders",
+     "forgetting them"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: learning from Elders.",
+     "zh": "向长辈学习。"
     },
     "level": 1
    },
@@ -2096,6 +2624,54 @@
      "zh": "好土壤利于种粮。"
     },
     "level": 2
+   },
+   {
+    "id": "sst-9",
+    "type": "choice",
+    "prompt": "People often settled near…",
+    "options": [
+     "deserts",
+     "fresh water, good soil and travel routes",
+     "glaciers"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: fresh water, good soil and travel routes.",
+     "zh": "淡水、好土壤和交通路线。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-10",
+    "type": "choice",
+    "prompt": "Rivers provided…",
+    "options": [
+     "only snow",
+     "only fuel",
+     "drinking water and transportation"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: drinking water and transportation.",
+     "zh": "饮水和交通。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sst-11",
+    "type": "choice",
+    "prompt": "People change the land by building…",
+    "options": [
+     "dams, farms, roads and cities",
+     "only clouds",
+     "only mountains"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: dams, farms, roads and cities.",
+     "zh": "水坝、农场、道路和城市。"
+    },
+    "level": 1
    },
    {
     "id": "sst-5",
@@ -2270,6 +2846,54 @@
     "level": 1
    },
    {
+    "id": "sts-9",
+    "type": "choice",
+    "prompt": "Calendars, clocks, compasses and maps are…",
+    "options": [
+     "foods",
+     "tools",
+     "animals"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: tools.",
+     "zh": "工具。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sts-10",
+    "type": "choice",
+    "prompt": "Many Indigenous peoples named months or moons after…",
+    "options": [
+     "cartoons",
+     "cities",
+     "events in nature"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: events in nature.",
+     "zh": "自然现象。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sts-11",
+    "type": "choice",
+    "prompt": "What helped travellers find direction?",
+    "options": [
+     "the sun, stars and landmarks",
+     "only phones",
+     "only clocks"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: the sun, stars and landmarks.",
+     "zh": "太阳、星星和地标。"
+    },
+    "level": 1
+   },
+   {
     "id": "sts-6",
     "type": "write",
     "prompt": "Compare two tools for finding your way. When is each useful?",
@@ -2431,6 +3055,54 @@
     "explain": {
      "en": "The passage points to: choose fair actions.",
      "zh": "帮助做出公平的行动。"
+    },
+    "level": 2
+   },
+   {
+    "id": "srt-9",
+    "type": "choice",
+    "prompt": "Many issues today have…",
+    "options": [
+     "no link to history",
+     "roots in the past",
+     "only future causes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: roots in the past.",
+     "zh": "根源在过去。"
+    },
+    "level": 1
+   },
+   {
+    "id": "srt-10",
+    "type": "choice",
+    "prompt": "Communities now work to…",
+    "options": [
+     "end all schools",
+     "stop learning",
+     "bring languages back"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: bring languages back.",
+     "zh": "恢复语言。"
+    },
+    "level": 1
+   },
+   {
+    "id": "srt-11",
+    "type": "choice",
+    "prompt": "The harm from residential schools…",
+    "options": [
+     "still affects people today",
+     "ended with no effect",
+     "never happened"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: still affects people today.",
+     "zh": "今天仍有影响。"
     },
     "level": 2
    },
@@ -2607,6 +3279,54 @@
     "level": 2
    },
    {
+    "id": "spw-9",
+    "type": "choice",
+    "prompt": "Authority is power that…",
+    "options": [
+     "no one sees",
+     "people or rules recognize",
+     "comes from nowhere"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: people or rules recognize.",
+     "zh": "被人们或规则承认。"
+    },
+    "level": 1
+   },
+   {
+    "id": "spw-10",
+    "type": "choice",
+    "prompt": "Privilege is…",
+    "options": [
+     "a kind of tax",
+     "a game",
+     "an advantage some people have that others do not"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: an advantage some people have that others do not.",
+     "zh": "一些人有而别人没有的优势。"
+    },
+    "level": 2
+   },
+   {
+    "id": "spw-11",
+    "type": "choice",
+    "prompt": "The Charter of Rights and Freedoms protects…",
+    "options": [
+     "basic rights",
+     "only roads",
+     "only hockey"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: basic rights.",
+     "zh": "基本权利。"
+    },
+    "level": 1
+   },
+   {
     "id": "spw-6",
     "type": "write",
     "prompt": "Tell about a time you or a character used power in a fair way.",
@@ -2770,6 +3490,54 @@
      "zh": "因出身强迫人离开家园。"
     },
     "level": 2
+   },
+   {
+    "id": "sij-9",
+    "type": "choice",
+    "prompt": "Remembering these events helps people…",
+    "options": [
+     "forget it",
+     "notice unfair treatment early",
+     "ignore it"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: notice unfair treatment early.",
+     "zh": "及早发现不公。"
+    },
+    "level": 2
+   },
+   {
+    "id": "sij-10",
+    "type": "choice",
+    "prompt": "Who apologized to Japanese Canadians in 1988?",
+    "options": [
+     "a school",
+     "a hockey team",
+     "the Canadian government"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: the Canadian government.",
+     "zh": "加拿大政府。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sij-11",
+    "type": "choice",
+    "prompt": "A safe way to act is to…",
+    "options": [
+     "tell a trusted adult",
+     "do nothing ever",
+     "join in"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: tell a trusted adult.",
+     "zh": "告诉可信任的大人。"
+    },
+    "level": 1
    },
    {
     "id": "sij-5",
@@ -2940,6 +3708,54 @@
      "zh": "检查结果。"
     },
     "level": 1
+   },
+   {
+    "id": "sql-9",
+    "type": "choice",
+    "prompt": "Food, housing and money are…",
+    "options": [
+     "non-material factors",
+     "material factors",
+     "maps"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: material factors.",
+     "zh": "物质因素。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-10",
+    "type": "choice",
+    "prompt": "Friendship, safety and belonging are…",
+    "options": [
+     "material factors",
+     "taxes",
+     "non-material factors"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: non-material factors.",
+     "zh": "非物质因素。"
+    },
+    "level": 1
+   },
+   {
+    "id": "sql-11",
+    "type": "choice",
+    "prompt": "Small groups can start change by…",
+    "options": [
+     "finding a need and making a plan",
+     "waiting",
+     "doing nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: finding a need and making a plan.",
+     "zh": "发现需求并制定计划。"
+    },
+    "level": 2
    },
    {
     "id": "sql-5",

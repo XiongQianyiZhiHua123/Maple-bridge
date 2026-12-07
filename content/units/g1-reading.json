@@ -1,0 +1,335 @@
+[
+ {
+  "id": "g1-reading-cat",
+  "grade": 1,
+  "subject": "reading",
+  "title": {
+   "en": "Story: My Cat",
+   "zh": "故事：我的猫"
+  },
+  "passage": {
+   "title": "My Cat",
+   "sentences": [
+    "I have a cat.",
+    "Her name is Mimi.",
+    "Mimi is soft and white.",
+    "She likes to nap in the sun.",
+    "At night, Mimi sleeps on my bed."
+   ],
+   "summary": {
+    "zh": "我有一只白色的猫 Mimi，喜欢晒太阳打盹，晚上睡在我床上。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the cat’s name?",
+    "options": [
+     "Mimi",
+     "Max",
+     "Sam",
+     "Lucy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "Mimi。"
+    },
+    "level": 1,
+    "id": "g1rc-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour is Mimi?",
+    "options": [
+     "black",
+     "white",
+     "red",
+     "blue"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "白色。"
+    },
+    "level": 1,
+    "id": "g1rc-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about napping.",
+    "explain": {
+     "en": "She naps in the sun.",
+     "zh": "打盹。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1rc-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does Mimi sleep at night?",
+    "options": [
+     "in the car",
+     "outside",
+     "on my bed",
+     "in a box"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "床上。"
+    },
+    "level": 1,
+    "id": "g1rc-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who is telling the story?",
+    "options": [
+     "a child with a cat",
+     "a dog",
+     "a bird",
+     "a teacher"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“I have a cat.”",
+     "zh": "养猫的孩子。"
+    },
+    "level": 1,
+    "id": "g1rc-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does Mimi like to do?",
+    "options": [
+     "swim",
+     "nap in the sun",
+     "run a race",
+     "climb a tree"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "晒太阳。"
+    },
+    "level": 1,
+    "id": "g1-reading-cat-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many sentences are in the story?",
+    "options": [
+     "3",
+     "8",
+     "5",
+     "10"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Count the sentences.",
+     "zh": "五句。"
+    },
+    "level": 1,
+    "id": "g1-reading-cat-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is Mimi like?",
+    "options": [
+     "rough",
+     "loud",
+     "wet",
+     "soft"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "软软的。"
+    },
+    "level": 1,
+    "id": "g1-reading-cat-p3"
+   }
+  ]
+ },
+ {
+  "id": "g1-reading-day",
+  "grade": 1,
+  "subject": "reading",
+  "title": {
+   "en": "Information: Day and Night",
+   "zh": "说明文：白天与黑夜"
+  },
+  "passage": {
+   "title": "Day and Night",
+   "sentences": [
+    "The sun comes up in the morning.",
+    "In the day, it is bright.",
+    "In the evening, the sun goes down.",
+    "At night, it is dark.",
+    "We can see the moon and stars."
+   ],
+   "summary": {
+    "zh": "早上太阳升起，白天明亮，傍晚太阳落下，夜晚黑暗，可以看到月亮和星星。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "When does the sun come up?",
+    "options": [
+     "in the morning",
+     "at night",
+     "in the evening",
+     "at midnight"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "早上。"
+    },
+    "level": 1,
+    "id": "g1rd-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the day like?",
+    "options": [
+     "dark",
+     "bright",
+     "cold only",
+     "quiet only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "明亮。"
+    },
+    "level": 1,
+    "id": "g1rd-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about the moon and stars.",
+    "explain": {
+     "en": "At night.",
+     "zh": "月亮星星。"
+    },
+    "level": 1,
+    "answer": 4,
+    "id": "g1rd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is it like at night?",
+    "options": [
+     "bright",
+     "hot",
+     "dark",
+     "green"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "黑。"
+    },
+    "level": 1,
+    "id": "g1rd-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "When does the sun go down?",
+    "options": [
+     "in the evening",
+     "in the morning",
+     "at noon",
+     "at lunch"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "傍晚。"
+    },
+    "level": 1,
+    "id": "g1rd-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "When is it bright?",
+    "options": [
+     "at night",
+     "in the day",
+     "at midnight",
+     "never"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "白天。"
+    },
+    "level": 1,
+    "id": "g1-reading-day-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we see at night?",
+    "options": [
+     "the sun",
+     "a rainbow",
+     "the moon and stars",
+     "a kite"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "月亮星星。"
+    },
+    "level": 1,
+    "id": "g1-reading-day-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "When is the sun down?",
+    "options": [
+     "in the morning",
+     "at noon",
+     "at lunch",
+     "at night"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "夜晚。"
+    },
+    "level": 1,
+    "id": "g1-reading-day-p3"
+   }
+  ]
+ },
+ {
+  "id": "g1-reading-fluency",
+  "grade": 1,
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud",
+   "zh": "朗读练习"
+  },
+  "items": [
+   {
+    "id": "g1fl-1",
+    "type": "fluency",
+    "level": 1,
+    "prompt": "Read this aloud.",
+    "text": "I see a dog. The dog is big. The dog can run. I like my dog."
+   },
+   {
+    "id": "g1fl-2",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud.",
+    "text": "Ben has a red hat. He puts it on his head. The wind blows. The hat flies away. Ben runs to get it."
+   }
+  ]
+ }
+]

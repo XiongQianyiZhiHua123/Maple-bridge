@@ -1,0 +1,332 @@
+[
+ {
+  "id": "g2-social-worldviews",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Different views of nature",
+   "zh": "对自然的不同看法"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Different views of nature",
+   "sentences": [
+    "People can think about nature in different ways.",
+    "Some people see the land as a home that gives life.",
+    "Many First Nations and Métis peoples teach that we must care for the land and give thanks.",
+    "Some people see land as a place for farms, homes or businesses.",
+    "People can share the land and still disagree about how to use it.",
+    "Listening to different views helps us make fair choices."
+   ],
+   "summary": {
+    "zh": "人们对自然有不同看法：有人把土地看作赋予生命的家，原住民教导要感恩爱护土地，有人用于农业或商业。倾听不同观点有助公平选择。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What can people have about nature?",
+    "options": [
+     "different views",
+     "only one view",
+     "no views",
+     "the same view always"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "不同看法。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do many First Nations and Métis peoples teach?",
+    "options": [
+     "use all the land up",
+     "care for the land and give thanks",
+     "ignore nature",
+     "sell every tree"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "爱护土地。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about farms, homes or businesses.",
+    "explain": {
+     "en": "Another view.",
+     "zh": "农业商业。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g2sworldviews-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Can people disagree about how to use land?",
+    "options": [
+     "no",
+     "yes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "可以。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What helps us make fair choices?",
+    "options": [
+     "listening to different views",
+     "ignoring others",
+     "shouting",
+     "guessing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "倾听。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A view is…",
+    "options": [
+     "a kind of food",
+     "what someone thinks about something",
+     "a bus",
+     "a coat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Opinion.",
+     "zh": "想法。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a way to show care for the land?",
+    "options": [
+     "drop trash",
+     "waste water",
+     "say thanks and not litter",
+     "break plants"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Care.",
+     "zh": "爱护。"
+    },
+    "level": 1,
+    "id": "g2sworldviews-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one way you care for the land or water.",
+    "zh": {
+     "zh": "写你爱护土地或水的一种方式"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2sworldviews-8"
+   }
+  ]
+ },
+ {
+  "id": "g2-social-sustain",
+  "grade": 2,
+  "subject": "social",
+  "title": {
+   "en": "Taking care for the future",
+   "zh": "为未来着想"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Taking care for the future",
+   "sentences": [
+    "Sustainable means using resources so there is enough for the future.",
+    "We can reduce, reuse and recycle.",
+    "Reducing means using less.",
+    "Reusing means using something again.",
+    "Recycling means turning old things into new ones.",
+    "Small actions in our community and around the world can make a big difference."
+   ],
+   "summary": {
+    "zh": "可持续指为未来留足资源。我们可以减少、重复使用和回收。社区和世界上的小行动也能带来大改变。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does sustainable mean?",
+    "options": [
+     "using resources so there is enough for the future",
+     "using everything now",
+     "breaking things",
+     "buying toys"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "可持续。"
+    },
+    "level": 1,
+    "id": "g2ssustain-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What are the three Rs?",
+    "options": [
+     "run, read, rest",
+     "reduce, reuse, recycle",
+     "rain, rise, ride",
+     "red, rose, rain"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "三个R。"
+    },
+    "level": 1,
+    "id": "g2ssustain-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what reducing means.",
+    "explain": {
+     "en": "Using less.",
+     "zh": "减少。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g2ssustain-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is reusing?",
+    "options": [
+     "throwing a jar away",
+     "breaking a jar",
+     "hiding a jar",
+     "using a jar again"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Use again.",
+     "zh": "重复使用。"
+    },
+    "level": 1,
+    "id": "g2ssustain-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does recycling do?",
+    "options": [
+     "turns old things into new ones",
+     "makes more garbage",
+     "wastes water",
+     "breaks glass"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "回收。"
+    },
+    "level": 1,
+    "id": "g2ssustain-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Small actions can…",
+    "options": [
+     "do nothing",
+     "make a big difference",
+     "hurt people",
+     "stop time"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "大改变。"
+    },
+    "level": 1,
+    "id": "g2ssustain-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a way to reduce waste?",
+    "options": [
+     "buy many plastic cups",
+     "throw food away",
+     "bring a water bottle",
+     "leave lights on"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Less waste.",
+     "zh": "减少浪费。"
+    },
+    "level": 1,
+    "id": "g2ssustain-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one thing you can reduce, reuse or recycle.",
+    "zh": {
+     "zh": "写一样你可以减少、重复使用或回收的东西"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea.",
+      "zh": "给了自己的想法"
+     }
+    ],
+    "id": "g2ssustain-8"
+   }
+  ]
+ }
+]

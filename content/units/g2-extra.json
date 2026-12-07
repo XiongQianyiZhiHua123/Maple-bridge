@@ -1,0 +1,345 @@
+[
+ {
+  "id": "g2-math-money",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Money to $1 and toonies",
+   "zh": "钱币：到 1 元"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2Money",
+    "level": 1,
+    "id": "g2mo-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Money",
+    "level": 1,
+    "id": "g2mo-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Money",
+    "level": 2,
+    "id": "g2mo-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Money",
+    "level": 2,
+    "id": "g2mo-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which coins make 25¢?",
+    "options": [
+     "1 dime and 1 nickel",
+     "2 dimes and 1 nickel",
+     "3 nickels and 1 dime"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "20 + 5 = 25.",
+     "zh": "20 + 5。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g2mo-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many dimes make a loonie ($1)?",
+    "options": [
+     "10",
+     "5",
+     "100"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "10 × 10¢ = 100¢.",
+     "zh": "10 个 10¢ = 1 元。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g2mo-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which two ways make 30¢?",
+    "options": [
+     "1 quarter + 1 dime",
+     "2 nickels",
+     "1 quarter + 1 nickel, or 3 dimes"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "25 + 5 = 30 and 10 + 10 + 10 = 30.",
+     "zh": "两种凑法。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g2mo-7"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-coding",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Coding: moves on a grid",
+   "zh": "编程：网格移动"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2Grid",
+    "level": 1,
+    "id": "g2cd-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Grid",
+    "level": 2,
+    "id": "g2cd-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Grid",
+    "level": 2,
+    "id": "g2cd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "A robot code says: right 2, up 1. Which way does it go first?",
+    "options": [
+     "right",
+     "up",
+     "left"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Read in order.",
+     "zh": "按顺序。"
+    },
+    "level": 1,
+    "id": "g2cd-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which code moves a robot from (0,0) to (2,0)?",
+    "options": [
+     "up 2",
+     "right 2",
+     "left 2"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Right increases the first number.",
+     "zh": "向右。"
+    },
+    "level": 1,
+    "id": "g2cd-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A loop repeats steps. Which is a loop?",
+    "options": [
+     "step once",
+     "sit",
+     "repeat 3 times: step",
+     "stop"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Repeat means again.",
+     "zh": "重复。"
+    },
+    "level": 1,
+    "id": "g2cd-6"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the code in order to move from the door to the desk.",
+    "tokens": [
+     "Walk 3 steps",
+     "Turn left",
+     "Walk 2 steps",
+     "Stop"
+    ],
+    "explain": {
+     "en": "Follow the order.",
+     "zh": "按顺序。"
+    },
+    "level": 2,
+    "id": "g2cd-7"
+   }
+  ]
+ },
+ {
+  "id": "g2-math-fractions",
+  "grade": 2,
+  "subject": "math",
+  "title": {
+   "en": "Halves, thirds and fourths",
+   "zh": "二分之一、三分之一、四分之一"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g2Frac",
+    "level": 1,
+    "id": "g2fr-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Frac",
+    "level": 1,
+    "id": "g2fr-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Frac",
+    "level": 2,
+    "id": "g2fr-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g2Frac",
+    "level": 2,
+    "id": "g2fr-4"
+   },
+   {
+    "type": "input",
+    "prompt": "Half of 14 is ___.",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "14 ÷ 2.",
+     "zh": "14 ÷ 2。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g2fr-5"
+   },
+   {
+    "type": "input",
+    "prompt": "One fourth of 8 is ___.",
+    "accept": [
+     "2"
+    ],
+    "explain": {
+     "en": "8 ÷ 4.",
+     "zh": "8 ÷ 4。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g2fr-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is bigger: 1/2 or 1/4 of the same pizza?",
+    "options": [
+     "1/2",
+     "1/4",
+     "they are equal"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fewer parts mean bigger parts.",
+     "zh": "份数少每份大。"
+    },
+    "level": 2,
+    "id": "g2fr-7"
+   }
+  ]
+ }
+]

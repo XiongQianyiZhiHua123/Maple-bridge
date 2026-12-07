@@ -1,0 +1,1320 @@
+[
+ {
+  "id": "g3-math-numbers",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Numbers to 1000",
+   "zh": "1000 以内的数"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Place",
+    "level": 1,
+    "id": "g3n-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Expanded",
+    "level": 1,
+    "id": "g3n-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Compare",
+    "level": 1,
+    "id": "g3n-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Compare",
+    "level": 2,
+    "id": "g3n-4"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the numbers in order from least to greatest.",
+    "tokens": [
+     "108",
+     "245",
+     "519",
+     "870"
+    ],
+    "explain": {
+     "en": "Compare hundreds first.",
+     "zh": "先比百位。"
+    },
+    "level": 2,
+    "id": "g3n-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which number is the same as 600 + 50 + 4?",
+    "options": [
+     "645",
+     "654",
+     "564",
+     "6054"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "6 hundreds, 5 tens, 4 ones.",
+     "zh": "6 百 5 十 4 个一。"
+    },
+    "level": 1,
+    "id": "g3n-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is closest to the number of students in a big school gym?",
+    "options": [
+     "500",
+     "5",
+     "50 000",
+     "5 000 000"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Think about a referent: a school gym holds a few hundred.",
+     "zh": "用参照物估计：体育馆几百人。"
+    },
+    "level": 2,
+    "id": "g3n-7"
+   },
+   {
+    "type": "input",
+    "prompt": "What number comes just after 799?",
+    "accept": [
+     "800"
+    ],
+    "explain": {
+     "en": "799 + 1 = 800.",
+     "zh": "799 + 1 = 800。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3n-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-addsub",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Add and subtract to 1000",
+   "zh": "1000 以内加减法"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3AddSub",
+    "level": 1,
+    "id": "g3as-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3AddSub",
+    "level": 2,
+    "id": "g3as-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3AddSub",
+    "level": 2,
+    "id": "g3as-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3AddSub",
+    "level": 3,
+    "id": "g3as-4"
+   },
+   {
+    "type": "input",
+    "prompt": "Sam had 246 stickers and got 130 more. How many stickers does he have now?",
+    "accept": [
+     "376"
+    ],
+    "explain": {
+     "en": "246 + 130 = 376.",
+     "zh": "246 + 130 = 376。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3as-5"
+   },
+   {
+    "type": "input",
+    "prompt": "A library had 520 books. It lent out 175. How many are left?",
+    "accept": [
+     "345"
+    ],
+    "explain": {
+     "en": "520 − 175 = 345.",
+     "zh": "520 − 175 = 345。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3as-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "About how much is 298 + 403? Choose the best estimate.",
+    "options": [
+     "500",
+     "700",
+     "900",
+     "1000"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Round to 300 + 400.",
+     "zh": "凑整 300 + 400。"
+    },
+    "level": 2,
+    "id": "g3as-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which two numbers add to 100?",
+    "options": [
+     "60 and 30",
+     "45 and 45",
+     "65 and 35",
+     "70 and 40"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "65 + 35 = 100.",
+     "zh": "65 + 35 = 100。"
+    },
+    "level": 1,
+    "id": "g3as-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-multiply",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Multiplication to 5 × 5",
+   "zh": "乘法（5×5 以内）"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Mult",
+    "level": 1,
+    "id": "g3mu-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Mult",
+    "level": 1,
+    "id": "g3mu-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Mult",
+    "level": 2,
+    "id": "g3mu-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which addition matches 3 × 4?",
+    "options": [
+     "4 + 4 + 4",
+     "3 + 4",
+     "3 + 3 + 3 + 3 + 3",
+     "4 + 4 + 4 + 4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "3 groups of 4.",
+     "zh": "3 组 4。"
+    },
+    "level": 1,
+    "id": "g3mu-4"
+   },
+   {
+    "type": "input",
+    "prompt": "There are 4 plates with 5 cookies on each plate. How many cookies in all?",
+    "accept": [
+     "20"
+    ],
+    "explain": {
+     "en": "4 × 5 = 20.",
+     "zh": "4 × 5 = 20。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3mu-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which fact does this array show?",
+    "options": [
+     "2 + 5 = 7",
+     "2 × 5 = 10",
+     "5 × 5 = 25",
+     "2 × 2 = 4"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "2 rows of 5.",
+     "zh": "2 行每行 5 个。"
+    },
+    "level": 2,
+    "id": "g3mu-6"
+   },
+   {
+    "type": "input",
+    "prompt": "Count by 5s four times: 5, 10, 15, ___.",
+    "accept": [
+     "20"
+    ],
+    "explain": {
+     "en": "4 × 5 = 20.",
+     "zh": "4 × 5 = 20。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3mu-7"
+   },
+   {
+    "type": "input",
+    "prompt": "How many wheels are on 5 bicycles?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "5 × 2 = 10.",
+     "zh": "5 × 2 = 10。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3mu-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-divide",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Division and sharing",
+   "zh": "除法与平分"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Div",
+    "level": 1,
+    "id": "g3dv-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Div",
+    "level": 2,
+    "id": "g3dv-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Share",
+    "level": 1,
+    "id": "g3dv-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Share",
+    "level": 2,
+    "id": "g3dv-4"
+   },
+   {
+    "type": "input",
+    "prompt": "12 pencils are put into 3 equal groups. How many in each group?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "12 ÷ 3 = 4.",
+     "zh": "12 ÷ 3 = 4。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3dv-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which multiplication fact helps with 20 ÷ 4?",
+    "options": [
+     "4 × 5 = 20",
+     "4 + 5 = 9",
+     "20 × 4 = 80",
+     "5 − 4 = 1"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Division undoes multiplication.",
+     "zh": "除法是乘法的逆运算。"
+    },
+    "level": 1,
+    "id": "g3dv-6"
+   },
+   {
+    "type": "input",
+    "prompt": "A teacher makes teams of 5. How many teams can she make from 15 students?",
+    "accept": [
+     "3"
+    ],
+    "explain": {
+     "en": "15 ÷ 5 = 3.",
+     "zh": "15 ÷ 5 = 3。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3dv-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is an equal sharing situation?",
+    "options": [
+     "10 cookies where one gets 8",
+     "10 cookies shared so each of 5 friends gets 2",
+     "5 cookies for 10 friends, unequal",
+     "one friend takes all"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Equal means the same amount each.",
+     "zh": "平分才是相等。"
+    },
+    "level": 2,
+    "id": "g3dv-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-fractions",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Fractions",
+   "zh": "分数"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3FracBar",
+    "level": 1,
+    "id": "g3fr-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3FracBar",
+    "level": 1,
+    "id": "g3fr-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3FracBar",
+    "level": 2,
+    "id": "g3fr-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which fraction means 1 of 2 equal parts?",
+    "options": [
+     "1/2",
+     "2/1",
+     "1/3",
+     "2/3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The bottom number is how many equal parts.",
+     "zh": "分母是总份数。"
+    },
+    "level": 1,
+    "id": "g3fr-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is bigger: 1/2 of a bar or 1/4 of the same bar? (1/2 is shown)",
+    "options": [
+     "1/4",
+     "1/2",
+     "They are equal"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fewer, bigger pieces.",
+     "zh": "份数少每份大。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "fracbar",
+     "parts": 2,
+     "shaded": 1
+    },
+    "id": "g3fr-5"
+   },
+   {
+    "type": "input",
+    "prompt": "Half of 12 apples is how many apples?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "12 ÷ 2 = 6.",
+     "zh": "12 ÷ 2 = 6。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3fr-6"
+   },
+   {
+    "type": "input",
+    "prompt": "A pizza is cut into 8 equal slices. You eat 3. How many slices are left?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "8 − 3 = 5, so 5/8 is left.",
+     "zh": "8 − 3 = 5，剩 5/8。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3fr-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shows thirds?",
+    "options": [
+     "a shape cut into 3 unequal parts",
+     "a shape cut into 4 parts",
+     "a shape cut into 3 equal parts",
+     "a shape with 3 corners"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Equal parts are needed.",
+     "zh": "必须等分。"
+    },
+    "level": 1,
+    "id": "g3fr-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-patterns",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Patterns and equations",
+   "zh": "规律与等式"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Skip",
+    "level": 1,
+    "id": "g3pt-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Skip",
+    "level": 2,
+    "id": "g3pt-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Down",
+    "level": 1,
+    "id": "g3pt-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Down",
+    "level": 2,
+    "id": "g3pt-4"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Missing",
+    "level": 1,
+    "id": "g3pt-5"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Missing",
+    "level": 2,
+    "id": "g3pt-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which rule makes this pattern? 4, 8, 12, 16",
+    "options": [
+     "add 4",
+     "add 2",
+     "add 8",
+     "subtract 4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Each number is 4 more.",
+     "zh": "每次加 4。"
+    },
+    "level": 1,
+    "id": "g3pt-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a decreasing pattern?",
+    "options": [
+     "5, 10, 15, 20",
+     "3, 3, 3, 3",
+     "30, 25, 20, 15",
+     "1, 4, 2, 8"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Numbers get smaller by the same amount.",
+     "zh": "逐次减少。"
+    },
+    "level": 1,
+    "id": "g3pt-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-time",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Time and calendar",
+   "zh": "时间与日历"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3ClockRead",
+    "level": 1,
+    "id": "g3tm-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3ClockRead",
+    "level": 2,
+    "id": "g3tm-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Elapsed",
+    "level": 2,
+    "id": "g3tm-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Elapsed",
+    "level": 2,
+    "id": "g3tm-4"
+   },
+   {
+    "type": "input",
+    "prompt": "How many minutes are in 1 hour?",
+    "accept": [
+     "60"
+    ],
+    "explain": {
+     "en": "1 hour = 60 minutes.",
+     "zh": "1 小时 = 60 分钟。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3tm-5"
+   },
+   {
+    "type": "input",
+    "prompt": "How many days are in one week?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "7 days.",
+     "zh": "7 天。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3tm-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which month comes after February?",
+    "options": [
+     "January",
+     "April",
+     "March",
+     "May"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Order of months.",
+     "zh": "月份顺序。"
+    },
+    "level": 1,
+    "id": "g3tm-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which unit is best for measuring how long you sleep at night?",
+    "options": [
+     "seconds",
+     "hours",
+     "years",
+     "days"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "About 9 hours.",
+     "zh": "大约九小时。"
+    },
+    "level": 1,
+    "id": "g3tm-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-measure",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Length, mass and perimeter",
+   "zh": "长度、质量与周长"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Units",
+    "level": 1,
+    "id": "g3ms-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Units",
+    "level": 2,
+    "id": "g3ms-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Perimeter",
+    "level": 2,
+    "id": "g3ms-3"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Perimeter",
+    "level": 3,
+    "id": "g3ms-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which unit is best for the length of a pencil?",
+    "options": [
+     "cm",
+     "m",
+     "kg",
+     "g"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A pencil is about 15 cm.",
+     "zh": "铅笔约 15 厘米。"
+    },
+    "level": 1,
+    "id": "g3ms-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which unit is best for the mass of a school bus?",
+    "options": [
+     "g",
+     "kg (or more)",
+     "cm",
+     "mL"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A bus is very heavy.",
+     "zh": "公交车很重。"
+    },
+    "level": 2,
+    "id": "g3ms-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is heavier?",
+    "options": [
+     "1 g",
+     "They are the same",
+     "1 kg"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "1 kg = 1000 g.",
+     "zh": "1 千克 = 1000 克。"
+    },
+    "level": 1,
+    "id": "g3ms-7"
+   },
+   {
+    "type": "input",
+    "prompt": "A square has sides of 6 cm. What is its perimeter in cm?",
+    "accept": [
+     "24"
+    ],
+    "explain": {
+     "en": "4 × 6 = 24.",
+     "zh": "4 × 6 = 24。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3ms-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-shapes",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "3-D objects and 2-D shapes",
+   "zh": "立体与平面图形"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How many faces does a cube have?",
+    "options": [
+     "6",
+     "4",
+     "8",
+     "12"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A cube has 6 square faces.",
+     "zh": "6 个面。"
+    },
+    "level": 1,
+    "id": "g3sh-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many vertices does a cube have?",
+    "options": [
+     "6",
+     "8",
+     "12",
+     "4"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "8 corners.",
+     "zh": "8 个顶点。"
+    },
+    "level": 1,
+    "id": "g3sh-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many edges does a cube have?",
+    "options": [
+     "6",
+     "8",
+     "12",
+     "10"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "12 edges.",
+     "zh": "12 条棱。"
+    },
+    "level": 1,
+    "id": "g3sh-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which 3-D object has a square base and four triangle faces?",
+    "options": [
+     "square pyramid",
+     "cube",
+     "cylinder",
+     "cone"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Pyramid shape.",
+     "zh": "四棱锥。"
+    },
+    "level": 1,
+    "id": "g3sh-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape is a hexagon (6 sides)?",
+    "options": [
+     "A",
+     "B",
+     "C"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Hexagon = 6 sides.",
+     "zh": "六边形。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         97.55282581475768,
+         34.54915028125263
+        ],
+        [
+         79.38926261462366,
+         90.45084971874736
+        ],
+        [
+         20.61073738537635,
+         90.45084971874738
+        ],
+        [
+         2.447174185242318,
+         34.549150281252636
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         93.30127018922192,
+         24.999999999999993
+        ],
+        [
+         93.30127018922194,
+         74.99999999999999
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         6.698729810778083,
+         75.00000000000003
+        ],
+        [
+         6.698729810778069,
+         24.999999999999993
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         85.35533905932738,
+         14.644660940672622
+        ],
+        [
+         100.0,
+         50.0
+        ],
+        [
+         85.35533905932738,
+         85.35533905932738
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         14.64466094067263,
+         85.35533905932738
+        ],
+        [
+         0.0,
+         50.00000000000001
+        ],
+        [
+         14.644660940672615,
+         14.64466094067263
+        ]
+       ]
+      }
+     ]
+    },
+    "id": "g3sh-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape has 3 sides?",
+    "options": [
+     "C",
+     "A",
+     "B"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Triangle.",
+     "zh": "三角形。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "shapes",
+     "items": [
+      {
+       "label": "A",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         100.0,
+         50.0
+        ],
+        [
+         50.00000000000001,
+         100.0
+        ],
+        [
+         0.0,
+         50.00000000000001
+        ]
+       ]
+      },
+      {
+       "label": "B",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         97.55282581475768,
+         34.54915028125263
+        ],
+        [
+         79.38926261462366,
+         90.45084971874736
+        ],
+        [
+         20.61073738537635,
+         90.45084971874738
+        ],
+        [
+         2.447174185242318,
+         34.549150281252636
+        ]
+       ]
+      },
+      {
+       "label": "C",
+       "points": [
+        [
+         50.0,
+         0.0
+        ],
+        [
+         93.30127018922194,
+         74.99999999999999
+        ],
+        [
+         6.698729810778083,
+         75.00000000000003
+        ]
+       ]
+      }
+     ]
+    },
+    "id": "g3sh-6"
+   },
+   {
+    "type": "input",
+    "prompt": "How many sides does an octagon have?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "Octa means eight.",
+     "zh": "octa 表示八。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3sh-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shape has 4 equal sides and 4 square corners?",
+    "options": [
+     "triangle",
+     "pentagon",
+     "square",
+     "circle"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A square.",
+     "zh": "正方形。"
+    },
+    "level": 1,
+    "id": "g3sh-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-data",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Tally marks and graphs",
+   "zh": "划记与统计图"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sport is the most popular?",
+    "options": [
+     "Hockey",
+     "Soccer",
+     "Swimming",
+     "Skiing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The tallest bar.",
+     "zh": "最高的条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "bar",
+     "title": "Favourite sports",
+     "labels": [
+      "Hockey",
+      "Soccer",
+      "Swimming",
+      "Skiing"
+     ],
+     "values": [
+      9,
+      6,
+      4,
+      7
+     ],
+     "max": 10
+    },
+    "id": "g3da-1"
+   },
+   {
+    "type": "input",
+    "prompt": "How many more students chose Hockey than Swimming?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "9 − 4 = 5.",
+     "zh": "9 − 4 = 5。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "bar",
+     "title": "Favourite sports",
+     "labels": [
+      "Hockey",
+      "Soccer",
+      "Swimming",
+      "Skiing"
+     ],
+     "values": [
+      9,
+      6,
+      4,
+      7
+     ],
+     "max": 10
+    },
+    "id": "g3da-2"
+   },
+   {
+    "type": "input",
+    "prompt": "How many students were asked in all?",
+    "accept": [
+     "26"
+    ],
+    "explain": {
+     "en": "9 + 6 + 4 + 7.",
+     "zh": "9 + 6 + 4 + 7。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "bar",
+     "title": "Favourite sports",
+     "labels": [
+      "Hockey",
+      "Soccer",
+      "Swimming",
+      "Skiing"
+     ],
+     "values": [
+      9,
+      6,
+      4,
+      7
+     ],
+     "max": 10
+    },
+    "id": "g3da-3"
+   },
+   {
+    "type": "input",
+    "prompt": "Each | is 1 pet and a group of ||||| counts as 5. How many dogs? (||||  |||)",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "5 + 3 = 8.",
+     "zh": "5 + 3 = 8。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Pet",
+       "Tally"
+      ],
+      [
+       "Dog",
+       "||||  |||"
+      ],
+      [
+       "Cat",
+       "||||"
+      ],
+      [
+       "Fish",
+       "||"
+      ]
+     ]
+    },
+    "id": "g3da-4"
+   },
+   {
+    "type": "input",
+    "prompt": "How many cats and fish altogether?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "4 + 2 = 6.",
+     "zh": "4 + 2 = 6。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Pet",
+       "Tally"
+      ],
+      [
+       "Dog",
+       "||||  |||"
+      ],
+      [
+       "Cat",
+       "||||"
+      ],
+      [
+       "Fish",
+       "||"
+      ]
+     ]
+    },
+    "id": "g3da-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a bar graph help you do?",
+    "options": [
+     "tell time",
+     "measure length",
+     "compare amounts",
+     "count sides"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Bars show how many.",
+     "zh": "比较数量。"
+    },
+    "level": 1,
+    "id": "g3da-6"
+   },
+   {
+    "type": "input",
+    "prompt": "Soccer has a bar of height 6. Skiing has 7. How many more students chose Skiing than Soccer?",
+    "accept": [
+     "1"
+    ],
+    "explain": {
+     "en": "7 − 6 = 1.",
+     "zh": "7 − 6 = 1。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "bar",
+     "title": "Favourite sports",
+     "labels": [
+      "Hockey",
+      "Soccer",
+      "Swimming",
+      "Skiing"
+     ],
+     "values": [
+      9,
+      6,
+      4,
+      7
+     ],
+     "max": 10
+    },
+    "id": "g3da-7"
+   }
+  ]
+ }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "g4-vocab-school",
+  "grade": 4,
+  "subject": "vocab",
+  "title": {
+   "en": "School life",
+   "zh": "学校生活"
+  },
+  "words": [
+   {
+    "id": "g4vs-1",
+    "word": "borrow",
+    "zh": "借（入）",
+    "def": "to take something and give it back later",
+    "example": "You may ___ two books from the library.",
+    "zhExample": "你可以从图书馆借两本书。"
+   },
+   {
+    "id": "g4vs-2",
+    "word": "schedule",
+    "zh": "日程表",
+    "def": "a list of what happens and when",
+    "example": "Our class ___ is on the wall.",
+    "zhExample": "我们班的日程表贴在墙上。"
+   },
+   {
+    "id": "g4vs-3",
+    "word": "subject",
+    "zh": "科目",
+    "def": "an area of study, like math or art",
+    "example": "Science is my favourite ___.",
+    "zhExample": "科学是我最喜欢的科目。"
+   },
+   {
+    "id": "g4vs-4",
+    "word": "homework",
+    "zh": "家庭作业",
+    "def": "school work you do at home",
+    "example": "I finished my ___ before supper.",
+    "zhExample": "我晚饭前做完了作业。"
+   },
+   {
+    "id": "g4vs-5",
+    "word": "recess",
+    "zh": "课间休息",
+    "def": "a break for play during the school day",
+    "example": "We play tag at ___.",
+    "zhExample": "我们课间玩追人游戏。"
+   },
+   {
+    "id": "g4vs-6",
+    "word": "locker",
+    "zh": "储物柜",
+    "def": "a small cupboard for your things",
+    "example": "I hung my coat in my ___.",
+    "zhExample": "我把外套挂进了储物柜。"
+   },
+   {
+    "id": "g4vs-7",
+    "word": "assembly",
+    "zh": "全校集会",
+    "def": "a meeting of many students together",
+    "example": "There is an ___ in the gym today.",
+    "zhExample": "今天体育馆有全校集会。"
+   },
+   {
+    "id": "g4vs-8",
+    "word": "partner",
+    "zh": "搭档",
+    "def": "a person you work with",
+    "example": "My ___ and I built a model.",
+    "zhExample": "我和搭档做了一个模型。"
+   },
+   {
+    "id": "g4vs-9",
+    "word": "practice",
+    "zh": "练习",
+    "def": "to do something again and again to get better",
+    "example": "I ___ my spelling words every night.",
+    "zhExample": "我每晚练习拼写单词。"
+   },
+   {
+    "id": "g4vs-10",
+    "word": "question",
+    "zh": "问题",
+    "def": "something you ask to find out more",
+    "example": "Raise your hand if you have a ___.",
+    "zhExample": "有问题请举手。"
+   }
+  ]
+ },
+ {
+  "id": "g4-vocab-math",
+  "grade": 4,
+  "subject": "vocab",
+  "title": {
+   "en": "Math words",
+   "zh": "数学词汇"
+  },
+  "words": [
+   {
+    "id": "g4vm-1",
+    "word": "total",
+    "zh": "总数",
+    "def": "all the parts added together",
+    "example": "The ___ cost is ten dollars.",
+    "zhExample": "总价是十元。"
+   },
+   {
+    "id": "g4vm-2",
+    "word": "difference",
+    "zh": "差",
+    "def": "the answer when you subtract",
+    "example": "The ___ between 9 and 4 is 5.",
+    "zhExample": "9 和 4 的差是 5。"
+   },
+   {
+    "id": "g4vm-3",
+    "word": "equal",
+    "zh": "相等的",
+    "def": "the same in size or value",
+    "example": "Two halves are ___ parts.",
+    "zhExample": "两个一半是相等的部分。"
+   },
+   {
+    "id": "g4vm-4",
+    "word": "estimate",
+    "zh": "估计",
+    "def": "to guess a number that is close",
+    "example": "Let us ___ before we count.",
+    "zhExample": "数之前我们先估一估。"
+   },
+   {
+    "id": "g4vm-5",
+    "word": "pattern",
+    "zh": "规律",
+    "def": "things that repeat in a set order",
+    "example": "Red, blue, red, blue is a ___.",
+    "zhExample": "红、蓝、红、蓝是一个规律。"
+   },
+   {
+    "id": "g4vm-6",
+    "word": "measure",
+    "zh": "测量",
+    "def": "to find the size or amount of something",
+    "example": "Use a ruler to ___ the desk.",
+    "zhExample": "用尺子量一量课桌。"
+   },
+   {
+    "id": "g4vm-7",
+    "word": "fraction",
+    "zh": "分数",
+    "def": "a number that names part of a whole",
+    "example": "One half is a ___.",
+    "zhExample": "二分之一是一个分数。"
+   },
+   {
+    "id": "g4vm-8",
+    "word": "angle",
+    "zh": "角",
+    "def": "the space where two lines meet",
+    "example": "A square corner is a right ___.",
+    "zhExample": "方方正正的角是直角。"
+   },
+   {
+    "id": "g4vm-9",
+    "word": "graph",
+    "zh": "图表",
+    "def": "a drawing that shows information",
+    "example": "The bar ___ shows our favourite fruits.",
+    "zhExample": "条形图显示了我们最爱的水果。"
+   },
+   {
+    "id": "g4vm-10",
+    "word": "symmetry",
+    "zh": "对称",
+    "def": "when two halves match exactly",
+    "example": "A butterfly has ___.",
+    "zhExample": "蝴蝶是对称的。"
+   }
+  ]
+ },
+ {
+  "id": "g4-vocab-sask",
+  "grade": 4,
+  "subject": "vocab",
+  "title": {
+   "en": "Saskatchewan words",
+   "zh": "萨斯喀彻温词汇"
+  },
+  "words": [
+   {
+    "id": "g4vk-1",
+    "word": "prairie",
+    "zh": "大草原",
+    "def": "a large area of flat grassland",
+    "example": "The ___ stretches far past the town.",
+    "zhExample": "草原一直延伸到镇子的远处。"
+   },
+   {
+    "id": "g4vk-2",
+    "word": "province",
+    "zh": "省",
+    "def": "a large part of Canada with its own government",
+    "example": "Saskatchewan is a ___ of Canada.",
+    "zhExample": "萨斯喀彻温是加拿大的一个省。"
+   },
+   {
+    "id": "g4vk-3",
+    "word": "treaty",
+    "zh": "条约",
+    "def": "a written agreement between nations",
+    "example": "Many First Nations signed a ___ with the Crown.",
+    "zhExample": "许多原住民族与王室签订了条约。"
+   },
+   {
+    "id": "g4vk-4",
+    "word": "community",
+    "zh": "社区",
+    "def": "a group of people who live or work together",
+    "example": "Our ___ held a winter festival.",
+    "zhExample": "我们的社区举办了冬季节日。"
+   },
+   {
+    "id": "g4vk-5",
+    "word": "harvest",
+    "zh": "收获",
+    "def": "to gather crops when they are ready",
+    "example": "Farmers ___ wheat in the fall.",
+    "zhExample": "农民秋天收割小麦。"
+   },
+   {
+    "id": "g4vk-6",
+    "word": "wheat",
+    "zh": "小麦",
+    "def": "a grain used to make flour and bread",
+    "example": "Bread is made from ___.",
+    "zhExample": "面包是用小麦做的。"
+   },
+   {
+    "id": "g4vk-7",
+    "word": "winter",
+    "zh": "冬天",
+    "def": "the coldest season of the year",
+    "example": "We wear mitts and a hat in ___.",
+    "zhExample": "冬天我们戴手套和帽子。"
+   },
+   {
+    "id": "g4vk-8",
+    "word": "blizzard",
+    "zh": "暴风雪",
+    "def": "a storm with strong wind and heavy snow",
+    "example": "School closed because of the ___.",
+    "zhExample": "因为暴风雪学校停课了。"
+   },
+   {
+    "id": "g4vk-9",
+    "word": "museum",
+    "zh": "博物馆",
+    "def": "a place that shows important or old things",
+    "example": "We visited a ___ about local history.",
+    "zhExample": "我们参观了一座本地历史博物馆。"
+   },
+   {
+    "id": "g4vk-10",
+    "word": "resource",
+    "zh": "资源",
+    "def": "something useful that comes from nature",
+    "example": "Water is an important ___.",
+    "zhExample": "水是重要的资源。"
+   }
+  ]
+ },
+ {
+  "id": "g4-vocab-reading",
+  "grade": 4,
+  "subject": "vocab",
+  "title": {
+   "en": "Reading words",
+   "zh": "阅读词汇"
+  },
+  "words": [
+   {
+    "id": "g4vr-1",
+    "word": "summary",
+    "zh": "概要",
+    "def": "a short retelling of the main ideas",
+    "example": "Write a ___ of the story in three sentences.",
+    "zhExample": "用三句话写出故事的概要。"
+   },
+   {
+    "id": "g4vr-2",
+    "word": "clue",
+    "zh": "线索",
+    "def": "a hint that helps you figure something out",
+    "example": "The muddy boots are a ___.",
+    "zhExample": "泥靴子是一条线索。"
+   },
+   {
+    "id": "g4vr-3",
+    "word": "topic",
+    "zh": "主题（话题）",
+    "def": "what a text is mostly about",
+    "example": "The ___ of the article is bees.",
+    "zhExample": "这篇文章的话题是蜜蜂。"
+   },
+   {
+    "id": "g4vr-4",
+    "word": "author",
+    "zh": "作者",
+    "def": "the person who wrote a text",
+    "example": "The ___ also wrote a book about owls.",
+    "zhExample": "这位作者还写过一本关于猫头鹰的书。"
+   },
+   {
+    "id": "g4vr-5",
+    "word": "title",
+    "zh": "标题",
+    "def": "the name of a book or text",
+    "example": "The ___ tells you what to expect.",
+    "zhExample": "标题告诉你会读到什么。"
+   },
+   {
+    "id": "g4vr-6",
+    "word": "narrator",
+    "zh": "叙述者",
+    "def": "the voice that tells a story",
+    "example": "The ___ speaks as “I”.",
+    "zhExample": "叙述者用“我”来讲。"
+   },
+   {
+    "id": "g4vr-7",
+    "word": "describe",
+    "zh": "描述",
+    "def": "to tell what something is like",
+    "example": "Please ___ the picture in your own words.",
+    "zhExample": "请用自己的话描述这幅图。"
+   },
+   {
+    "id": "g4vr-8",
+    "word": "opinion",
+    "zh": "观点",
+    "def": "what someone thinks or feels about something",
+    "example": "In my ___, winter is the best season.",
+    "zhExample": "我认为冬天是最好的季节。"
+   },
+   {
+    "id": "g4vr-9",
+    "word": "fact",
+    "zh": "事实",
+    "def": "something that is true and can be proved",
+    "example": "It is a ___ that water freezes at zero.",
+    "zhExample": "水在零度结冰是事实。"
+   },
+   {
+    "id": "g4vr-10",
+    "word": "conclusion",
+    "zh": "结论",
+    "def": "what you decide after thinking about the facts",
+    "example": "The ___ of the report is clear.",
+    "zhExample": "报告的结论很清楚。"
+   }
+  ]
+ }
+]

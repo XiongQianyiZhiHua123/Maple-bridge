@@ -1,0 +1,1272 @@
+[
+ {
+  "id": "g4-social-land",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Land and people of Saskatchewan",
+   "zh": "萨斯喀彻温的土地与人"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Our province",
+   "sentences": [
+    "Saskatchewan is a province in the middle of western Canada.",
+    "Its capital is Regina, and its largest city is Saskatoon.",
+    "The south has wide, flat prairie land that is good for growing crops.",
+    "The north has many lakes, rocks and forests.",
+    "Most people live in the south, where the soil is good for farming.",
+    "Long ago, people settled near rivers because rivers gave water and a way to travel.",
+    "Today, roads, railways and towns also shape where people live."
+   ],
+   "summary": {
+    "zh": "萨省在加拿大西部中间，首府里贾纳，最大城市萨斯卡通。南部是草原适合种植，北部多湖泊岩石和森林；多数人住在南部。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4sland-1",
+    "type": "choice",
+    "prompt": "Which city is the capital of Saskatchewan?",
+    "options": [
+     "Saskatoon",
+     "Regina",
+     "Prince Albert",
+     "Ottawa"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Regina.",
+     "zh": "首府是里贾纳。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sland-2",
+    "type": "choice",
+    "prompt": "Which part of Saskatchewan has many lakes and forests?",
+    "options": [
+     "the south",
+     "the capital city",
+     "the north"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: the north.",
+     "zh": "北部。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sland-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells where most people live.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "多数人住在南部。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sland-4",
+    "type": "choice",
+    "prompt": "Why did people settle near rivers long ago?",
+    "options": [
+     "Rivers made it warmer",
+     "Rivers gave water and a way to travel",
+     "Rivers had no fish"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Rivers gave water and a way to travel.",
+     "zh": "河流提供水和交通。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sland-5",
+    "type": "choice",
+    "prompt": "What kind of land is in the south?",
+    "options": [
+     "rocky forest only",
+     "ice and glaciers",
+     "wide, flat prairie"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: wide, flat prairie.",
+     "zh": "宽阔平坦的草原。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sland-6",
+    "type": "choice",
+    "prompt": "Which is the largest city in Saskatchewan?",
+    "options": [
+     "Regina",
+     "Ottawa",
+     "Saskatoon",
+     "Winnipeg"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: Saskatoon.",
+     "zh": "最大城市萨斯卡通。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sland-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says what shapes where people live today.",
+    "answer": 6,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "道路、铁路和城镇。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sland-8",
+    "type": "write",
+    "prompt": "Describe the land where you live. How does it affect what people do there?",
+    "zh": {
+     "zh": "描述你住的地方的土地，它如何影响人们的活动。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
+   }
+  ]
+ },
+ {
+  "id": "g4-social-fnmetis",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "First Nations and Métis peoples and the land",
+   "zh": "第一民族、梅蒂人与土地"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "People and the land",
+   "sentences": [
+    "First Nations and Métis peoples have lived in what is now Saskatchewan for a very long time.",
+    "First Nations in the province include Cree, Dene, Saulteaux, Dakota, Lakota and Nakota peoples.",
+    "The Métis are a distinct people with their own history and the Michif language.",
+    "Many First Nations and Métis people see the land as a gift to be cared for.",
+    "The bison gave food, clothing and tools to many Plains peoples.",
+    "Elders share knowledge about caring for the land and for each other.",
+    "First Nations and Métis people shape Saskatchewan today through art, business, farming, government and education."
+   ],
+   "summary": {
+    "zh": "第一民族和梅蒂人在这片土地上生活了很久，各有语言和文化。许多人视土地为需要照顾的礼物；野牛提供食物、衣服和工具；长者传授知识，今天他们仍在塑造萨省。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4sfnmetis-1",
+    "type": "choice",
+    "prompt": "Which language is linked with the Métis?",
+    "options": [
+     "Latin",
+     "Michif",
+     "Icelandic",
+     "Portuguese"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Michif.",
+     "zh": "梅蒂语言 Michif。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sfnmetis-2",
+    "type": "choice",
+    "prompt": "What did the bison give to many Plains peoples?",
+    "options": [
+     "only fuel for cars",
+     "nothing",
+     "food, clothing and tools"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: food, clothing and tools.",
+     "zh": "食物、衣服和工具。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sfnmetis-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says who shares knowledge about caring for the land.",
+    "answer": 5,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "长者。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sfnmetis-4",
+    "type": "choice",
+    "prompt": "Which is one of the First Nations named in the passage?",
+    "options": [
+     "Dene",
+     "Maori",
+     "Aztec",
+     "Vikings"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Dene.",
+     "zh": "Dene（代恩）。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sfnmetis-5",
+    "type": "choice",
+    "prompt": "Many First Nations and Métis people see the land as…",
+    "options": [
+     "something to ignore",
+     "only a place to build",
+     "a gift to be cared for"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: a gift to be cared for.",
+     "zh": "需要照顾的礼物。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sfnmetis-6",
+    "type": "choice",
+    "prompt": "How do First Nations and Métis people shape Saskatchewan today?",
+    "options": [
+     "through art, business, farming, government and education",
+     "only in the past",
+     "they do not"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: through art, business, farming, government and education.",
+     "zh": "艺术、商业、农业、政府和教育。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sfnmetis-7",
+    "type": "evidence",
+    "prompt": "Tap the sentence about the Métis.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "关于梅蒂人。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sfnmetis-8",
+    "type": "write",
+    "prompt": "Why is it important to learn about First Nations and Métis peoples? Give one reason.",
+    "zh": {
+     "zh": "为什么要了解第一民族和梅蒂人？写一个理由。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "video",
+    "title": "NFB: Indigenous Cinema in the Classroom",
+    "url": "https://www.nfb.ca/playlist/indigenous-cinema-classroom-ages-611/",
+    "note": "Short films by Indigenous filmmakers."
+   }
+  ]
+ },
+ {
+  "id": "g4-social-treaty",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Treaties in Saskatchewan",
+   "zh": "萨斯喀彻温的条约"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Treaty relationships",
+   "sentences": [
+    "A treaty is a formal agreement between nations.",
+    "In Saskatchewan, treaties were made between the Crown and First Nations between 1871 and 1906.",
+    "Treaties 2, 4, 5, 6, 8 and 10 cover parts of Saskatchewan.",
+    "Treaty 4 was signed in 1874 and Treaty 6 in 1876.",
+    "Each side made promises to the other.",
+    "When promises are kept, trust grows; when they are broken, relationships are harmed.",
+    "People often say, “We are all treaty people,” because everyone who lives here shares the treaty relationship."
+   ],
+   "summary": {
+    "zh": "条约是国家之间的正式协议。萨省的条约在 1871–1906 年间由王室与第一民族签订，双方互有承诺；守约增进信任，毁约伤害关系。我们都是条约的人。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4streaty-1",
+    "type": "choice",
+    "prompt": "What is a treaty?",
+    "options": [
+     "a kind of map",
+     "a formal agreement between nations",
+     "a school rule"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: a formal agreement between nations.",
+     "zh": "国家之间的正式协议。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4streaty-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year was Treaty 6 signed?",
+    "accept": [
+     "1876"
+    ],
+    "explain": {
+     "en": "Treaty 6 was signed in 1876.",
+     "zh": "第 6 号条约是 1876 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4streaty-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year was Treaty 4 signed?",
+    "accept": [
+     "1874"
+    ],
+    "explain": {
+     "en": "Treaty 4 was signed in 1874.",
+     "zh": "第 4 号条约是 1874 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4streaty-4",
+    "type": "choice",
+    "prompt": "What can happen when promises are broken?",
+    "options": [
+     "trust grows",
+     "relationships are harmed",
+     "nothing changes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: relationships are harmed.",
+     "zh": "关系受伤害。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4streaty-5",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says why people say “We are all treaty people.”",
+    "answer": 6,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "因为所有居住者都共享条约关系。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4streaty-6",
+    "type": "choice",
+    "prompt": "Which treaties cover parts of Saskatchewan?",
+    "options": [
+     "Treaties 2, 4, 5, 6, 8 and 10",
+     "Treaties 1 and 3 only",
+     "no treaties"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Treaties 2, 4, 5, 6, 8 and 10.",
+     "zh": "2、4、5、6、8、10 号。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4streaty-7",
+    "type": "choice",
+    "prompt": "Treaties in Saskatchewan were made between…",
+    "options": [
+     "two schools",
+     "the Crown and First Nations",
+     "two cities"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the Crown and First Nations.",
+     "zh": "王室与第一民族。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4streaty-8",
+    "type": "write",
+    "prompt": "Why does keeping a promise matter? Give an example from your own life.",
+    "zh": {
+     "zh": "为什么信守承诺重要？举一个生活中的例子。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "Office of the Treaty Commissioner (Saskatchewan): treaty resources",
+    "url": "https://otc.ca/?p=2760",
+    "note": "Readings and videos, including some for middle grades."
+   }
+  ]
+ },
+ {
+  "id": "g4-social-diversity",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Many cultures in Saskatchewan",
+   "zh": "萨斯喀彻温的多元文化"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Cultural diversity",
+   "sentences": [
+    "People from many places have made their homes in Saskatchewan.",
+    "First Nations and Métis peoples were here first.",
+    "In the early 1900s, many settlers came from Europe, including Ukraine, Germany and Britain.",
+    "They came to farm the prairie.",
+    "Today, many newcomers come from countries such as the Philippines, India and China.",
+    "Different cultures bring food, music, languages and festivals to communities.",
+    "Cultural diversity means the variety of cultures, languages and traditions in one place."
+   ],
+   "summary": {
+    "zh": "萨省人来自很多地方。第一民族和梅蒂人最早在此；二十世纪初许多欧洲移民来务农；如今新移民来自菲律宾、印度、中国等。文化多元带来食物、音乐、语言和节日。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4sdiversity-1",
+    "type": "choice",
+    "prompt": "What is cultural diversity?",
+    "options": [
+     "having only one culture",
+     "the variety of cultures, languages and traditions in one place",
+     "a kind of weather"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the variety of cultures, languages and traditions in one place.",
+     "zh": "一个地方的多种文化、语言和传统。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sdiversity-2",
+    "type": "choice",
+    "prompt": "Why did many settlers come in the early 1900s?",
+    "options": [
+     "to fish in the ocean",
+     "to build the Parliament",
+     "to farm the prairie"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: to farm the prairie.",
+     "zh": "来草原务农。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sdiversity-3",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says who was here first.",
+    "answer": 1,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "第一民族和梅蒂人最早在此。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sdiversity-4",
+    "type": "choice",
+    "prompt": "Which is one thing different cultures bring to communities?",
+    "options": [
+     "only rules",
+     "food, music, languages and festivals",
+     "nothing"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: food, music, languages and festivals.",
+     "zh": "食物、音乐、语言和节日。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sdiversity-5",
+    "type": "choice",
+    "prompt": "Which peoples lived here before the settlers?",
+    "options": [
+     "no one",
+     "only the Vikings",
+     "First Nations and Métis peoples"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: First Nations and Métis peoples.",
+     "zh": "第一民族和梅蒂人。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sdiversity-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence about where newcomers come from today.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "如今的新移民来源。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sdiversity-7",
+    "type": "choice",
+    "prompt": "Which country did many early settlers come from?",
+    "options": [
+     "Brazil",
+     "Japan",
+     "Ghana",
+     "Ukraine"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The answer is: Ukraine.",
+     "zh": "乌克兰。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sdiversity-8",
+    "type": "write",
+    "prompt": "Name one tradition or food from your family. How could you share it with your community?",
+    "zh": {
+     "zh": "写一个家庭的传统或食物，怎样与社区分享。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Immigration and the Communities of Canada",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/immigration-and-communities-in-canada",
+    "note": "Who came to Canada and when. Read together."
+   }
+  ]
+ },
+ {
+  "id": "g4-social-govern",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "How Saskatchewan is governed",
+   "zh": "萨斯喀彻温如何治理"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Provincial government",
+   "sentences": [
+    "Saskatchewan has a provincial government that makes laws and decisions for the province.",
+    "The Legislative Assembly meets in Regina.",
+    "People vote for Members of the Legislative Assembly, called MLAs.",
+    "The Premier leads the provincial government.",
+    "The Lieutenant Governor represents the King in the province.",
+    "Many First Nations have a chief and council, and some also use traditional ways of making decisions.",
+    "The Métis Nation–Saskatchewan is a Métis government organization in the province, and it holds elections."
+   ],
+   "summary": {
+    "zh": "省政府为全省制定法律和决定，立法会在里贾纳开会，人民投票选出议员 MLA，省长领导政府，副总督代表国王。第一民族有酋长和委员会，梅蒂也有自己选举产生的治理组织。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4sgovern-1",
+    "type": "choice",
+    "prompt": "Who leads the provincial government?",
+    "options": [
+     "the mayor",
+     "the Premier",
+     "the Governor General"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the Premier.",
+     "zh": "省长。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sgovern-2",
+    "type": "choice",
+    "prompt": "What does MLA stand for?",
+    "options": [
+     "Mayor of the Local Area",
+     "Member of the Land Association",
+     "Member of the Legislative Assembly"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: Member of the Legislative Assembly.",
+     "zh": "立法会议员。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sgovern-3",
+    "type": "choice",
+    "prompt": "Where does the Legislative Assembly meet?",
+    "options": [
+     "Regina",
+     "Saskatoon",
+     "Ottawa"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Regina.",
+     "zh": "里贾纳。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sgovern-4",
+    "type": "evidence",
+    "prompt": "Tap the sentence about who represents the King in the province.",
+    "answer": 4,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "副总督代表国王。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sgovern-5",
+    "type": "choice",
+    "prompt": "How do people choose their MLAs?",
+    "options": [
+     "They draw names from a hat",
+     "The Premier picks them alone",
+     "They vote"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: They vote.",
+     "zh": "投票选出。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sgovern-6",
+    "type": "choice",
+    "prompt": "Which describes the government of many First Nations?",
+    "options": [
+     "a chief and council",
+     "a Premier only",
+     "a school board"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: a chief and council.",
+     "zh": "酋长和委员会。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sgovern-7",
+    "type": "choice",
+    "prompt": "Who does the Lieutenant Governor represent?",
+    "options": [
+     "the mayor",
+     "the King",
+     "the school"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the King.",
+     "zh": "国王。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sgovern-8",
+    "type": "write",
+    "prompt": "Why does a province need its own government? Give one example of a decision it makes.",
+    "zh": {
+     "zh": "为什么省需要自己的政府？举一个它做的决定。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g4-social-resources",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Farms, mines and resources",
+   "zh": "农场、矿产与资源"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Saskatchewan resources",
+   "sentences": [
+    "Agriculture is very important in Saskatchewan.",
+    "Farmers grow wheat, canola and lentils, and many farms also raise cattle.",
+    "Saskatchewan sells crops to many countries.",
+    "The province also has potash, uranium and oil.",
+    "Potash is a mineral used to help crops grow.",
+    "Resources create jobs, but people must protect land and water.",
+    "Stewardship means taking care of land, water and animals for the future."
+   ],
+   "summary": {
+    "zh": "农业对萨省很重要，农民种小麦、油菜籽和小扁豆；省里还有钾盐、铀和石油。资源创造工作，但要保护土地和水，这叫做管理守护（stewardship）。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4sresources-1",
+    "type": "choice",
+    "prompt": "Which crop do Saskatchewan farmers grow?",
+    "options": [
+     "bananas",
+     "wheat",
+     "cocoa"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: wheat.",
+     "zh": "小麦。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sresources-2",
+    "type": "choice",
+    "prompt": "Potash is used to…",
+    "options": [
+     "make shoes",
+     "cook food",
+     "help crops grow"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: help crops grow.",
+     "zh": "帮助作物生长。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sresources-3",
+    "type": "choice",
+    "prompt": "Stewardship means…",
+    "options": [
+     "taking care of land, water and animals for the future",
+     "using everything quickly",
+     "selling the land"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: taking care of land, water and animals for the future.",
+     "zh": "为未来照顾土地、水和动物。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sresources-4",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says Saskatchewan sells crops to other countries.",
+    "answer": 2,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "向许多国家出售作物。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sresources-5",
+    "type": "choice",
+    "prompt": "Which is a mineral resource of Saskatchewan?",
+    "options": [
+     "wheat",
+     "uranium",
+     "cattle",
+     "lentils"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: uranium.",
+     "zh": "铀。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sresources-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says resources create jobs but must be protected.",
+    "answer": 5,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "资源带来工作，也要保护。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sresources-7",
+    "type": "choice",
+    "prompt": "Which is something Saskatchewan farmers grow?",
+    "options": [
+     "potash",
+     "uranium",
+     "oil",
+     "lentils"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The answer is: lentils.",
+     "zh": "小扁豆。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sresources-8",
+    "type": "write",
+    "prompt": "Why is agriculture important to Saskatchewan? Give two reasons.",
+    "zh": {
+     "zh": "农业为什么对萨省重要？写两个理由。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g4-social-environment",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Living with the prairie climate",
+   "zh": "适应草原气候"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Weather and work",
+   "sentences": [
+    "Saskatchewan has hot summers and very cold winters.",
+    "In winter, people wear warm clothes and plug in their cars’ block heaters.",
+    "Homes are built with thick insulation to keep heat in.",
+    "Farmers watch the weather because drought, floods and hail can harm crops.",
+    "Some farmers plant rows of trees, called shelterbelts, to slow the wind and protect soil.",
+    "Farmers store grain in bins and sell it later.",
+    "People adapt to the environment, and they also protect it."
+   ],
+   "summary": {
+    "zh": "萨省夏热冬冷。人们穿保暖衣物、给车插加热器，房子加厚保温层。农民关注天气，因为干旱、洪水和冰雹伤庄稼；防风林保护土壤。人们既适应环境，也保护环境。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4senvironment-1",
+    "type": "choice",
+    "prompt": "What keeps heat inside homes?",
+    "options": [
+     "open windows",
+     "thick insulation",
+     "thin walls"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: thick insulation.",
+     "zh": "厚保温层。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4senvironment-2",
+    "type": "choice",
+    "prompt": "What are shelterbelts?",
+    "options": [
+     "a kind of crop",
+     "a type of house",
+     "rows of trees that slow the wind and protect soil"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: rows of trees that slow the wind and protect soil.",
+     "zh": "防风林。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4senvironment-3",
+    "type": "choice",
+    "prompt": "Which can harm crops?",
+    "options": [
+     "drought, floods and hail",
+     "sunny days only",
+     "gentle rain only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: drought, floods and hail.",
+     "zh": "干旱、洪水和冰雹。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4senvironment-4",
+    "type": "evidence",
+    "prompt": "Tap the sentence about how people dress and prepare cars in winter.",
+    "answer": 1,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "保暖衣物与加热器。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4senvironment-5",
+    "type": "choice",
+    "prompt": "“Adapt” means to…",
+    "options": [
+     "ignore the weather",
+     "stay the same always",
+     "change what you do to fit conditions"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: change what you do to fit conditions.",
+     "zh": "改变做法以适应环境。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4senvironment-6",
+    "type": "evidence",
+    "prompt": "Tap the sentence about storing grain.",
+    "answer": 5,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "把谷物存进粮仓。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4senvironment-7",
+    "type": "choice",
+    "prompt": "Why do farmers watch the weather?",
+    "options": [
+     "Weather does not matter",
+     "Weather can help or harm crops",
+     "They want to build homes"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Weather can help or harm crops.",
+     "zh": "天气影响作物。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4senvironment-8",
+    "type": "write",
+    "prompt": "How does the weather where you live change what you wear or do? Give two examples.",
+    "zh": {
+     "zh": "天气如何改变你的穿着或活动？举两个例子。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ],
+  "resources": [
+   {
+    "kind": "website",
+    "title": "The Canadian Encyclopedia: Geography",
+    "url": "https://thecanadianencyclopedia.ca/en/collection/geography",
+    "note": "Regions, people and sustainable development."
+   }
+  ]
+ },
+ {
+  "id": "g4-social-national",
+  "grade": 4,
+  "subject": "social",
+  "title": {
+   "en": "Saskatchewan and Canada",
+   "zh": "萨斯喀彻温与加拿大"
+  },
+  "focus": "Saskatchewan",
+  "passage": {
+   "title": "Saskatchewan makes a difference",
+   "sentences": [
+    "People and programs from Saskatchewan have influenced all of Canada.",
+    "In 1947, Saskatchewan began a hospital insurance program.",
+    "Tommy Douglas was the premier who led this change.",
+    "Medicare for doctor visits began in Saskatchewan in 1962, and later the idea spread across Canada.",
+    "The RCMP training centre, called Depot, is in Regina.",
+    "Saskatchewan farmers help feed people in Canada and around the world.",
+    "Saskatchewan athletes, artists and leaders also take part on the national stage."
+   ],
+   "summary": {
+    "zh": "萨省的人和项目影响了整个加拿大：1947 年医院保险，道格拉斯领导；1962 年医疗保险（Medicare），后来推广到全国；皇家骑警训练中心在里贾纳；农民为国内外提供粮食。"
+   }
+  },
+  "items": [
+   {
+    "id": "g4snational-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year did Saskatchewan begin hospital insurance?",
+    "accept": [
+     "1947"
+    ],
+    "explain": {
+     "en": "The passage says 1947.",
+     "zh": "文章说 1947 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4snational-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "In what year did Medicare for doctor visits begin in Saskatchewan?",
+    "accept": [
+     "1962"
+    ],
+    "explain": {
+     "en": "The passage says 1962.",
+     "zh": "文章说 1962 年。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4snational-3",
+    "type": "choice",
+    "prompt": "Who was the premier who led the change?",
+    "options": [
+     "Tommy Douglas",
+     "Louis Riel",
+     "Samuel de Champlain"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Tommy Douglas.",
+     "zh": "道格拉斯。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4snational-4",
+    "type": "choice",
+    "prompt": "Where is the RCMP training centre, called Depot?",
+    "options": [
+     "Saskatoon",
+     "Regina",
+     "Ottawa"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Regina.",
+     "zh": "里贾纳。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4snational-5",
+    "type": "evidence",
+    "prompt": "Tap the sentence that says Medicare idea spread across Canada.",
+    "answer": 3,
+    "explain": {
+     "en": "Reread the passage and find the sentence with this idea.",
+     "zh": "医疗保险理念推广到全国。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4snational-6",
+    "type": "choice",
+    "prompt": "Who helps feed people in Canada and around the world?",
+    "options": [
+     "Saskatchewan farmers",
+     "only city shops",
+     "no one"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Saskatchewan farmers.",
+     "zh": "萨省农民。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4snational-7",
+    "type": "choice",
+    "prompt": "Saskatchewan’s programs have influenced…",
+    "options": [
+     "only one town",
+     "all of Canada",
+     "no other place"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: all of Canada.",
+     "zh": "整个加拿大。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4snational-8",
+    "type": "write",
+    "prompt": "Choose one thing from Saskatchewan that helps people in Canada. Why is it important?",
+    "zh": {
+     "zh": "选一样萨省对加拿大有帮助的东西，为什么重要。"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 25,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I gave an example.",
+      "zh": "举了例子"
+     },
+     {
+      "en": "I explained why.",
+      "zh": "说明原因"
+     }
+    ]
+   }
+  ]
+ }
+]

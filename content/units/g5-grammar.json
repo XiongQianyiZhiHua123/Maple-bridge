@@ -148,6 +148,24 @@
      "zh": "y 变 ies。"
     },
     "level": 2
+   },
+   {
+    "id": "g5-grammar-words-x1",
+    "type": "gen",
+    "gen": "elaPlural",
+    "level": 2
+   },
+   {
+    "id": "g5-grammar-words-x2",
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1
+   },
+   {
+    "id": "g5-grammar-words-x3",
+    "type": "gen",
+    "gen": "elaPrefix",
+    "level": 2
    }
   ]
  },
@@ -314,6 +332,18 @@
      "zh": "否定句。"
     },
     "level": 3
+   },
+   {
+    "id": "g5-grammar-verbs-x1",
+    "type": "gen",
+    "gen": "elaPast",
+    "level": 2
+   },
+   {
+    "id": "g5-grammar-verbs-x3",
+    "type": "gen",
+    "gen": "elaAgree",
+    "level": 2
    }
   ]
  },
@@ -456,6 +486,12 @@
      "en": "Can + subject + verb.",
      "zh": "疑问句语序。"
     },
+    "level": 2
+   },
+   {
+    "id": "g5-grammar-sentences-x1",
+    "type": "gen",
+    "gen": "elaHomophone",
     "level": 2
    }
   ]

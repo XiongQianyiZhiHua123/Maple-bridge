@@ -1,0 +1,141 @@
+[
+ {
+  "id": "g3-speaking-daily",
+  "grade": 3,
+  "subject": "speaking",
+  "title": {
+   "en": "Everyday talk",
+   "zh": "日常口语"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Say hello to a classmate and ask for their name.",
+    "zh": {
+     "zh": "向同学问好并问名字"
+    },
+    "selfCheck": [
+     {
+      "en": "I said hello.",
+      "zh": "问好了"
+     },
+     {
+      "en": "I asked a question.",
+      "zh": "问了问题"
+     }
+    ],
+    "level": 1,
+    "id": "g3sd-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Ask the teacher for help. Use “please”.",
+    "zh": {
+     "zh": "请老师帮忙，用 please"
+    },
+    "selfCheck": [
+     {
+      "en": "I used please.",
+      "zh": "用了 please"
+     }
+    ],
+    "level": 1,
+    "id": "g3sd-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell about your family in three sentences.",
+    "zh": {
+     "zh": "用三句话介绍家人"
+    },
+    "selfCheck": [
+     {
+      "en": "I said three sentences.",
+      "zh": "说了三句"
+     },
+     {
+      "en": "I spoke clearly.",
+      "zh": "说得清楚"
+     }
+    ],
+    "level": 2,
+    "id": "g3sd-3"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell a friend what you did after school.",
+    "zh": {
+     "zh": "告诉朋友放学后做了什么"
+    },
+    "selfCheck": [
+     {
+      "en": "I used past tense words.",
+      "zh": "用了过去式"
+     }
+    ],
+    "level": 2,
+    "id": "g3sd-4"
+   }
+  ]
+ },
+ {
+  "id": "g3-speaking-present",
+  "grade": 3,
+  "subject": "speaking",
+  "title": {
+   "en": "Show and tell",
+   "zh": "展示与介绍"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Show an object and tell two things about it.",
+    "zh": {
+     "zh": "展示物品并说两点"
+    },
+    "selfCheck": [
+     {
+      "en": "I held up the object.",
+      "zh": "拿起物品"
+     },
+     {
+      "en": "I said two things.",
+      "zh": "说两点"
+     }
+    ],
+    "level": 1,
+    "id": "g3sp-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell about your favourite food. Say why you like it.",
+    "zh": {
+     "zh": "说最喜欢的食物及原因"
+    },
+    "selfCheck": [
+     {
+      "en": "I gave a reason.",
+      "zh": "给了原因"
+     }
+    ],
+    "level": 2,
+    "id": "g3sp-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Retell a story you like in order: first, next, last.",
+    "zh": {
+     "zh": "按先后顺序复述故事"
+    },
+    "selfCheck": [
+     {
+      "en": "I used first, next, last.",
+      "zh": "用了顺序词"
+     }
+    ],
+    "level": 3,
+    "id": "g3sp-3"
+   }
+  ]
+ }
+]

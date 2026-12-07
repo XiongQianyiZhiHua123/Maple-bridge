@@ -1,0 +1,258 @@
+[
+ {
+  "id": "g1-phonics-sounds",
+  "grade": 1,
+  "subject": "grammar",
+  "title": {
+   "en": "Letters and sounds",
+   "zh": "字母与发音"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which word starts with the sound /b/?",
+    "options": [
+     "ball",
+     "cat",
+     "dog",
+     "sun"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "b-b-ball.",
+     "zh": "ball。"
+    },
+    "level": 1,
+    "id": "g1ps-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word starts with the sound /s/?",
+    "options": [
+     "moon",
+     "sun",
+     "cat",
+     "dog"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "s-s-sun.",
+     "zh": "sun。"
+    },
+    "level": 1,
+    "id": "g1ps-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word starts with the sound /m/?",
+    "options": [
+     "sun",
+     "dog",
+     "moon",
+     "fish"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "m-m-moon.",
+     "zh": "moon。"
+    },
+    "level": 1,
+    "id": "g1ps-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word ends with the sound /t/?",
+    "options": [
+     "cat",
+     "dog",
+     "sun",
+     "bed"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "cat ends with t.",
+     "zh": "cat。"
+    },
+    "level": 1,
+    "id": "g1ps-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word has the short a sound?",
+    "options": [
+     "pig",
+     "cat",
+     "sun",
+     "hen"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "c-a-t.",
+     "zh": "cat。"
+    },
+    "level": 1,
+    "id": "g1ps-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many letters are in the word “dog”?",
+    "options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "d-o-g.",
+     "zh": "三个字母。"
+    },
+    "level": 1,
+    "id": "g1ps-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a capital letter?",
+    "options": [
+     "B",
+     "b"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Big letter.",
+     "zh": "大写字母。"
+    },
+    "level": 1,
+    "id": "g1ps-7"
+   }
+  ]
+ },
+ {
+  "id": "g1-phonics-rhyme",
+  "grade": 1,
+  "subject": "grammar",
+  "title": {
+   "en": "Rhymes and words",
+   "zh": "押韵与单词"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which word rhymes with “cat”?",
+    "options": [
+     "hat",
+     "dog",
+     "sun",
+     "pig"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Same ending.",
+     "zh": "hat。"
+    },
+    "level": 1,
+    "id": "g1pr-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word rhymes with “sun”?",
+    "options": [
+     "moon",
+     "fun",
+     "star",
+     "dog"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Same ending.",
+     "zh": "fun。"
+    },
+    "level": 1,
+    "id": "g1pr-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word rhymes with “bed”?",
+    "options": [
+     "bus",
+     "pig",
+     "red",
+     "cup"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Same ending.",
+     "zh": "red。"
+    },
+    "level": 1,
+    "id": "g1pr-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word rhymes with “pig”?",
+    "options": [
+     "big",
+     "cat",
+     "hen",
+     "cup"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Same ending.",
+     "zh": "big。"
+    },
+    "level": 1,
+    "id": "g1pr-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the right word: “The ___ is red.”",
+    "options": [
+     "run",
+     "apple",
+     "quickly",
+     "sing"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A thing.",
+     "zh": "苹果。"
+    },
+    "level": 1,
+    "id": "g1pr-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is the opposite of “big”?",
+    "options": [
+     "tall",
+     "fast",
+     "small",
+     "red"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Opposite.",
+     "zh": "小。"
+    },
+    "level": 1,
+    "id": "g1pr-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence starts with a capital letter?",
+    "options": [
+     "The dog runs.",
+     "the dog runs."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Capital T.",
+     "zh": "大写。"
+    },
+    "level": 1,
+    "id": "g1pr-7"
+   }
+  ]
+ }
+]

@@ -1,0 +1,533 @@
+[
+ {
+  "id": "g4-grammar-sentences",
+  "grade": 4,
+  "subject": "grammar",
+  "title": {
+   "en": "Sentences",
+   "zh": "句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which is a complete sentence?",
+    "options": [
+     "The dog barked at the mailman.",
+     "Barked at the mailman.",
+     "The big brown dog.",
+     "Running down the street."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A complete sentence has a subject and a verb and makes sense.",
+     "zh": "完整句要有主语和谓语。"
+    },
+    "level": 1,
+    "id": "g4gs-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence ends with the correct punctuation?",
+    "options": [
+     "Where is my backpack.",
+     "Where is my backpack?",
+     "Where is my backpack!",
+     "Where is my backpack,"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A question ends with a question mark.",
+     "zh": "疑问句用问号。"
+    },
+    "level": 1,
+    "id": "g4gs-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a command?",
+    "options": [
+     "The door is open.",
+     "Is the door open?",
+     "Please close the door.",
+     "What a loud door!"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A command tells someone to do something.",
+     "zh": "命令句。"
+    },
+    "level": 1,
+    "id": "g4gs-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct capital letters.",
+    "options": [
+     "Mia lives in Saskatoon.",
+     "mia lives in saskatoon.",
+     "Mia lives in saskatoon.",
+     "mia Lives in Saskatoon."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Names of people and places start with capitals; so does the first word.",
+     "zh": "人名地名和句首要大写。"
+    },
+    "level": 2,
+    "id": "g4gs-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence needs a comma?",
+    "options": [
+     "We played outside after lunch.",
+     "After lunch, we played outside.",
+     "We played outside.",
+     "We ate lunch."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Put a comma after an introductory phrase.",
+     "zh": "开头短语后加逗号。"
+    },
+    "level": 1,
+    "id": "g4gs-5"
+   },
+   {
+    "type": "input",
+    "prompt": "Fix the sentence. Which word should be capitalized? “my sister plays hockey.” (type the word)",
+    "accept": [
+     "my",
+     "My"
+    ],
+    "explain": {
+     "en": "The first word of a sentence starts with a capital.",
+     "zh": "句首字母大写。"
+    },
+    "level": 1,
+    "id": "g4gs-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence uses an apostrophe correctly?",
+    "options": [
+     "This is Sams’ hat.",
+     "This is Sam’s’ hat.",
+     "This is Sam’s hat.",
+     "This is Sams hat’s."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Add ’s to show who owns something.",
+     "zh": "加 ’s 表示所属。"
+    },
+    "level": 3,
+    "id": "g4gs-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "“It was raining, so we stayed inside.” What does the word “so” show?",
+    "options": [
+     "a result",
+     "a question",
+     "a place",
+     "a time"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "So connects a cause to its result.",
+     "zh": "so 表示结果。"
+    },
+    "level": 2,
+    "id": "g4gs-8"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a statement?",
+    "options": [
+     "Is winter cold here?",
+     "Stay warm!",
+     "How cold it is!",
+     "Winter is cold here."
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "A statement tells something and ends with a period.",
+     "zh": "陈述句以句号结尾。"
+    },
+    "level": 1,
+    "id": "g4gs-9"
+   },
+   {
+    "id": "g4-grammar-sentences-x1",
+    "type": "gen",
+    "gen": "elaHomophone",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-grammar-verbs",
+  "grade": 4,
+  "subject": "grammar",
+  "title": {
+   "en": "Verbs and tenses",
+   "zh": "动词与时态"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Choose the past tense: “Yesterday we ___ to the park.”",
+    "options": [
+     "walked",
+     "walk",
+     "walking",
+     "will walk"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Yesterday means the action is finished.",
+     "zh": "yesterday 用过去式。"
+    },
+    "level": 1,
+    "id": "g4gv-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct verb: “She ___ a book every week.”",
+    "options": [
+     "read",
+     "reads",
+     "reading",
+     "are reading"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Use reads with she, he or it.",
+     "zh": "第三人称单数加 s。"
+    },
+    "level": 1,
+    "id": "g4gv-2"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the past tense of “run”.",
+    "accept": [
+     "ran"
+    ],
+    "explain": {
+     "en": "Irregular verb: run, ran.",
+     "zh": "不规则变化。"
+    },
+    "level": 2,
+    "id": "g4gv-3"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the past tense of “eat”.",
+    "accept": [
+     "ate"
+    ],
+    "explain": {
+     "en": "Irregular verb: eat, ate.",
+     "zh": "不规则变化。"
+    },
+    "level": 2,
+    "id": "g4gv-4"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the past tense of “play”.",
+    "accept": [
+     "played"
+    ],
+    "explain": {
+     "en": "Add -ed.",
+     "zh": "加 -ed。"
+    },
+    "level": 1,
+    "id": "g4gv-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the future tense.",
+    "options": [
+     "We visited the museum yesterday.",
+     "We visit the museum often.",
+     "We will visit the museum tomorrow.",
+     "We are visiting the museum now."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Will shows the future.",
+     "zh": "will 表示将来。"
+    },
+    "level": 1,
+    "id": "g4gv-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "“The children ___ outside right now.”",
+    "options": [
+     "are playing",
+     "played",
+     "will play",
+     "plays"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Right now needs the present continuous.",
+     "zh": "right now 用现在进行时。"
+    },
+    "level": 1,
+    "id": "g4gv-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which verb agrees? “The students ___ quiet.”",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Plural subject takes are.",
+     "zh": "复数主语用 are。"
+    },
+    "level": 2,
+    "id": "g4gv-8"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a helping verb? “I can swim.”",
+    "options": [
+     "I",
+     "swim",
+     "can",
+     "none"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Can helps the main verb swim.",
+     "zh": "can 是助动词。"
+    },
+    "level": 3,
+    "id": "g4gv-9"
+   },
+   {
+    "type": "input",
+    "prompt": "Fill in: “Last night I ___ my homework.” (finish, past tense)",
+    "accept": [
+     "finished"
+    ],
+    "explain": {
+     "en": "Add -ed.",
+     "zh": "加 -ed。"
+    },
+    "level": 1,
+    "id": "g4gv-10"
+   },
+   {
+    "id": "g4-grammar-verbs-x1",
+    "type": "gen",
+    "gen": "elaPast",
+    "level": 1
+   },
+   {
+    "id": "g4-grammar-verbs-x3",
+    "type": "gen",
+    "gen": "elaAgree",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "id": "g4-grammar-words",
+  "grade": 4,
+  "subject": "grammar",
+  "title": {
+   "en": "Nouns, adjectives and words",
+   "zh": "名词、形容词与单词"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which word is an adjective? “the shiny coin”",
+    "options": [
+     "shiny",
+     "the",
+     "coin",
+     "none"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It describes the coin.",
+     "zh": "形容词。"
+    },
+    "level": 1,
+    "id": "g4gw-1"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the plural of “box”.",
+    "accept": [
+     "boxes"
+    ],
+    "explain": {
+     "en": "Add -es after x.",
+     "zh": "x 结尾加 es。"
+    },
+    "level": 1,
+    "id": "g4gw-2"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the plural of “baby”.",
+    "accept": [
+     "babies"
+    ],
+    "explain": {
+     "en": "y changes to ies.",
+     "zh": "y 变 ies。"
+    },
+    "level": 2,
+    "id": "g4gw-3"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the plural of “mouse”.",
+    "accept": [
+     "mice"
+    ],
+    "explain": {
+     "en": "Irregular plural.",
+     "zh": "不规则复数。"
+    },
+    "level": 2,
+    "id": "g4gw-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a synonym for “big”?",
+    "options": [
+     "tiny",
+     "slow",
+     "large",
+     "cold"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A synonym has almost the same meaning.",
+     "zh": "近义词。"
+    },
+    "level": 1,
+    "id": "g4gw-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is an antonym of “hot”?",
+    "options": [
+     "warm",
+     "cold",
+     "sunny",
+     "boiling"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "An antonym has the opposite meaning.",
+     "zh": "反义词。"
+    },
+    "level": 2,
+    "id": "g4gw-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which pronoun replaces “Mia and I”?",
+    "options": [
+     "we",
+     "they",
+     "he",
+     "you"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Mia and I = we.",
+     "zh": "Mia and I 用 we。"
+    },
+    "level": 3,
+    "id": "g4gw-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+     "freind",
+     "friend",
+     "frend",
+     "fiend"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "i before e in friend.",
+     "zh": "friend。"
+    },
+    "level": 1,
+    "id": "g4gw-8"
+   },
+   {
+    "type": "choice",
+    "prompt": "The prefix “un-” in “unhappy” means…",
+    "options": [
+     "again",
+     "before",
+     "very",
+     "not"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "un- means not.",
+     "zh": "un- 表示不。"
+    },
+    "level": 2,
+    "id": "g4gw-9"
+   },
+   {
+    "type": "choice",
+    "prompt": "The prefix “re-” in “redo” means…",
+    "options": [
+     "not",
+     "after",
+     "again",
+     "under"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "re- means again.",
+     "zh": "re- 表示再次。"
+    },
+    "level": 1,
+    "id": "g4gw-10"
+   },
+   {
+    "id": "g4-grammar-words-x1",
+    "type": "gen",
+    "gen": "elaPlural",
+    "level": 1
+   },
+   {
+    "id": "g4-grammar-words-x3",
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1
+   },
+   {
+    "id": "g4-grammar-words-x4",
+    "type": "gen",
+    "gen": "elaPrefix",
+    "level": 2
+   }
+  ]
+ }
+]

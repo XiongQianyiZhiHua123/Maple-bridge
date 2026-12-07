@@ -1,0 +1,288 @@
+[
+ {
+  "id": "g1-listening-teacher",
+  "grade": 1,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: Class directions",
+   "zh": "听力：课堂指令"
+  },
+  "passage": {
+   "title": "Class Directions",
+   "sentences": [
+    "Sit on the carpet.",
+    "Put your hands on your knees.",
+    "Look at me.",
+    "Listen to the story."
+   ],
+   "summary": {
+    "zh": "课堂指令：坐地毯，手放膝，看老师，听故事。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Where do you sit?",
+    "options": [
+     "on the desk",
+     "on the carpet",
+     "on the door",
+     "in the bag"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "地毯。"
+    },
+    "level": 1,
+    "id": "g1lt-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do you put your hands?",
+    "options": [
+     "on your head",
+     "in your pocket",
+     "on your knees",
+     "on the table"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "膝盖。"
+    },
+    "level": 1,
+    "id": "g1lt-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do you listen to?",
+    "options": [
+     "a story",
+     "a song",
+     "a bus",
+     "a game"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "故事。"
+    },
+    "level": 1,
+    "id": "g1lt-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do you do first?",
+    "options": [
+     "run",
+     "sit on the carpet",
+     "sleep",
+     "eat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "坐地毯。"
+    },
+    "level": 1,
+    "id": "g1-listening-teacher-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who do you look at?",
+    "options": [
+     "a dog",
+     "the floor",
+     "the teacher",
+     "a cloud"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "老师。"
+    },
+    "level": 1,
+    "id": "g1-listening-teacher-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many directions did you hear?",
+    "options": [
+     "2",
+     "6",
+     "10",
+     "4"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Count them.",
+     "zh": "四个。"
+    },
+    "level": 1,
+    "id": "g1-listening-teacher-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is this listening for?",
+    "options": [
+     "class directions",
+     "a song",
+     "a recipe",
+     "a joke"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Directions.",
+     "zh": "指令。"
+    },
+    "level": 1,
+    "id": "g1-listening-teacher-p4"
+   }
+  ]
+ },
+ {
+  "id": "g1-listening-pet",
+  "grade": 1,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: The Red Ball",
+   "zh": "听力：红球"
+  },
+  "passage": {
+   "title": "The Red Ball",
+   "sentences": [
+    "Tim has a red ball.",
+    "He kicks it to the park.",
+    "His dog runs after it.",
+    "Tim laughs. It is fun."
+   ],
+   "summary": {
+    "zh": "Tim 的红球踢到公园，狗追着跑，Tim 笑了。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does Tim have?",
+    "options": [
+     "a red ball",
+     "a blue kite",
+     "a green hat",
+     "a yellow bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "红球。"
+    },
+    "level": 1,
+    "id": "g1lp-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who runs after the ball?",
+    "options": [
+     "his cat",
+     "his dog",
+     "his sister",
+     "a bird"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "狗。"
+    },
+    "level": 1,
+    "id": "g1lp-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How does Tim feel?",
+    "options": [
+     "sad",
+     "angry",
+     "happy",
+     "sleepy"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "He laughs.",
+     "zh": "开心。"
+    },
+    "level": 1,
+    "id": "g1lp-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does Tim kick the ball?",
+    "options": [
+     "to the sea",
+     "to the park",
+     "to the school",
+     "to the shop"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "公园。"
+    },
+    "level": 1,
+    "id": "g1-listening-pet-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour is the ball?",
+    "options": [
+     "blue",
+     "green",
+     "red",
+     "pink"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "红色。"
+    },
+    "level": 1,
+    "id": "g1-listening-pet-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who laughs?",
+    "options": [
+     "the dog",
+     "the ball",
+     "the park",
+     "Tim"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "Tim。"
+    },
+    "level": 1,
+    "id": "g1-listening-pet-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the dog do?",
+    "options": [
+     "runs after the ball",
+     "sleeps",
+     "eats",
+     "sits"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "追球。"
+    },
+    "level": 1,
+    "id": "g1-listening-pet-p4"
+   }
+  ]
+ }
+]

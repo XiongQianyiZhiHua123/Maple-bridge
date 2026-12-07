@@ -102,6 +102,57 @@
      "zh": "按情节排序。"
     },
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Where did the kite get stuck?",
+    "options": [
+     "in a tree",
+     "on a roof",
+     "in a river",
+     "on a fence"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "卡在树上。"
+    },
+    "level": 1,
+    "id": "g5-reading-kite-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did the brother bring back?",
+    "options": [
+     "a ladder",
+     "a hockey stick",
+     "a rope",
+     "a bucket"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Seventh sentence.",
+     "zh": "曲棍球棒。"
+    },
+    "level": 1,
+    "id": "g5-reading-kite-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What happened to the kite at the end?",
+    "options": [
+     "it broke into pieces",
+     "it flew away forever",
+     "it floated free with one small tear",
+     "it stayed in the tree"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "只破了一点。"
+    },
+    "level": 2,
+    "id": "g5-reading-kite-b3"
    }
   ]
  },
@@ -206,6 +257,57 @@
      "zh": "举例。"
     },
     "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "What is pollination?",
+    "options": [
+     "carrying pollen from flower to flower",
+     "making honey",
+     "building a hive",
+     "eating nectar"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second and third sentences.",
+     "zh": "传花粉。"
+    },
+    "level": 1,
+    "id": "g5-reading-bees-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do some wild bees live?",
+    "options": [
+     "only in hives",
+     "alone in the ground or hollow stems",
+     "in the sea",
+     "in the clouds"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "独居。"
+    },
+    "level": 0,
+    "id": "g5-reading-bees-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How can people help bees?",
+    "options": [
+     "cut down flowers",
+     "spray more chemicals",
+     "plant flowers and avoid harmful chemicals",
+     "stay indoors"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "种花。"
+    },
+    "level": 0,
+    "id": "g5-reading-bees-b3"
    }
   ]
  },
@@ -328,6 +430,57 @@
      }
     ],
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does the scene take place?",
+    "options": [
+     "a school lunchroom",
+     "a library",
+     "a gym",
+     "a bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First stage direction.",
+     "zh": "午餐室。"
+    },
+    "level": 1,
+    "id": "g5-reading-script-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Min bring for lunch?",
+    "options": [
+     "pizza",
+     "dumplings",
+     "a sandwich",
+     "soup"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth line.",
+     "zh": "饺子。"
+    },
+    "level": 1,
+    "id": "g5-reading-script-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How does Min feel when Jo invites her?",
+    "options": [
+     "angry",
+     "bored",
+     "unsure at first",
+     "sleepy"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "She asks “Are you sure?”.",
+     "zh": "起初不确定。"
+    },
+    "level": 1,
+    "id": "g5-reading-script-b3"
    }
   ],
   "resources": [
@@ -482,6 +635,40 @@
       "zh": "给了理由"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "An ad says “9 out of 10 doctors agree!” This is…",
+    "options": [
+     "a fact check",
+     "an appeal to authority",
+     "a poem",
+     "a map"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It borrows trust.",
+     "zh": "借权威。"
+    },
+    "level": 2,
+    "id": "g5-reading-ads-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "A trusted way to check an ad claim is to…",
+    "options": [
+     "trust the picture",
+     "buy it",
+     "look for evidence",
+     "ignore it"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Evidence.",
+     "zh": "找证据。"
+    },
+    "level": 2,
+    "id": "g5-reading-ads-p2"
    }
   ]
  },
@@ -585,6 +772,74 @@
       "zh": "尝试押韵"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "Who is playing in the poem?",
+    "options": [
+     "the wind",
+     "a dog",
+     "a child",
+     "a bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First line.",
+     "zh": "风。"
+    },
+    "level": 1,
+    "id": "g5-reading-poem-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did the wind take?",
+    "options": [
+     "a book",
+     "a cap",
+     "a coat",
+     "a bike"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second line.",
+     "zh": "帽子。"
+    },
+    "level": 1,
+    "id": "g5-reading-poem-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which line uses personification?",
+    "options": [
+     "It was cold",
+     "The wind came down my street to play",
+     "Leaves are green",
+     "The grass is tall"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The wind plays like a person.",
+     "zh": "拟人。"
+    },
+    "level": 2,
+    "id": "g5-reading-poem-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the wind do with the cap?",
+    "options": [
+     "buys it",
+     "throws it away",
+     "borrows it and runs away",
+     "keeps it warm"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second line.",
+     "zh": "借走跑掉。"
+    },
+    "level": 1,
+    "id": "g5-reading-poem-p2"
    }
   ]
  },

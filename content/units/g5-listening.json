@@ -89,6 +89,57 @@
      "zh": "告诉管理员。"
     },
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "How many books may you borrow?",
+    "options": [
+     "three",
+     "one",
+     "five",
+     "ten"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "三本。"
+    },
+    "level": 1,
+    "id": "g5-listening-library-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do you put books when you finish?",
+    "options": [
+     "on the desk",
+     "in the blue bin",
+     "in your bag",
+     "on the floor"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "蓝色箱子。"
+    },
+    "level": 2,
+    "id": "g5-listening-library-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you do if a book is damaged?",
+    "options": [
+     "fix it yourself",
+     "hide it",
+     "tell the librarian",
+     "throw it away"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "告诉管理员。"
+    },
+    "level": 2,
+    "id": "g5-listening-library-b3"
    }
   ]
  },
@@ -179,6 +230,57 @@
      "zh": "注意保暖。"
     },
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What will the weather be like in the morning?",
+    "options": [
+     "cold and sunny",
+     "warm and rainy",
+     "windy and hot",
+     "foggy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "冷而晴。"
+    },
+    "level": 1,
+    "id": "g5-listening-weather-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "When will the snow begin?",
+    "options": [
+     "at breakfast",
+     "in the afternoon",
+     "at midnight",
+     "before school"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "下午。"
+    },
+    "level": 1,
+    "id": "g5-listening-weather-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the high temperature?",
+    "options": [
+     "plus eight degrees",
+     "minus eighteen",
+     "minus eight degrees",
+     "zero"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "零下八度。"
+    },
+    "level": 1,
+    "id": "g5-listening-weather-b3"
    }
   ]
  },
@@ -274,6 +376,91 @@
      }
     ],
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the speaker want the class to have?",
+    "options": [
+     "a new desk",
+     "a recycling box",
+     "a pet",
+     "a longer recess"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "回收箱。"
+    },
+    "level": 1,
+    "id": "g5-listening-speech-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How long would it take to use?",
+    "options": [
+     "only a few seconds",
+     "an hour",
+     "a whole day",
+     "a week"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "几秒钟。"
+    },
+    "level": 1,
+    "id": "g5-listening-speech-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the speaker asking at the end?",
+    "options": [
+     "to buy paper",
+     "to clean the yard",
+     "to try it for one month",
+     "to write a poem"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "试一个月。"
+    },
+    "level": 1,
+    "id": "g5-listening-speech-b3"
+   },
+   {
+    "type": "choice",
+    "prompt": "The speaker’s purpose is to…",
+    "options": [
+     "entertain",
+     "persuade",
+     "tell a joke",
+     "give directions"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Asks for action.",
+     "zh": "说服。"
+    },
+    "level": 2,
+    "id": "g5-listening-speech-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What reason does the speaker give?",
+    "options": [
+     "paper is free",
+     "paper is loud",
+     "paper is being wasted",
+     "paper is blue"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "浪费纸。"
+    },
+    "level": 2,
+    "id": "g5-listening-speech-p2"
    }
   ],
   "resources": [

@@ -150,6 +150,40 @@
     },
     "id": "rns-8",
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "When did Mina move to Canada?",
+    "options": [
+     "in July",
+     "in October",
+     "in March",
+     "in December"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "十月。"
+    },
+    "level": 0,
+    "id": "reading-newschool-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Ava help Mina?",
+    "options": [
+     "she gave her homework",
+     "she called the teacher",
+     "she drew a soccer ball and pointed to the field",
+     "she moved away"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "画足球。"
+    },
+    "level": 0,
+    "id": "reading-newschool-b2"
    }
   ]
  },
@@ -298,6 +332,40 @@
      "en": "Cut wood → build a dam → a pond forms → build a lodge."
     },
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What do beavers use to build dams?",
+    "options": [
+     "wood, mud and stones",
+     "glass",
+     "metal",
+     "plastic"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "木头泥石头。"
+    },
+    "level": 0,
+    "id": "reading-beaver-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why is the lodge entrance under water?",
+    "options": [
+     "it is warmer",
+     "it keeps predators out",
+     "it is prettier",
+     "it is bigger"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "防捕食者。"
+    },
+    "level": 0,
+    "id": "reading-beaver-b2"
    }
   ]
  },
@@ -442,6 +510,40 @@
     },
     "id": "rwc-7",
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "What is evaporation?",
+    "options": [
+     "rain falling",
+     "clouds melting",
+     "water turning into water vapour",
+     "water freezing"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third and fourth sentences.",
+     "zh": "蒸发。"
+    },
+    "level": 0,
+    "id": "reading-water-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What happens when drops grow heavy?",
+    "options": [
+     "they fall as rain or snow",
+     "they disappear",
+     "they turn to ice only",
+     "they float up"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Eighth sentence.",
+     "zh": "降水。"
+    },
+    "level": 0,
+    "id": "reading-water-b2"
    }
   ]
  },
@@ -586,6 +688,40 @@
     },
     "id": "rss-7",
     "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "What crops are grown on the Prairies?",
+    "options": [
+     "rice and tea",
+     "wheat and canola",
+     "corn and cotton",
+     "bananas"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "小麦和油菜。"
+    },
+    "level": 0,
+    "id": "reading-seasons-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why do people plug in their cars in winter?",
+    "options": [
+     "to wash them",
+     "to charge phones",
+     "so the engines will start",
+     "to make them louder"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "发动机能启动。"
+    },
+    "level": 0,
+    "id": "reading-seasons-b2"
    }
   ]
  },
@@ -725,6 +861,40 @@
     },
     "id": "rbs-7",
     "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Why did Naismith invent basketball?",
+    "options": [
+     "students needed an indoor game in winter",
+     "he wanted money",
+     "he lost a bet",
+     "he was bored"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "冬季室内运动。"
+    },
+    "level": 0,
+    "id": "reading-inventor-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did he use as goals?",
+    "options": [
+     "boxes",
+     "peach baskets",
+     "hoops",
+     "nets"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "桃篮。"
+    },
+    "level": 0,
+    "id": "reading-inventor-b2"
    }
   ]
  },
@@ -863,6 +1033,40 @@
     },
     "id": "rph-7",
     "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the writer’s opinion?",
+    "options": [
+     "phones should be used all day",
+     "phones are useless",
+     "phones should stay in backpacks during lessons",
+     "schools should sell phones"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "上课放书包。"
+    },
+    "level": 0,
+    "id": "reading-phones-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What counterargument does the writer answer?",
+    "options": [
+     "phones are heavy",
+     "phones help with research",
+     "phones are expensive",
+     "phones are noisy"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth and sixth sentences.",
+     "zh": "可用来查资料。"
+    },
+    "level": 0,
+    "id": "reading-phones-b2"
    }
   ]
  },
@@ -1049,6 +1253,57 @@
       "zh": "解释细节如何体现变化"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Mr. Okafor plant first?",
+    "options": [
+     "beans",
+     "peppers",
+     "lettuce",
+     "tomatoes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "豆子。"
+    },
+    "level": 0,
+    "id": "reading-garden-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who spoke against the garden at the meeting?",
+    "options": [
+     "the mayor",
+     "one man",
+     "Noor",
+     "a child"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Eleventh sentence.",
+     "zh": "一位男士。"
+    },
+    "level": 0,
+    "id": "reading-garden-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What changed in the neighbourhood by the end?",
+    "options": [
+     "everyone moved away",
+     "the lot was sold",
+     "people who never spoke began trading seeds and advice",
+     "the garden was closed"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifteenth sentence.",
+     "zh": "邻居交流。"
+    },
+    "level": 0,
+    "id": "reading-garden-b3"
    }
   ]
  },
@@ -1236,6 +1491,57 @@
       "zh": "没有整句照抄"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the front edge of an owl’s wing like?",
+    "options": [
+     "tiny stiff points like a comb",
+     "a smooth plate",
+     "a soft fringe",
+     "a hard shell"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "梳齿状。"
+    },
+    "level": 0,
+    "id": "reading-owl-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is one cost of quiet feathers?",
+    "options": [
+     "they are heavy",
+     "they do not shed water well",
+     "they are noisy",
+     "they are bright"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Twelfth sentence.",
+     "zh": "不防水。"
+    },
+    "level": 0,
+    "id": "reading-owl-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is biomimicry?",
+    "options": [
+     "hunting at night",
+     "studying clouds",
+     "copying nature to find ideas",
+     "making feathers"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "模仿自然。"
+    },
+    "level": 0,
+    "id": "reading-owl-b3"
    }
   ]
  },
@@ -1385,6 +1691,40 @@
       "zh": "在纸上画了"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a persuasive technique in posters?",
+    "options": [
+     "a table of data",
+     "a catchy slogan",
+     "a recipe",
+     "a timetable"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Slogans persuade.",
+     "zh": "口号。"
+    },
+    "level": 2,
+    "id": "reading-media-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "A poster’s image helps to…",
+    "options": [
+     "hide the message",
+     "confuse readers",
+     "attract attention",
+     "add noise"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Visuals draw eyes.",
+     "zh": "吸引注意。"
+    },
+    "level": 1,
+    "id": "reading-media-p2"
    }
   ]
  },
@@ -1521,6 +1861,40 @@
       "zh": "用了比喻"
      }
     ]
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the road compared to?",
+    "options": [
+     "a river",
+     "a sleeping cat",
+     "a bird",
+     "a drum"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second line.",
+     "zh": "睡着的猫。"
+    },
+    "level": 0,
+    "id": "reading-poetry-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do the boots “write”?",
+    "options": [
+     "numbers",
+     "music",
+     "letters in the snow",
+     "words on paper"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third line.",
+     "zh": "雪中的字母。"
+    },
+    "level": 0,
+    "id": "reading-poetry-b2"
    }
   ],
   "resources": [

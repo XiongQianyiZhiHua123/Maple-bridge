@@ -1,0 +1,817 @@
+[
+ {
+  "id": "g3-reading-story",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Story: The Lost Puppy",
+   "zh": "故事：走失的小狗"
+  },
+  "passage": {
+   "title": "The Lost Puppy",
+   "sentences": [
+    "On Monday, a small brown puppy sat alone near the school gate.",
+    "Mina saw that it was shivering in the cold.",
+    "She asked her teacher, “Can we help?”",
+    "The teacher called the animal shelter, and the class waited with the puppy.",
+    "A kind woman arrived and said the puppy’s name was Biscuit.",
+    "She had been looking for him all morning.",
+    "Biscuit wagged his tail and licked Mina’s hand.",
+    "Mina smiled all the way home."
+   ],
+   "summary": {
+    "zh": "Mina 在校门口发现发抖的小狗，老师联系收容所，主人来接走小狗 Biscuit，Mina 很开心。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Where did Mina see the puppy?",
+    "options": [
+     "near the school gate",
+     "in a store",
+     "at the park",
+     "on a bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the first sentence.",
+     "zh": "校门口。"
+    },
+    "level": 1,
+    "id": "g3rk-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why was the puppy shivering?",
+    "options": [
+     "it was happy",
+     "it was cold",
+     "it was hungry for pizza",
+     "it was sleepy"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "天冷。"
+    },
+    "level": 1,
+    "id": "g3rk-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Mina asks for help.",
+    "explain": {
+     "en": "She asks her teacher.",
+     "zh": "请求老师帮忙。"
+    },
+    "level": 2,
+    "answer": 2,
+    "id": "g3rk-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who came for the puppy?",
+    "options": [
+     "the principal",
+     "a bus driver",
+     "its owner",
+     "a firefighter"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A kind woman who knew his name.",
+     "zh": "主人。"
+    },
+    "level": 1,
+    "id": "g3rk-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Mina feel at the end?",
+    "options": [
+     "happy",
+     "angry",
+     "bored",
+     "scared"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She smiled all the way home.",
+     "zh": "开心。"
+    },
+    "level": 1,
+    "id": "g3rk-5"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "Mina sees the puppy.",
+     "The teacher calls the shelter.",
+     "The owner arrives.",
+     "Mina smiles all the way home."
+    ],
+    "explain": {
+     "en": "Follow the story.",
+     "zh": "按情节排序。"
+    },
+    "level": 2,
+    "id": "g3rk-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the shelter?",
+    "options": [
+     "a school",
+     "a place that cares for animals",
+     "a store",
+     "a bus"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "收容所。"
+    },
+    "level": 1,
+    "id": "g3-reading-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word best describes the teacher?",
+    "options": [
+     "rude",
+     "lazy",
+     "helpful",
+     "sleepy"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "She calls the shelter.",
+     "zh": "乐于助人。"
+    },
+    "level": 1,
+    "id": "g3-reading-story-p2"
+   }
+  ]
+ },
+ {
+  "id": "g3-reading-nonfiction",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Information: Bees",
+   "zh": "说明文：蜜蜂"
+  },
+  "passage": {
+   "title": "Bees",
+   "sentences": [
+    "Bees are small insects with four wings and six legs.",
+    "They live together in a home called a hive.",
+    "Worker bees fly from flower to flower to collect nectar.",
+    "They carry the nectar back to the hive and turn it into honey.",
+    "While bees visit flowers, they also help plants make seeds.",
+    "Without bees, we would have fewer fruits and vegetables.",
+    "That is why bees are important to people."
+   ],
+   "summary": {
+    "zh": "蜜蜂是有六条腿四个翅膀的昆虫，住在蜂巢，采花蜜酿成蜂蜜，还帮植物结种子，对人类很重要。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How many legs does a bee have?",
+    "options": [
+     "six",
+     "four",
+     "eight",
+     "two"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "六条腿。"
+    },
+    "level": 1,
+    "id": "g3rn-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a bee’s home called?",
+    "options": [
+     "a nest",
+     "a hive",
+     "a den",
+     "a barn"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "蜂巢。"
+    },
+    "level": 1,
+    "id": "g3rn-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells how honey is made.",
+    "explain": {
+     "en": "Nectar is turned into honey.",
+     "zh": "酿蜜。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g3rn-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "How do bees help plants?",
+    "options": [
+     "they eat the roots",
+     "they dig holes",
+     "they help plants make seeds",
+     "they give water"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "帮助结种子。"
+    },
+    "level": 1,
+    "id": "g3rn-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the main idea?",
+    "options": [
+     "Bees are important to people.",
+     "Bees are loud.",
+     "Honey is sticky.",
+     "Flowers are red."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "蜜蜂很重要。"
+    },
+    "level": 1,
+    "id": "g3rn-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a fact?",
+    "options": [
+     "Bees are the cutest.",
+     "Bees live in a hive.",
+     "Honey is the best food.",
+     "Everyone loves bees."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Facts can be checked.",
+     "zh": "事实可查。"
+    },
+    "level": 1,
+    "id": "g3rn-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do bees collect nectar?",
+    "options": [
+     "from rocks",
+     "from flowers",
+     "from snow",
+     "from rivers"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "花。"
+    },
+    "level": 1,
+    "id": "g3-reading-nonfiction-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many wings does a bee have?",
+    "options": [
+     "two",
+     "six",
+     "four",
+     "eight"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "四个翅膀。"
+    },
+    "level": 1,
+    "id": "g3-reading-nonfiction-p2"
+   }
+  ]
+ },
+ {
+  "id": "g3-reading-poem",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Poem: Rain Song",
+   "zh": "诗歌：雨之歌"
+  },
+  "passage": {
+   "title": "Rain Song",
+   "sentences": [
+    "Pitter, patter, drip and drop,",
+    "rain is falling, will not stop.",
+    "Puddles shine like silver plates,",
+    "splash! My boots make little waves.",
+    "Clouds are grey and winds are loud,",
+    "but I am dancing, light and proud."
+   ],
+   "summary": {
+    "zh": "原创小诗：雨点滴答，水坑像银盘，靴子溅水，我在雨中跳舞。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the poem about?",
+    "options": [
+     "rainy weather",
+     "a birthday",
+     "a school bus",
+     "a snowman"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rain is everywhere in it.",
+     "zh": "下雨。"
+    },
+    "level": 1,
+    "id": "g3rp-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Puddles are compared to…",
+    "options": [
+     "gold coins",
+     "silver plates",
+     "green leaves",
+     "red apples"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third line.",
+     "zh": "银盘。"
+    },
+    "level": 1,
+    "id": "g3rp-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which words are sound words?",
+    "options": [
+     "silver, plates",
+     "clouds, grey",
+     "pitter, patter, splash",
+     "dancing, proud"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "They imitate sounds.",
+     "zh": "拟声词。"
+    },
+    "level": 1,
+    "id": "g3rp-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line that says the winds are loud.",
+    "explain": {
+     "en": "Fifth line.",
+     "zh": "风大。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g3rp-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How does the speaker feel?",
+    "options": [
+     "happy and proud",
+     "afraid",
+     "angry",
+     "lonely"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Dancing, light and proud.",
+     "zh": "开心骄傲。"
+    },
+    "level": 1,
+    "id": "g3rp-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which two words rhyme?",
+    "options": [
+     "rain and pour",
+     "drop and stop",
+     "clouds and grey",
+     "dance and rain"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Same ending sound.",
+     "zh": "押韵。"
+    },
+    "level": 1,
+    "id": "g3rp-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What are the boots doing?",
+    "options": [
+     "sleeping",
+     "making little waves",
+     "flying",
+     "singing"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth line.",
+     "zh": "溅水。"
+    },
+    "level": 1,
+    "id": "g3-reading-poem-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the speaker do in the rain?",
+    "options": [
+     "sleeps",
+     "runs from it",
+     "dances",
+     "cries"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last line.",
+     "zh": "跳舞。"
+    },
+    "level": 1,
+    "id": "g3-reading-poem-p2"
+   }
+  ]
+ },
+ {
+  "id": "g3-reading-script",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Script: At the Store",
+   "zh": "剧本：在商店"
+  },
+  "passage": {
+   "title": "At the Store",
+   "sentences": [
+    "CLERK: Good morning! How can I help you?",
+    "TARA: I would like two apples, please.",
+    "CLERK: Here you go. That will be two dollars.",
+    "TARA: (counting coins) One, two. Here is the money.",
+    "CLERK: Thank you. Have a nice day!",
+    "TARA: You too! Goodbye."
+   ],
+   "summary": {
+    "zh": "Tara 在商店买两个苹果，付了两元，礼貌道别。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does Tara buy?",
+    "options": [
+     "two apples",
+     "two oranges",
+     "a book",
+     "a coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She asks for apples.",
+     "zh": "苹果。"
+    },
+    "level": 1,
+    "id": "g3rs-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How much do the apples cost?",
+    "options": [
+     "one dollar",
+     "two dollars",
+     "five dollars",
+     "ten dollars"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The clerk says two dollars.",
+     "zh": "两元。"
+    },
+    "level": 1,
+    "id": "g3rs-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line where Tara pays.",
+    "explain": {
+     "en": "She counts coins.",
+     "zh": "付钱。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g3rs-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do the words in brackets tell the actor?",
+    "options": [
+     "the title",
+     "the price",
+     "what to do",
+     "the weather"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Stage directions.",
+     "zh": "舞台提示。"
+    },
+    "level": 1,
+    "id": "g3rs-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which polite words does Tara use?",
+    "options": [
+     "no and go",
+     "please and goodbye",
+     "stop and wait",
+     "hey and bye"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Polite language.",
+     "zh": "礼貌用语。"
+    },
+    "level": 1,
+    "id": "g3rs-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who says “Have a nice day!”?",
+    "options": [
+     "the clerk",
+     "Tara",
+     "the teacher",
+     "a customer"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "CLERK line.",
+     "zh": "店员。"
+    },
+    "level": 1,
+    "id": "g3rs-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many characters speak?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Clerk and Tara.",
+     "zh": "两个角色。"
+    },
+    "level": 1,
+    "id": "g3-reading-script-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does Tara say at the end?",
+    "options": [
+     "Give me more.",
+     "I do not like it.",
+     "You too! Goodbye.",
+     "Where is the door?"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last line.",
+     "zh": "结束语。"
+    },
+    "level": 1,
+    "id": "g3-reading-script-p2"
+   }
+  ]
+ },
+ {
+  "id": "g3-reading-sign",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Notice: Library Rules",
+   "zh": "通知：图书馆规则"
+  },
+  "passage": {
+   "title": "Library Rules",
+   "sentences": [
+    "WELCOME TO OUR LIBRARY!",
+    "Use quiet voices.",
+    "Walk, do not run.",
+    "Return books in two weeks.",
+    "Ask a helper if you need a book."
+   ],
+   "summary": {
+    "zh": "图书馆规则：小声说话、慢走、两周还书、需要书问管理员。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How should you speak in the library?",
+    "options": [
+     "with a quiet voice",
+     "loudly",
+     "by shouting",
+     "never"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Rule 1.",
+     "zh": "小声。"
+    },
+    "level": 1,
+    "id": "g3ra-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How long can you keep a book?",
+    "options": [
+     "two days",
+     "two weeks",
+     "two months",
+     "one hour"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Rule 3.",
+     "zh": "两周。"
+    },
+    "level": 1,
+    "id": "g3ra-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who can help you find a book?",
+    "options": [
+     "a stranger",
+     "nobody",
+     "a helper",
+     "a bus driver"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last line.",
+     "zh": "管理员。"
+    },
+    "level": 1,
+    "id": "g3ra-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line that says not to run.",
+    "explain": {
+     "en": "Walk, do not run.",
+     "zh": "不要跑。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g3ra-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the purpose of this notice?",
+    "options": [
+     "to tell people the rules",
+     "to sell books",
+     "to tell a story",
+     "to give a joke"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It lists rules.",
+     "zh": "告知规则。"
+    },
+    "level": 1,
+    "id": "g3ra-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you do?",
+    "options": [
+     "run",
+     "walk",
+     "jump",
+     "race"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Rule 2.",
+     "zh": "走路。"
+    },
+    "level": 1,
+    "id": "g3ra-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many rules are listed?",
+    "options": [
+     "1",
+     "4",
+     "2",
+     "8"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Count them.",
+     "zh": "四条。"
+    },
+    "level": 1,
+    "id": "g3-reading-sign-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the sign tell you to do instead of running?",
+    "options": [
+     "walk",
+     "jump",
+     "shout",
+     "sleep"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "“Walk, do not run.”",
+     "zh": "走路，不要跑。"
+    },
+    "level": 1,
+    "id": "g3-reading-sign-p2"
+   }
+  ]
+ },
+ {
+  "id": "g3-reading-fluency",
+  "grade": 3,
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud",
+   "zh": "朗读练习"
+  },
+  "items": [
+   {
+    "id": "g3fl-1",
+    "type": "fluency",
+    "level": 1,
+    "prompt": "Read this aloud clearly.",
+    "text": "Sam has a red kite. It is a windy day. The kite goes up, up, up. Sam laughs and runs across the field."
+   },
+   {
+    "id": "g3fl-2",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly.",
+    "text": "The sun rose over the farm. The rooster crowed and the cows walked to the barn. Grandma collected eggs while the dog barked at the gate. It was going to be a busy morning."
+   },
+   {
+    "id": "g3fl-3",
+    "type": "fluency",
+    "level": 3,
+    "prompt": "Read this aloud with expression.",
+    "text": "“Look out!” shouted Jo as the ball rolled down the hill. Everyone ran after it. At last it stopped by a tree, and the children cheered."
+   },
+   {
+    "id": "g3-reading-fluency-p1",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly.",
+    "text": "The bus stopped at the corner. Kids climbed on one by one. The driver said good morning to each of them. Soon the bus was full, and off it rolled to school."
+   }
+  ]
+ }
+]

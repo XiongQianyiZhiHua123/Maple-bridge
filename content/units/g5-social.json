@@ -133,6 +133,55 @@
     "level": 2
    },
    {
+    "id": "g5ih-9",
+    "type": "choice",
+    "prompt": "Which group is NOT one of the three named in the Constitution?",
+    "options": [
+     "Inuit",
+     "Acadians",
+     "Métis",
+     "First Nations"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Acadians.",
+     "zh": "宪法承认第一民族、因纽特、梅蒂。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ih-10",
+    "type": "choice",
+    "prompt": "How long have Indigenous peoples lived on this land?",
+    "options": [
+     "only a few years",
+     "since 1867",
+     "for thousands of years"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: for thousands of years.",
+     "zh": "数千年。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ih-11",
+    "type": "choice",
+    "prompt": "Which statement is true about Indigenous peoples in Canada?",
+    "options": [
+     "There are many nations with different languages",
+     "They all speak one language",
+     "They share one culture"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: There are many nations with different languages.",
+     "zh": "有许多族群和语言。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5ih-4",
     "type": "write",
     "prompt": "Find the name of an Indigenous nation or community connected to where you live, from a trusted source. What did you learn?",
@@ -311,6 +360,55 @@
     "level": 2
    },
    {
+    "id": "g5mc-9",
+    "type": "choice",
+    "prompt": "Why did later newcomers come to Canada?",
+    "options": [
+     "only to visit",
+     "to farm, work, study or find safety",
+     "only to fish"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: to farm, work, study or find safety.",
+     "zh": "为了务农、工作、学习或寻求安全。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5mc-10",
+    "type": "choice",
+    "prompt": "In what year did the Multiculturalism Act become law?",
+    "options": [
+     "1971",
+     "1988",
+     "1867",
+     "1905"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: 1988.",
+     "zh": "1988 年立法。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5mc-11",
+    "type": "choice",
+    "prompt": "Who arrived centuries ago and joined lands where Indigenous peoples already lived?",
+    "options": [
+     "French and British people",
+     "only Americans",
+     "no one"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: French and British people.",
+     "zh": "法国人和英国人。"
+    },
+    "level": 1
+   },
+   {
     "id": "g5mc-4",
     "type": "write",
     "prompt": "What is one tradition your family brought or keeps? How could you share it?",
@@ -483,6 +581,54 @@
     "level": 2
    },
    {
+    "id": "g5rg-9",
+    "type": "choice",
+    "prompt": "Which region is a mountain region?",
+    "options": [
+     "the Interior Plains",
+     "the Western Cordillera",
+     "the Canadian Shield"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the Western Cordillera.",
+     "zh": "西部科迪勒拉是山区。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-10",
+    "type": "choice",
+    "prompt": "A political map shows…",
+    "options": [
+     "only mountains",
+     "only rivers",
+     "borders and capitals"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: borders and capitals.",
+     "zh": "政治地图显示边界和首府。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5rg-11",
+    "type": "choice",
+    "prompt": "The Canadian Shield has…",
+    "options": [
+     "very old rock, many lakes and forests",
+     "only farmland",
+     "only desert"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: very old rock, many lakes and forests.",
+     "zh": "古老岩石、湖泊和森林。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5rg-5",
     "type": "write",
     "prompt": "Which region do you live in? Describe two things about the land.",
@@ -648,6 +794,54 @@
     "level": 3
    },
    {
+    "id": "g5ev-9",
+    "type": "choice",
+    "prompt": "Near the oceans, some communities depend on…",
+    "options": [
+     "wheat farming",
+     "fishing",
+     "mining potash"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: fishing.",
+     "zh": "沿海社区靠捕鱼。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-10",
+    "type": "choice",
+    "prompt": "In the North, what affects travel and housing?",
+    "options": [
+     "hot summers",
+     "heavy traffic",
+     "long cold winters"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: long cold winters.",
+     "zh": "北方的长冬。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ev-11",
+    "type": "choice",
+    "prompt": "The environment affects what people…",
+    "options": [
+     "wear, build and do for work",
+     "only eat",
+     "only read"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: wear, build and do for work.",
+     "zh": "穿着、建造和工作。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5ev-4",
     "type": "write",
     "prompt": "How does the weather where you live change what you do?",
@@ -808,6 +1002,55 @@
      "zh": "最早来捕鱼。"
     },
     "level": 1
+   },
+   {
+    "id": "g5eu-9",
+    "type": "choice",
+    "prompt": "Who founded a settlement at Quebec in 1608?",
+    "options": [
+     "Louis Riel",
+     "Samuel de Champlain",
+     "the Governor General",
+     "a Hudson’s Bay trader"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: Samuel de Champlain.",
+     "zh": "尚普兰。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5eu-10",
+    "type": "choice",
+    "prompt": "Europeans later came to trade for…",
+    "options": [
+     "oil",
+     "computers",
+     "furs"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: furs.",
+     "zh": "皮毛。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5eu-11",
+    "type": "choice",
+    "prompt": "Contact also brought…",
+    "options": [
+     "diseases and loss of land",
+     "free schools",
+     "new maps only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: diseases and loss of land.",
+     "zh": "疾病和失去土地。"
+    },
+    "level": 2
    },
    {
     "id": "g5eu-5",
@@ -980,6 +1223,54 @@
     "level": 3
    },
    {
+    "id": "g5ep-9",
+    "type": "choice",
+    "prompt": "Confederation in 1867 formed…",
+    "options": [
+     "the Charter",
+     "the Dominion of Canada",
+     "Nunavut"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: the Dominion of Canada.",
+     "zh": "加拿大自治领。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ep-10",
+    "type": "choice",
+    "prompt": "Which became provinces in 1905?",
+    "options": [
+     "Manitoba and British Columbia",
+     "Prince Edward Island and Newfoundland",
+     "Saskatchewan and Alberta"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: Saskatchewan and Alberta.",
+     "zh": "萨斯喀彻温和艾伯塔。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ep-11",
+    "type": "choice",
+    "prompt": "What was brought home in 1982?",
+    "options": [
+     "Canada’s Constitution",
+     "the railway",
+     "the first Parliament building"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: Canada’s Constitution.",
+     "zh": "宪法。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5ep-5",
     "type": "write",
     "prompt": "Make a short timeline of three events and explain why one matters.",
@@ -1147,6 +1438,54 @@
     "level": 2
    },
    {
+    "id": "g5gv2-9",
+    "type": "choice",
+    "prompt": "Municipalities look after…",
+    "options": [
+     "national defence",
+     "parks and garbage collection",
+     "provincial hospitals"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: parks and garbage collection.",
+     "zh": "公园和垃圾收集。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5gv2-10",
+    "type": "choice",
+    "prompt": "Provinces are responsible for…",
+    "options": [
+     "national defence",
+     "garbage pickup",
+     "education and health care"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: education and health care.",
+     "zh": "教育和医疗。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5gv2-11",
+    "type": "choice",
+    "prompt": "Many First Nations have…",
+    "options": [
+     "a chief and council",
+     "a Prime Minister",
+     "a mayor only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: a chief and council.",
+     "zh": "酋长和委员会。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5gv2-5",
     "type": "write",
     "prompt": "Which level of government would you contact about a broken park swing? Explain.",
@@ -1308,6 +1647,54 @@
      "zh": "书面和口头理解不总一致。"
     },
     "level": 2
+   },
+   {
+    "id": "g5tt-9",
+    "type": "choice",
+    "prompt": "The Numbered Treaties were made between…",
+    "options": [
+     "1608 and 1670",
+     "1871 and 1921",
+     "1982 and 1999"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: 1871 and 1921.",
+     "zh": "1871 至 1921。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5tt-10",
+    "type": "choice",
+    "prompt": "Much of Saskatchewan is covered by…",
+    "options": [
+     "Treaty 1 only",
+     "no treaties",
+     "Treaty 4 and Treaty 6"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: Treaty 4 and Treaty 6.",
+     "zh": "第 4 和第 6 号条约。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5tt-11",
+    "type": "choice",
+    "prompt": "Treaties are…",
+    "options": [
+     "relationships with responsibilities that continue",
+     "just old papers",
+     "finished long ago"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: relationships with responsibilities that continue.",
+     "zh": "条约关系今天仍在。"
+    },
+    "level": 3
    },
    {
     "id": "g5tt-5",
@@ -1481,6 +1868,54 @@
     "level": 3
    },
    {
+    "id": "g5sn-9",
+    "type": "choice",
+    "prompt": "Which is a renewable resource?",
+    "options": [
+     "oil",
+     "trees",
+     "potash"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: trees.",
+     "zh": "树木可再生。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sn-10",
+    "type": "choice",
+    "prompt": "Which is an example of sustainable action?",
+    "options": [
+     "wasting water",
+     "leaving lights on",
+     "saving water"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: saving water.",
+     "zh": "节约用水。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5sn-11",
+    "type": "choice",
+    "prompt": "Potash deposits cannot be…",
+    "options": [
+     "replaced quickly",
+     "seen",
+     "owned"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: replaced quickly.",
+     "zh": "钾盐不能很快补充。"
+    },
+    "level": 2
+   },
+   {
     "id": "g5sn-4",
     "type": "write",
     "prompt": "Name one resource used where you live and one way to use it more wisely.",
@@ -1643,6 +2078,54 @@
     "explain": {
      "en": "The passage points to: someone who repairs robots.",
      "zh": "新技术带来新工作。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g5ec-9",
+    "type": "choice",
+    "prompt": "Services are…",
+    "options": [
+     "things you can touch",
+     "work done for others",
+     "maps"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is: work done for others.",
+     "zh": "为别人做的工作。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ec-10",
+    "type": "choice",
+    "prompt": "Goods are…",
+    "options": [
+     "work done for others",
+     "ideas",
+     "things you can touch"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is: things you can touch.",
+     "zh": "可触摸的东西。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g5ec-11",
+    "type": "choice",
+    "prompt": "A hypothesis about the future is…",
+    "options": [
+     "an idea based on evidence that can be checked",
+     "a fact that never changes",
+     "a wild guess"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is: an idea based on evidence that can be checked.",
+     "zh": "基于证据、可检验的想法。"
     },
     "level": 2
    },

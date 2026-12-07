@@ -1,0 +1,815 @@
+[
+ {
+  "id": "g4-reading-story",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Story: The Snow Fort",
+   "zh": "故事：雪堡"
+  },
+  "passage": {
+   "title": "The Snow Fort",
+   "sentences": [
+    "On Saturday morning, a thick blanket of snow covered the yard.",
+    "Noor and her little brother Amir decided to build a snow fort.",
+    "They rolled snowballs until their mitts were soaked.",
+    "Amir tried to lift a big block onto the wall, but it cracked and fell.",
+    "He frowned and kicked the snow.",
+    "Noor knelt beside him and said, “Let’s make smaller blocks and stack them together.”",
+    "Soon the wall stood tall and straight.",
+    "When their neighbour looked over the fence, Amir proudly called out, “We built it ourselves!”"
+   ],
+   "summary": {
+    "zh": "Noor 和弟弟 Amir 堆雪堡，大块雪砖碎了，姐姐建议做小块叠起来，最后成功了。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What problem do the children have?",
+    "options": [
+     "A big block of snow breaks.",
+     "They have no snow.",
+     "They cannot find mitts.",
+     "Their neighbour is angry."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the sentence where the block cracks.",
+     "zh": "大雪块裂开了。"
+    },
+    "level": 1,
+    "id": "g4rk-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How does Amir feel after the block falls?",
+    "options": [
+     "excited",
+     "frustrated",
+     "sleepy",
+     "calm"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "He frowns and kicks the snow.",
+     "zh": "皱眉踢雪说明沮丧。"
+    },
+    "level": 2,
+    "id": "g4rk-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that shows Noor has a good idea.",
+    "explain": {
+     "en": "She suggests smaller blocks.",
+     "zh": "她提议做小块。"
+    },
+    "level": 2,
+    "answer": 5,
+    "id": "g4rk-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the main message of the story?",
+    "options": [
+     "Snow is dangerous.",
+     "Little brothers should stay inside.",
+     "Working together and trying a new way can solve a problem.",
+     "Never build with snow."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "They succeed after changing their plan together.",
+     "zh": "换办法合作成功。"
+    },
+    "level": 3,
+    "id": "g4rk-4"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the events in order.",
+    "tokens": [
+     "The children roll snowballs.",
+     "A big block cracks.",
+     "Noor suggests smaller blocks.",
+     "The wall stands tall."
+    ],
+    "explain": {
+     "en": "Follow the story.",
+     "zh": "按情节排序。"
+    },
+    "level": 2,
+    "id": "g4rk-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Noor and Amir make blocks from?",
+    "options": [
+     "snow",
+     "paper",
+     "wood",
+     "sand"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They built a snow fort.",
+     "zh": "用雪做的。"
+    },
+    "level": 1,
+    "id": "g4rk-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Amir feel at the end?",
+    "options": [
+     "bored",
+     "afraid",
+     "proud",
+     "angry"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "He proudly called out.",
+     "zh": "自豪。"
+    },
+    "level": 2,
+    "id": "g4rk-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does “stack” mean in the story?",
+    "options": [
+     "throw away",
+     "put on top of each other",
+     "eat",
+     "break"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Noor suggests stacking.",
+     "zh": "堆叠。"
+    },
+    "level": 2,
+    "id": "g4-reading-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the setting?",
+    "options": [
+     "a beach",
+     "a classroom",
+     "a snowy yard",
+     "a bus"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Snow covers the yard.",
+     "zh": "雪地院子。"
+    },
+    "level": 1,
+    "id": "g4-reading-story-p2"
+   }
+  ]
+ },
+ {
+  "id": "g4-reading-nonfiction",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Information: Prairie Wheat",
+   "zh": "说明文：草原小麦"
+  },
+  "passage": {
+   "title": "Prairie Wheat",
+   "sentences": [
+    "Wheat is one of the most important crops grown in Saskatchewan.",
+    "Farmers plant the seeds in the spring when the soil has thawed.",
+    "During the summer, the green plants grow tall and slowly turn golden.",
+    "In late summer or fall, farmers use large machines called combines to harvest the wheat.",
+    "The grain is taken to elevators, where it is stored before being sold.",
+    "Much of it is ground into flour, which bakers use to make bread, noodles and pasta.",
+    "Saskatchewan wheat is shipped to many countries around the world."
+   ],
+   "summary": {
+    "zh": "萨斯喀彻温的小麦：春天播种，夏天生长，秋天用联合收割机收割，存入粮仓，磨成面粉并出口。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Wheat is an important crop grown in Saskatchewan.",
+     "Bread is easy to bake.",
+     "Combines are very loud.",
+     "Summer is the best season."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The first sentence states the main idea.",
+     "zh": "第一句是主旨。"
+    },
+    "level": 1,
+    "id": "g4rn-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "When do farmers plant wheat seeds?",
+    "options": [
+     "in the fall",
+     "in the spring",
+     "in the winter",
+     "at night only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Seeds go in once the soil has thawed.",
+     "zh": "土壤解冻后的春天。"
+    },
+    "level": 2,
+    "id": "g4rn-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what machines are used at harvest.",
+    "explain": {
+     "en": "Combines are mentioned there.",
+     "zh": "联合收割机。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g4rn-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does “harvest” mean here?",
+    "options": [
+     "to gather the crop",
+     "to plant seeds",
+     "to bake bread",
+     "to sell flour"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Farmers use combines when the wheat is ready.",
+     "zh": "收割。"
+    },
+    "level": 2,
+    "id": "g4rn-4"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the steps in order.",
+    "tokens": [
+     "Plant the seeds.",
+     "The plants grow and turn golden.",
+     "Combines harvest the wheat.",
+     "The grain is stored in elevators."
+    ],
+    "explain": {
+     "en": "Follow the text.",
+     "zh": "按过程排序。"
+    },
+    "level": 2,
+    "id": "g4rn-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is an opinion, not a fact?",
+    "options": [
+     "Wheat is grown in Saskatchewan.",
+     "Wheat bread is the tastiest food.",
+     "Grain is stored in elevators.",
+     "Flour is made from wheat."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Tastiest is what someone thinks.",
+     "zh": "“最好吃”是观点。"
+    },
+    "level": 3,
+    "id": "g4rn-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where is the grain stored before it is sold?",
+    "options": [
+     "in schools",
+     "in elevators",
+     "in barns only",
+     "in boats"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "See the fifth sentence.",
+     "zh": "粮仓。"
+    },
+    "level": 1,
+    "id": "g4rn-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which food can be made from flour?",
+    "options": [
+     "bread",
+     "ice",
+     "butter",
+     "milk"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Bakers use flour to make bread.",
+     "zh": "面包。"
+    },
+    "level": 1,
+    "id": "g4rn-8"
+   }
+  ]
+ },
+ {
+  "id": "g4-reading-poem",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Poem: Morning Snow",
+   "zh": "诗歌：清晨的雪"
+  },
+  "passage": {
+   "title": "Morning Snow",
+   "sentences": [
+    "Last night the sky let go of the stars,",
+    "and they came down soft and white.",
+    "Now the fence wears a cap of silver,",
+    "and the street is hushed and bright.",
+    "My boots go crunch, crunch, crunch,",
+    "like cereal in a bowl,",
+    "and my breath makes little clouds",
+    "that drift away, slow and whole."
+   ],
+   "summary": {
+    "zh": "原创小诗：夜里下了雪，栅栏戴上银帽，靴子踩雪咯吱响，呼出的气像小云。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is the poem about?",
+    "options": [
+     "a snowy morning",
+     "a summer picnic",
+     "a school bus",
+     "a birthday party"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Everything in it is about snow.",
+     "zh": "写雪景。"
+    },
+    "level": 1,
+    "id": "g4rp-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "The poet compares snow to…",
+    "options": [
+     "leaves",
+     "stars",
+     "rain",
+     "sand"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The first lines say the stars came down.",
+     "zh": "把雪比作星星。"
+    },
+    "level": 2,
+    "id": "g4rp-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does “crunch, crunch, crunch” help you hear?",
+    "options": [
+     "a dog barking",
+     "a bell ringing",
+     "the sound of boots on snow",
+     "wind blowing"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "It is a sound word.",
+     "zh": "拟声词。"
+    },
+    "level": 1,
+    "id": "g4rp-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line that says the street is quiet.",
+    "explain": {
+     "en": "“Hushed” means quiet.",
+     "zh": "hushed 即安静。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g4rp-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "In the poem, what does the fence wear?",
+    "options": [
+     "a red scarf",
+     "a cap of silver",
+     "a green coat",
+     "a paper hat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The third line.",
+     "zh": "银色的帽子。"
+    },
+    "level": 1,
+    "id": "g4rp-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do the “little clouds” in the poem really are?",
+    "options": [
+     "the poet’s breath",
+     "real clouds",
+     "smoke from a house",
+     "snowflakes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "They come from breathing in the cold.",
+     "zh": "呼出的气。"
+    },
+    "level": 2,
+    "id": "g4rp-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the setting of the poem?",
+    "options": [
+     "a beach",
+     "a snowy morning",
+     "a classroom",
+     "a kitchen"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Snow and boots.",
+     "zh": "雪的早晨。"
+    },
+    "level": 1,
+    "id": "g4-reading-poem-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the speaker’s breath make?",
+    "options": [
+     "music",
+     "rain",
+     "little clouds",
+     "stars"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Seventh line.",
+     "zh": "小云。"
+    },
+    "level": 1,
+    "id": "g4-reading-poem-p2"
+   }
+  ]
+ },
+ {
+  "id": "g4-reading-script",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Script: The Lost Mitten",
+   "zh": "剧本：丢失的手套"
+  },
+  "passage": {
+   "title": "The Lost Mitten",
+   "sentences": [
+    "LEO: (looking under the bench) My red mitten is gone!",
+    "MS. GREY: When did you last have it?",
+    "LEO: At recess. I was building a snowman.",
+    "MS. GREY: Then let’s retrace your steps. (They walk to the snowman.)",
+    "LEO: (laughing) Look! The snowman is wearing it on his stick arm!",
+    "MS. GREY: Problem solved. Next time, tuck your mittens into your sleeves."
+   ],
+   "summary": {
+    "zh": "Leo 丢了红手套，老师让他按路线找，发现被雪人“戴”着了。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who is looking for something?",
+    "options": [
+     "Leo",
+     "Ms. Grey",
+     "the snowman",
+     "a bus driver"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Leo says his mitten is gone.",
+     "zh": "Leo 在找手套。"
+    },
+    "level": 1,
+    "id": "g4rs-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do the words in brackets, like (laughing), tell the actor?",
+    "options": [
+     "the title",
+     "how to move or speak",
+     "the setting only",
+     "a new character"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "They are stage directions.",
+     "zh": "舞台提示。"
+    },
+    "level": 1,
+    "id": "g4rs-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the line where Leo finds the mitten.",
+    "explain": {
+     "en": "He sees it on the snowman.",
+     "zh": "在雪人手上。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g4rs-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What advice does Ms. Grey give?",
+    "options": [
+     "Buy new mittens.",
+     "Stay inside at recess.",
+     "Tuck your mittens into your sleeves.",
+     "Never build snowmen."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Look at her last line.",
+     "zh": "最后一句的建议。"
+    },
+    "level": 2,
+    "id": "g4rs-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where did Leo last have his mitten?",
+    "options": [
+     "at recess",
+     "on the bus",
+     "at home",
+     "in the library"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "He says at recess.",
+     "zh": "课间。"
+    },
+    "level": 1,
+    "id": "g4rs-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What was Leo doing when he lost it?",
+    "options": [
+     "reading a book",
+     "building a snowman",
+     "eating lunch",
+     "playing soccer"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "He was building a snowman.",
+     "zh": "堆雪人。"
+    },
+    "level": 1,
+    "id": "g4rs-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do they walk to?",
+    "options": [
+     "the bus",
+     "the snowman",
+     "the gym",
+     "the library"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth line.",
+     "zh": "雪人。"
+    },
+    "level": 1,
+    "id": "g4-reading-script-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is Ms. Grey’s role?",
+    "options": [
+     "student",
+     "bus driver",
+     "teacher",
+     "neighbour"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "She helps.",
+     "zh": "老师。"
+    },
+    "level": 1,
+    "id": "g4-reading-script-p2"
+   }
+  ]
+ },
+ {
+  "id": "g4-reading-poster",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Poster and graph: Reading Challenge",
+   "zh": "海报与图表：阅读挑战"
+  },
+  "passage": {
+   "title": "Reading Challenge Poster",
+   "sentences": [
+    "READ-A-THON! Join our school reading challenge from February 1 to February 28.",
+    "Read for 15 minutes every day and colour in one star on your chart.",
+    "Reach 20 stars to earn a free book from the library.",
+    "Bring your chart to Mr. Dube’s room every Friday.",
+    "Everyone who finishes will be invited to a pizza lunch on March 3."
+   ],
+   "summary": {
+    "zh": "学校阅读挑战海报：2月每天读15分钟，涂一颗星，满20颗换一本书，每周五交表。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How long should students read each day?",
+    "options": [
+     "15 minutes",
+     "5 minutes",
+     "an hour",
+     "20 minutes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It says 15 minutes every day.",
+     "zh": "每天 15 分钟。"
+    },
+    "level": 1,
+    "id": "g4ra-1"
+   },
+   {
+    "type": "input",
+    "prompt": "How many stars earn a free book? (type the number)",
+    "accept": [
+     "20"
+    ],
+    "explain": {
+     "en": "See the third sentence.",
+     "zh": "20 颗星。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g4ra-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the purpose of this poster?",
+    "options": [
+     "to sell pizza",
+     "to explain how wheat grows",
+     "to get students to join a reading challenge",
+     "to announce a holiday"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "It invites students to read daily.",
+     "zh": "邀请参加阅读挑战。"
+    },
+    "level": 1,
+    "id": "g4ra-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "When should students bring their chart to Mr. Dube?",
+    "options": [
+     "every Monday",
+     "every Friday",
+     "only in March",
+     "on February 1"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Look at the fourth sentence.",
+     "zh": "每周五。"
+    },
+    "level": 2,
+    "id": "g4ra-4"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells about the reward party.",
+    "explain": {
+     "en": "The pizza lunch is on March 3.",
+     "zh": "披萨午餐。"
+    },
+    "level": 3,
+    "answer": 4,
+    "id": "g4ra-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "When does the challenge end?",
+    "options": [
+     "March 3",
+     "February 1",
+     "February 28",
+     "March 1"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "It runs February 1 to 28.",
+     "zh": "2月28日结束。"
+    },
+    "level": 1,
+    "id": "g4ra-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do students colour in on their chart?",
+    "options": [
+     "a star",
+     "a heart",
+     "a circle",
+     "a book"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "One star each day.",
+     "zh": "一颗星。"
+    },
+    "level": 1,
+    "id": "g4ra-7"
+   }
+  ]
+ },
+ {
+  "id": "g4-reading-fluency",
+  "grade": 4,
+  "subject": "reading",
+  "title": {
+   "en": "Read aloud",
+   "zh": "朗读练习"
+  },
+  "items": [
+   {
+    "id": "g4fl-1",
+    "type": "fluency",
+    "level": 1,
+    "prompt": "Read this aloud clearly.",
+    "text": "Mia woke up early on Saturday. The sun was shining on the fresh snow. She put on her boots and ran to the door. Her dog, Max, wagged his tail and followed her outside. Together they made a trail across the yard."
+   },
+   {
+    "id": "g4fl-2",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this information text aloud.",
+    "text": "Saskatchewan is known for its wide open skies. In the summer, golden fields of wheat and yellow canola stretch toward the horizon. In the winter, the snow can be deep and the days are short. People here know how to dress warmly and help their neighbours."
+   },
+   {
+    "id": "g4fl-3",
+    "type": "fluency",
+    "level": 3,
+    "prompt": "Read this aloud with expression.",
+    "text": "“Wait for me!” shouted Zara as the bus pulled away. She waved both arms and ran as fast as she could. The driver saw her in the mirror and stopped. Out of breath, Zara climbed aboard and whispered, “Thank you.”"
+   },
+   {
+    "id": "g4-reading-fluency-p1",
+    "type": "fluency",
+    "level": 2,
+    "prompt": "Read this aloud clearly.",
+    "text": "A small robin landed on the fence and looked around. It tilted its head, listening for worms under the soil. Then it hopped across the grass and pulled one out. The robin flew away with its breakfast."
+   }
+  ]
+ }
+]

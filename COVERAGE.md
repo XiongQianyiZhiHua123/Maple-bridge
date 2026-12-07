@@ -118,6 +118,42 @@
 社会课各省差异大，未做合并；阿省、魁省、大西洋各省未逐条核对。
 来源：https://www.ontario.ca/page/new-math-curriculum-grades-1-8 、https://curriculum.gov.bc.ca/curriculum/mathematics/6 、https://curriculum.gov.bc.ca/curriculum/search?page=784
 
+## Grade 4（萨省，第一批：数学和社会）
+
+来源：萨省课程 Math 4（curriculum.gov.sk.ca，id=148）、Social Studies 4（id=167）。语文、听力、口语、词汇尚未做。
+数学共 15 条：有练习 10，部分 5。社会共 12 条：有练习 4，部分 8。我按单元内容自己判断，没有细到指标。
+
+| 代码 | 说明 | 状态 | 单元 | 备注 |
+|---|---|---|---|---|
+| N4.1 | 一万以内的数 | 有练习 | 一万以内的数 |  |
+| N4.2 | 三四位数加减 | 有练习 | 加法与减法 |  |
+| N4.3 | 十以内乘法 | 有练习 | 乘法 |  |
+| N4.4 | 两三位数乘一位数 | 有练习 | 乘法 | 缺数组图 |
+| N4.5 | 一位数除法 | 有练习 | 除法 |  |
+| N4.6 | 分数比较 | 部分 | 分数 | 缺分数图形 |
+| N4.7 | 十分位百分位 | 有练习 | 十分位与百分位 |  |
+| N4.8 | 小数加减 | 有练习 | 十分位与百分位 |  |
+| P4.1 | 规律与表格 | 有练习 | 规律与方程 |  |
+| P4.2 | 一步方程 | 有练习 | 规律与方程 |  |
+| SS4.1 | 时间 | 部分 | 时间 | 缺指针钟面图和日历 |
+| SS4.2 | 面积 | 部分 | 长方形面积 | 缺不规则图形 |
+| SS4.3 | 棱柱 | 部分 | 棱柱与对称 | 缺动手搭建 |
+| SS4.4 | 对称轴 | 部分 | 棱柱与对称 | 缺画对称轴 |
+| SP4.1 | 条形图与象形图 | 有练习 | 条形图与象形图 |  |
+| DR4.1 | 土地与定居 | 有练习 | 土地与人 |  |
+| DR4.2 | 第一民族与梅蒂和土地 | 部分 | 第一民族、梅蒂人与土地 | 每个民族只有简介 |
+| DR4.3 | 条约关系 | 部分 | 条约 | 需学校和原住民资源 |
+| IN4.1 | 第一民族与梅蒂的贡献 | 部分 | 第一民族、梅蒂人与土地 |  |
+| IN4.2 | 文化多元的来源 | 有练习 | 多元文化 |  |
+| IN4.3 | 对全国的影响 | 有练习 | 萨省与加拿大 |  |
+| PA4.1 | 治理与生活质量 | 部分 | 如何治理 | 只有简介 |
+| PA4.2 | 省政府 | 有练习 | 如何治理 |  |
+| PA4.3 | 第一民族治理 | 部分 | 如何治理 | 只有一句 |
+| PA4.4 | 梅蒂治理 | 部分 | 如何治理 | 只有一句 |
+| RW4.1 | 应对自然环境 | 部分 | 适应草原气候 |  |
+| RW4.2 | 农业的重要性 | 部分 | 农场、矿产与资源 |  |
+| RW4.3 | 资源的影响 | 部分 | 农场、矿产与资源 |  |
+
 ## 推荐阅读与观看
 
 每个社会单元和部分语文单元都配了选读内容。我只通过搜索确认过名称和出处，没有逐页看完内容，请大人先过目。推荐内容不计入上面的“有练习”。
@@ -167,3 +203,83 @@
 | G6 权力滥用与受害者 | 书 | I Am Not a Number（Jenny Kay Dupuis and Kathy Kacer） |
 | G6 生活质量与行动 | 网站 | [UNICEF: Convention on the Rights of the Child, children's version](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) |
 | G6 生活质量与行动 | 书 | One Hen（Katie Smith Milway） |
+
+## Grade 4 English Language Arts (Saskatchewan, curriculum id=30)
+
+Source: curriculum.gov.sk.ca (outcome statements summarized). Unit lists are in `content/units/g4-*.json`.
+
+| Outcome | Summary | Coverage in app |
+|---|---|---|
+| CR4.1 | Respond to texts on identity, community, social responsibility, with evidence | Yes: reading units (story, script, poem) with evidence/choice items |
+| CR4.2 | View and respond to graphs, maps, ads, posters | Partial: poster unit; maps/ads in social + math graphs |
+| CR4.3 | Listen, summarize, paraphrase, draw conclusions | Yes: 3 listen-only units |
+| CR4.4 | Read fiction, scripts, poetry, non-fiction | Yes: story, script, poem, information text, read aloud |
+| CC4.1 | Create texts on identity, community | Partial: writing prompts; self-checked |
+| CC4.2 | Clear representations (posters, reports) | Partial: report writing; no drawing tool |
+| CC4.3 | Present and express ideas orally | Yes: speaking units (self-check) |
+| CC4.4 | Writing process: descriptive, narrative, expository | Yes: 3 writing units (self-check) |
+| AR4.1/AR4.2 | Reflect on and set goals for language skills | Partial: progress report only; no goal setting |
+
+Grade 4 totals: 4 word units (40 words), 3 grammar, 6 reading, 3 writing, 3 listening, 2 speaking (21 ELA units), plus 11 math and 8 social. Written work and speaking are self-checked, not auto-graded.
+
+## Grade 3 (Saskatchewan)
+
+Sources: curriculum.gov.sk.ca (Math 3 id=147, Social Studies 3 id=166, ELA 3 id=29; statements summarized). Units: `content/units/g3-*.json`.
+
+### Mathematics 3
+| Outcome | Summary | Coverage |
+|---|---|---|
+| N3.1 | Whole numbers to 1000 | Yes: numbers unit + generators |
+| N3.2 | Add/subtract to 1000 | Yes: add/subtract unit + generators |
+| N3.3 | Multiplication to 5×5 and division | Yes: two units + array figures |
+| N3.4 | Fractions | Yes: fraction-bar figures |
+| P3.1 / P3.2 | Increasing/decreasing patterns; one-step equations with a symbol | Yes: patterns unit + generators |
+| SS3.1 | Time | Partial: clock, elapsed time, calendar |
+| SS3.2 / SS3.3 | Mass (g, kg); length (cm, m), perimeter | Partial: no hands-on measuring |
+| SS3.4 / SS3.5 | 3-D objects; 2-D shapes | Partial: faces/edges/vertices and sides; no sorting activity |
+| SP3.1 | Tally, charts, bar graphs, line plots | Partial: tally table and bar graph; no line plot, no data collection |
+
+### Social Studies 3 (11 units)
+IN3.1 daily life, IN3.2 cultures, IN3.3 interdependence, DR3.1 maps/globes, DR3.2/DR3.3 living on the land, PA3.1 decisions, PA3.2 conflict, PA3.3 children's rights, RW3.1 needs and wants, RW3.2 work and trade, RW3.3 technology: one unit each, using general examples rather than specific named world communities (the curriculum's "communities studied" are chosen by teachers).
+
+### English Language Arts 3
+CR3.1/CR3.4 reading units (story, information, poem, script, notice, read aloud); CR3.2 partial; CR3.3 three listening units; CC3.1-CC3.4 writing (sentences, story, letter) and speaking units, self-checked; AR3.1/AR3.2 partial (progress report only).
+
+Grade 3 totals: 10 math, 11 social, 21 ELA units (4 word units with 40 words).
+
+## Grade 2 and Grade 1 (Saskatchewan)
+
+Sources: curriculum.gov.sk.ca — Math 2 (id=146), Math 1 (id=145), Social Studies 2 (id=165), Social Studies 1 (id=164), ELA 2 (id=28), ELA 1 (id=27). Units: `content/units/g2-*.json`, `g1-*.json`.
+
+| Area | Grade 2 | Grade 1 |
+|---|---|---|
+| Math | 6 units: numbers to 100 (N2.1), add/subtract to 100 (N2.2), patterns and equality (P2.1–2.3), non-standard measuring (SS2.1–2.2), 3-D/2-D shapes (SS2.3–2.5), graphs and pictographs (SP2.1) | 6 units: counting (N1.1–1.3), compare/estimate (N1.4–1.8), add/subtract to 20 (N1.9–1.10), patterns and balance (P1.1–1.4), sizes (SS1.1), shapes (SS1.2–1.4) |
+| Social | 10 units: IN2.1–2.2, DR2.1–2.4, PA2.1–2.3, RW2.1 (RW2.2–2.3 partial) | 6 units: traditions, family, rules/peace, needs/work, maps, using nature (IN1.1–1.3, DR1.3–1.4, PA1.1–1.2, RW1.1–1.2; DR1.1, DR1.2 kinship/Medicine Wheel and DR1.5 not covered) |
+| ELA | 3 word units, 2 grammar, 4 reading, 2 writing, 2 listening, 2 speaking | 3 word units, 2 phonics/grammar, 3 reading, 2 writing, 2 listening, 2 speaking |
+
+Limits: no hands-on measuring or drawing; no picture-supported items for pre-readers (all prompts are in English text with Chinese explanations); writing and speaking are self-checked; Grade 1 social lacks traditional-teachings content that should come from Elders and teachers, not an app.
+
+## 全年级复核（1–6 年级）：与加拿大主要省份对照 + 题库规模
+
+对照来源：安省 2020 数学大纲（含编程、理财）、阿省 2023 K–6 数学大纲（1 年级起学分数、含金钱概念和编程）。
+安省：1 年级认硬币并比较面值，2 年级用不同硬币凑同一金额，3 年级算找零，4 年级支付方式和性价比；编程 1 年级排顺序、2 年级网格移动、3 年级重复运算、4 年级画几何图形。
+https://www.ontario.ca/page/new-math-curriculum-grades-1-8 ；阿省 https://www.ecsd.net/documents/f882dcfd-e5f7-548b-9ced-1fa6627eaa31
+
+已补：1–4 年级「钱币/找零/性价比」和「编程」单元；1–2 年级「分数」；1 年级「等量分组」；1 年级家庭故事、重要地点与时间、亲属；2 年级对自然的不同看法、可持续。
+仍缺：
+- 科学、体育与健康、艺术等科目（各省都必修，本应用只有数学、英语、社会）；
+- 法语（安省等省必修，萨省为选修）；
+- 英语写作和口语只能自评，不能自动判分；
+- 题目与翻译未经教师/母语者审核。
+
+题库规模（每年级：单元数 / 题目数，词汇每词按 3 题计 / 随机生成题数）：
+| 年级 | 单元 | 题目 | 随机生成题 |
+|---|---|---|---|
+| 1 | 33 | 289 | 18 |
+| 2 | 36 | 308 | 26 |
+| 3 | 44 | 396 | 47 |
+| 4 | 42 | 405 | 58 |
+| 5 | 46 | 474 | 58 |
+| 6 | 72 | 1002 | 69 |
+
+每次练习从全部题里抽 12 题，顺序随机，答错的题会再回来；数学有随机生成器，阅读/听力/社会是固定题库（每单元 7 题以上），靠题量和随机抽取避免重复，不是每次新生成。

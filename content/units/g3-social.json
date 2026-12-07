@@ -1,0 +1,1839 @@
+[
+ {
+  "id": "g3-social-daily",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Daily life in communities",
+   "zh": "社区的日常生活"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Daily life in communities",
+   "sentences": [
+    "Every community is a group of people who live and work in the same place.",
+    "Some communities are small villages, and others are big cities.",
+    "In a farming community, many people grow crops or raise animals.",
+    "In a fishing community, boats and the sea are part of daily life.",
+    "In a city, many people ride buses and work in tall buildings.",
+    "Children in every community go to school, play and help their families.",
+    "Daily life is different in each place, but people everywhere share basic needs."
+   ],
+   "summary": {
+    "zh": "社区是在同一地方生活工作的人。有小村庄也有大城市，农村种地养牲畜，渔村靠海，城市坐公交。各地日常不同，但基本需要相同。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a community?",
+    "options": [
+     "a group of people who live and work in the same place",
+     "only a big city",
+     "a type of animal",
+     "a kind of weather"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "See the first sentence.",
+     "zh": "第一句。"
+    },
+    "level": 1,
+    "id": "g3sdaily-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is part of daily life in a fishing community?",
+    "options": [
+     "tall buildings",
+     "boats and the sea",
+     "wheat fields",
+     "snowplows only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "船和海。"
+    },
+    "level": 1,
+    "id": "g3sdaily-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says children go to school and help their families.",
+    "explain": {
+     "en": "Children in every community do these things.",
+     "zh": "孩子上学帮家人。"
+    },
+    "level": 1,
+    "answer": 5,
+    "id": "g3sdaily-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which community might have many buses and tall buildings?",
+    "options": [
+     "a fishing village",
+     "a small farm",
+     "a campsite",
+     "a city"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "城市。"
+    },
+    "level": 2,
+    "id": "g3sdaily-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do people everywhere share?",
+    "options": [
+     "basic needs",
+     "the same weather",
+     "the same jobs",
+     "the same language"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "基本需要。"
+    },
+    "level": 1,
+    "id": "g3sdaily-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a farming activity?",
+    "options": [
+     "catching fish",
+     "growing crops",
+     "riding a subway",
+     "building a skyscraper"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "种庄稼。"
+    },
+    "level": 1,
+    "id": "g3sdaily-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Communities can be…",
+    "options": [
+     "only small",
+     "only large",
+     "small or large",
+     "only in cold places"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "大小不一。"
+    },
+    "level": 2,
+    "id": "g3sdaily-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Describe daily life in a community you know. What do people do each day?",
+    "zh": {
+     "zh": "描述你熟悉的社区里人们每天做什么"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sdaily-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-culture",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Cultures and traditions",
+   "zh": "文化与传统"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Cultures and traditions",
+   "sentences": [
+    "Culture is the way of life that a group of people share.",
+    "It includes language, food, clothing, music, stories and celebrations.",
+    "A tradition is something a family or community does again and again over many years.",
+    "Some families celebrate holidays with special meals and songs.",
+    "Elders often teach children traditional stories so they are not forgotten.",
+    "Canada is home to people from many cultures, and each adds something special.",
+    "Learning about other cultures helps us respect and understand our neighbours."
+   ],
+   "summary": {
+    "zh": "文化是一群人共同的生活方式，包括语言、食物、服饰、音乐、故事和节日。传统是长期重复的做法。了解他人文化让我们彼此尊重。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is culture?",
+    "options": [
+     "the way of life that a group of people share",
+     "a kind of weather",
+     "a school subject only",
+     "a type of money"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "第一句。"
+    },
+    "level": 1,
+    "id": "g3sculture-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which of these is part of culture?",
+    "options": [
+     "the colour of the sky",
+     "food and music",
+     "the size of a river",
+     "the day of the week"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "食物音乐。"
+    },
+    "level": 1,
+    "id": "g3sculture-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a tradition?",
+    "options": [
+     "something you do once",
+     "a kind of animal",
+     "something done again and again over many years",
+     "a broken rule"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "长期重复。"
+    },
+    "level": 2,
+    "id": "g3sculture-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says who teaches children traditional stories.",
+    "explain": {
+     "en": "Elders.",
+     "zh": "长辈。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g3sculture-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why is it good to learn about other cultures?",
+    "options": [
+     "it helps us respect our neighbours",
+     "it makes us the same",
+     "it ends all holidays",
+     "it is a rule"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "相互尊重。"
+    },
+    "level": 1,
+    "id": "g3sculture-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is an example of a tradition?",
+    "options": [
+     "eating breakfast once",
+     "a family sharing a special meal every holiday",
+     "losing a mitten",
+     "finding a coin"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It repeats.",
+     "zh": "重复的做法。"
+    },
+    "level": 2,
+    "id": "g3sculture-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Canada has people from…",
+    "options": [
+     "one culture",
+     "no cultures",
+     "many cultures",
+     "only two cultures"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "多元文化。"
+    },
+    "level": 1,
+    "id": "g3sculture-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Write about a tradition in your family or culture and why it matters to you.",
+    "zh": {
+     "zh": "写家庭或文化中的一个传统及其意义"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sculture-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-interdep",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Communities depend on each other",
+   "zh": "社区相互依赖"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Communities depend on each other",
+   "sentences": [
+    "No community has everything it needs by itself.",
+    "A farming town grows wheat, but it needs tools and fuel from other places.",
+    "A city buys food from farms and sells goods to farmers.",
+    "Trucks, trains and ships carry products from one community to another.",
+    "When communities help each other like this, we say they are interdependent.",
+    "The clothes you wear or the fruit you eat may come from far away.",
+    "Working together makes life better for everyone."
+   ],
+   "summary": {
+    "zh": "没有社区什么都有。农村与城市互相提供产品，靠卡车火车和轮船运送，这叫相互依赖。合作让大家生活更好。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does interdependent mean?",
+    "options": [
+     "depending on each other",
+     "working alone",
+     "moving away",
+     "being the same"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "互相依赖。"
+    },
+    "level": 1,
+    "id": "g3sinterdep-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a farming town need from other places?",
+    "options": [
+     "more wheat",
+     "tools and fuel",
+     "more snow",
+     "more fields"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "工具和燃料。"
+    },
+    "level": 1,
+    "id": "g3sinterdep-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says how products travel between communities.",
+    "explain": {
+     "en": "Trucks, trains and ships.",
+     "zh": "运输方式。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g3sinterdep-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where might your fruit come from?",
+    "options": [
+     "only your yard",
+     "nowhere",
+     "only the sky",
+     "far away"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "可能来自远方。"
+    },
+    "level": 1,
+    "id": "g3sinterdep-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a city buy from farms?",
+    "options": [
+     "food",
+     "wheat tools",
+     "mountains",
+     "rivers"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "食物。"
+    },
+    "level": 1,
+    "id": "g3sinterdep-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shows interdependence?",
+    "options": [
+     "a village making everything itself",
+     "a city buying food from farms",
+     "a person who never trades",
+     "a closed store"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Both sides need each other.",
+     "zh": "互相需要。"
+    },
+    "level": 2,
+    "id": "g3sinterdep-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Working together makes life…",
+    "options": [
+     "worse",
+     "impossible",
+     "better for everyone",
+     "the same"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "更好。"
+    },
+    "level": 1,
+    "id": "g3sinterdep-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Name something you use that came from another community. How might it have travelled to you?",
+    "zh": {
+     "zh": "写一个来自其他社区的物品及它怎么到你手里"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sinterdep-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-earth",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Maps and globes",
+   "zh": "地图与地球仪"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Maps and globes",
+   "sentences": [
+    "A globe is a model of the Earth. It is round, like the real Earth.",
+    "A map is a flat picture that shows places on the Earth.",
+    "There are seven continents, and Canada is part of North America.",
+    "Oceans are large areas of salt water, and there are five of them.",
+    "The equator is an imaginary line around the middle of the Earth.",
+    "The North Pole and the South Pole are at the top and bottom of the Earth.",
+    "A map has a title, a legend and a compass rose to help you read it."
+   ],
+   "summary": {
+    "zh": "地球仪是圆的地球模型，地图是平面图。七大洲，加拿大在北美洲；五大洋；赤道是想象的线；地图有标题、图例和指南针。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a globe?",
+    "options": [
+     "a round model of the Earth",
+     "a flat map",
+     "a kind of ocean",
+     "a compass"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "地球模型。"
+    },
+    "level": 1,
+    "id": "g3searth-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many continents are there?",
+    "options": [
+     "five",
+     "seven",
+     "three",
+     "ten"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "七个。"
+    },
+    "level": 1,
+    "id": "g3searth-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which continent is Canada part of?",
+    "options": [
+     "Africa",
+     "Asia",
+     "North America",
+     "Europe"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "北美洲。"
+    },
+    "level": 2,
+    "id": "g3searth-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what the equator is.",
+    "explain": {
+     "en": "An imaginary line around the middle.",
+     "zh": "赤道。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g3searth-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many oceans are there?",
+    "options": [
+     "five",
+     "two",
+     "seven",
+     "ten"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "五个。"
+    },
+    "level": 1,
+    "id": "g3searth-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a legend (key) on a map do?",
+    "options": [
+     "shows the weather",
+     "explains the symbols",
+     "makes the map round",
+     "names the author"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It helps you read the map.",
+     "zh": "解释符号。"
+    },
+    "level": 1,
+    "id": "g3searth-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which tool shows direction on a map?",
+    "options": [
+     "title",
+     "scale only",
+     "compass rose",
+     "border"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "指南针。"
+    },
+    "level": 2,
+    "id": "g3searth-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Why is a globe different from a map? Write one way they are alike and one way they are different.",
+    "zh": {
+     "zh": "地球仪和地图有何不同、何处相同"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3searth-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-land",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Living on and with the land",
+   "zh": "与土地共同生活"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Living on and with the land",
+   "sentences": [
+    "Where people live changes how they live.",
+    "In cold places, people wear warm clothes and build strong houses.",
+    "In hot, dry places, people look for water and wear light clothes.",
+    "Near rivers and lakes, people may fish, farm and travel by boat.",
+    "Many Indigenous peoples believe the land is a gift to be cared for.",
+    "Many communities try to protect forests, water and animals.",
+    "People all over the world find ways to live with the land they have."
+   ],
+   "summary": {
+    "zh": "居住地影响生活方式：寒冷地区穿暖屋子坚固，干热地区找水，水边可捕鱼种田。许多原住民视土地为礼物，人们保护森林水和动物。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "How do people in cold places stay safe?",
+    "options": [
+     "warm clothes and strong houses",
+     "light clothes",
+     "no houses",
+     "only boats"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "保暖。"
+    },
+    "level": 1,
+    "id": "g3sland-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do people in dry places look for?",
+    "options": [
+     "snow",
+     "water",
+     "boats",
+     "ice skates"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "水。"
+    },
+    "level": 1,
+    "id": "g3sland-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that tells what people may do near rivers and lakes.",
+    "explain": {
+     "en": "Fish, farm and travel by boat.",
+     "zh": "水边活动。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g3sland-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Many Indigenous peoples believe the land is…",
+    "options": [
+     "only to be sold",
+     "worthless",
+     "a toy",
+     "a gift to be cared for"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "需要照顾的礼物。"
+    },
+    "level": 1,
+    "id": "g3sland-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a way to protect the land?",
+    "options": [
+     "protecting forests and water",
+     "littering",
+     "cutting every tree",
+     "wasting water"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "保护森林水。"
+    },
+    "level": 2,
+    "id": "g3sland-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where people live affects…",
+    "options": [
+     "the number of days",
+     "how they live",
+     "the colour of the moon",
+     "nothing at all"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "影响生活方式。"
+    },
+    "level": 1,
+    "id": "g3sland-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which clothes fit a hot, dry place?",
+    "options": [
+     "thick parkas",
+     "snowshoes",
+     "light clothes",
+     "heavy mitts"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "轻便衣服。"
+    },
+    "level": 2,
+    "id": "g3sland-7"
+   },
+   {
+    "type": "write",
+    "prompt": "How does the weather or land where you live change what you wear or do?",
+    "zh": {
+     "zh": "你居住的地方的天气或地形怎样影响穿着和活动"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sland-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-decisions",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "How decisions are made",
+   "zh": "怎样做决定"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "How decisions are made",
+   "sentences": [
+    "Every community needs a way to make decisions.",
+    "In some places, people vote and the choice with the most votes wins.",
+    "In some places, a leader chosen by the people makes important decisions.",
+    "Some communities talk together until everyone agrees, which is called consensus.",
+    "In some communities, Elders give wise advice that people respect.",
+    "A class might vote on a game, or a teacher might decide for safety.",
+    "Fair decisions listen to many voices."
+   ],
+   "summary": {
+    "zh": "社区需要做决定的方法：投票、选出的领导人、协商一致、长者建议。班级可以投票，教师可为安全决定。公平的决定倾听多方声音。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What happens when people vote?",
+    "options": [
+     "the choice with the most votes wins",
+     "the oldest person decides",
+     "nobody decides",
+     "the loudest person wins"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "票多者胜。"
+    },
+    "level": 1,
+    "id": "g3sdecisions-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is consensus?",
+    "options": [
+     "one person decides",
+     "everyone agrees after talking",
+     "a coin flip",
+     "a vote of two people"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "大家同意。"
+    },
+    "level": 1,
+    "id": "g3sdecisions-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about Elders giving advice.",
+    "explain": {
+     "en": "Elders give wise advice.",
+     "zh": "长者建议。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g3sdecisions-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which decision might a teacher make for safety?",
+    "options": [
+     "which game is funny",
+     "what colour to paint",
+     "who sits near a friend",
+     "staying inside when it is very cold"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Safety decisions.",
+     "zh": "安全决定。"
+    },
+    "level": 2,
+    "id": "g3sdecisions-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Fair decisions…",
+    "options": [
+     "listen to many voices",
+     "ignore everyone",
+     "use only one voice",
+     "never change"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "倾听多方。"
+    },
+    "level": 1,
+    "id": "g3sdecisions-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A leader chosen by the people is…",
+    "options": [
+     "inherited",
+     "elected",
+     "random",
+     "hidden"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Chosen by the people.",
+     "zh": "选举产生。"
+    },
+    "level": 2,
+    "id": "g3sdecisions-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is voting?",
+    "options": [
+     "guessing",
+     "closing your eyes",
+     "raising your hand for your favourite game",
+     "walking away"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Counting choices.",
+     "zh": "投票。"
+    },
+    "level": 1,
+    "id": "g3sdecisions-7"
+   },
+   {
+    "type": "write",
+    "prompt": "How does your class or family make decisions? Do you vote, talk, or does someone decide?",
+    "zh": {
+     "zh": "你的班级或家庭怎样做决定"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sdecisions-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-conflict",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Solving conflicts",
+   "zh": "解决冲突"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Solving conflicts",
+   "sentences": [
+    "A conflict happens when people disagree or want different things.",
+    "Everyone has their own viewpoint, which is the way they see a problem.",
+    "Calm talking is often the best first step in solving a conflict.",
+    "Good listeners try to understand the other person’s feelings.",
+    "People can compromise, which means each person gives up a little.",
+    "Sometimes a trusted adult or mediator helps people find a fair answer.",
+    "Shouting or hitting never solves a conflict."
+   ],
+   "summary": {
+    "zh": "冲突是意见不同。每人有自己的观点。平静交谈、倾听、妥协，必要时请调解人。喊叫和动手不能解决问题。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a conflict?",
+    "options": [
+     "when people disagree or want different things",
+     "a type of game",
+     "a kind of weather",
+     "a school bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "意见不同。"
+    },
+    "level": 1,
+    "id": "g3sconflict-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does compromise mean?",
+    "options": [
+     "one person wins everything",
+     "each person gives up a little",
+     "nobody talks",
+     "everyone leaves"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "各让一步。"
+    },
+    "level": 1,
+    "id": "g3sconflict-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about calm talking.",
+    "explain": {
+     "en": "Calm talking is a good first step.",
+     "zh": "平静交谈。"
+    },
+    "level": 2,
+    "answer": 2,
+    "id": "g3sconflict-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who might help people find a fair answer?",
+    "options": [
+     "a stranger on the street",
+     "nobody",
+     "the loudest student",
+     "a trusted adult or mediator"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "调解人。"
+    },
+    "level": 1,
+    "id": "g3sconflict-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do good listeners do?",
+    "options": [
+     "try to understand feelings",
+     "interrupt",
+     "walk away",
+     "laugh"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "理解对方感受。"
+    },
+    "level": 2,
+    "id": "g3sconflict-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which does NOT solve a conflict?",
+    "options": [
+     "listening",
+     "hitting",
+     "talking calmly",
+     "compromising"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "动手不能解决。"
+    },
+    "level": 1,
+    "id": "g3sconflict-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "A viewpoint is…",
+    "options": [
+     "a mountain",
+     "a kind of food",
+     "the way a person sees something",
+     "a map"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "观点。"
+    },
+    "level": 1,
+    "id": "g3sconflict-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Think of a time two people disagreed. How could they solve it fairly?",
+    "zh": {
+     "zh": "想一次意见不同的情景，怎样公平解决"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sconflict-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-rights",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Rights of children",
+   "zh": "儿童的权利"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Rights of children",
+   "sentences": [
+    "A right is something every person should have, like food, a home and safety.",
+    "In 1989, many countries agreed on a special document called the Convention on the Rights of the Child.",
+    "It says that children have the right to go to school and to learn.",
+    "It also says children have the right to be safe, healthy and treated fairly.",
+    "Children have the right to share their ideas and be heard.",
+    "Rights come with responsibilities, such as respecting other people.",
+    "Adults, communities and governments help make sure children’s rights are kept."
+   ],
+   "summary": {
+    "zh": "权利是每个人应享有的东西。1989 年许多国家同意《儿童权利公约》：上学、安全健康、被公平对待、表达意见。权利伴随责任。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is a right?",
+    "options": [
+     "something every person should have",
+     "a type of game",
+     "a kind of food",
+     "a place on a map"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "应享有的东西。"
+    },
+    "level": 1,
+    "id": "g3srights-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "In which year was the Convention on the Rights of the Child agreed?",
+    "options": [
+     "1789",
+     "1989",
+     "1999",
+     "2019"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "1989 年。"
+    },
+    "level": 1,
+    "id": "g3srights-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says children have the right to go to school.",
+    "explain": {
+     "en": "Education is a right.",
+     "zh": "受教育。"
+    },
+    "level": 2,
+    "answer": 2,
+    "id": "g3srights-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a right of a child?",
+    "options": [
+     "to skip school forever",
+     "to ignore others",
+     "to take things",
+     "to be safe and healthy"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "安全健康。"
+    },
+    "level": 1,
+    "id": "g3srights-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Rights come with…",
+    "options": [
+     "responsibilities",
+     "prizes",
+     "bedtimes only",
+     "nothing"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "责任。"
+    },
+    "level": 1,
+    "id": "g3srights-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who helps make sure children’s rights are kept?",
+    "options": [
+     "only children",
+     "adults, communities and governments",
+     "nobody",
+     "only animals"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "成人社区政府。"
+    },
+    "level": 2,
+    "id": "g3srights-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Children have the right to…",
+    "options": [
+     "be unfair",
+     "hurt others",
+     "share their ideas",
+     "never learn"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "表达想法。"
+    },
+    "level": 1,
+    "id": "g3srights-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Choose one right of children and explain why it is important.",
+    "zh": {
+     "zh": "选一项儿童权利并说明为什么重要"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3srights-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-needs",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Needs and wants",
+   "zh": "需要与想要"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Needs and wants",
+   "sentences": [
+    "A need is something people must have to live, such as food, water, clothing and shelter.",
+    "A want is something people would like but can live without, such as a toy or a game.",
+    "Communities meet their members’ needs in many ways.",
+    "Farms grow food, wells or pipes bring water, and builders make homes.",
+    "Schools, hospitals and libraries also serve the community.",
+    "Families and communities must make choices because money and resources are limited.",
+    "Choosing needs before wants is a wise way to spend."
+   ],
+   "summary": {
+    "zh": "需要是生存必需（食物水衣服住所），想要是可有可无的。社区以多种方式满足成员需要。资源有限要做选择，先需要后想要。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which is a need?",
+    "options": [
+     "water",
+     "a toy",
+     "a video game",
+     "a sticker"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "水。"
+    },
+    "level": 1,
+    "id": "g3sneeds-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a want?",
+    "options": [
+     "food",
+     "a new game",
+     "shelter",
+     "clean water"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "想要。"
+    },
+    "level": 1,
+    "id": "g3sneeds-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says what farms do.",
+    "explain": {
+     "en": "Farms grow food.",
+     "zh": "农场种粮食。"
+    },
+    "level": 2,
+    "answer": 3,
+    "id": "g3sneeds-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which place serves the community?",
+    "options": [
+     "a lost mitten",
+     "a toy only",
+     "a closed door",
+     "a library"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "图书馆。"
+    },
+    "level": 2,
+    "id": "g3sneeds-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why must people make choices?",
+    "options": [
+     "money and resources are limited",
+     "there is too much of everything",
+     "choices are boring",
+     "they cannot count"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "资源有限。"
+    },
+    "level": 1,
+    "id": "g3sneeds-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is wise when spending?",
+    "options": [
+     "buy only wants",
+     "choose needs before wants",
+     "never buy anything",
+     "buy everything"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "先需要。"
+    },
+    "level": 1,
+    "id": "g3sneeds-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is shelter?",
+    "options": [
+     "a snack",
+     "a toy",
+     "a home",
+     "a song"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A place to live.",
+     "zh": "住所。"
+    },
+    "level": 2,
+    "id": "g3sneeds-7"
+   },
+   {
+    "type": "write",
+    "prompt": "List three needs and three wants. Why do needs come first?",
+    "zh": {
+     "zh": "列出三个需要三个想要，为何先满足需要"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3sneeds-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-wealth",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Work, money and trade",
+   "zh": "工作、金钱与贸易"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Work, money and trade",
+   "sentences": [
+    "People do work to earn money so they can buy what they need.",
+    "Farmers, teachers, bus drivers and nurses all do useful jobs.",
+    "Goods are things you can touch, like bread or boots.",
+    "Services are work done for others, like teaching or cutting hair.",
+    "Some communities trade or barter, swapping things instead of using money.",
+    "When many people have jobs and work together, a community can share its wealth.",
+    "Wealth means having enough resources to live well."
+   ],
+   "summary": {
+    "zh": "人们工作赚钱买需要的东西。商品是能摸到的东西，服务是为他人做的工作。有的社区以物易物。财富是足够的资源过好生活。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Why do people work?",
+    "options": [
+     "to earn money for what they need",
+     "to avoid friends",
+     "to stop time",
+     "for no reason"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "赚钱。"
+    },
+    "level": 1,
+    "id": "g3swealth-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a good?",
+    "options": [
+     "teaching",
+     "bread",
+     "haircut",
+     "driving a bus"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Goods you can touch.",
+     "zh": "商品。"
+    },
+    "level": 1,
+    "id": "g3swealth-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a service?",
+    "options": [
+     "boots",
+     "bread",
+     "teaching",
+     "a book"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Work done for others.",
+     "zh": "服务。"
+    },
+    "level": 1,
+    "id": "g3swealth-3"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that explains trading or bartering.",
+    "explain": {
+     "en": "Swapping things.",
+     "zh": "以物易物。"
+    },
+    "level": 2,
+    "answer": 4,
+    "id": "g3swealth-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does barter mean?",
+    "options": [
+     "swap things without money",
+     "buy with a card",
+     "throw away",
+     "give a speech"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "物物交换。"
+    },
+    "level": 1,
+    "id": "g3swealth-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Wealth means…",
+    "options": [
+     "lots of toys only",
+     "enough resources to live well",
+     "no jobs",
+     "a big house only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "充足资源。"
+    },
+    "level": 1,
+    "id": "g3swealth-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a job in the passage?",
+    "options": [
+     "cloud",
+     "mountain",
+     "bus driver",
+     "puddle"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "司机。"
+    },
+    "level": 1,
+    "id": "g3swealth-7"
+   },
+   {
+    "type": "write",
+    "prompt": "Choose a job in your community. What goods or services does it give?",
+    "zh": {
+     "zh": "选一份工作并说明提供什么商品或服务"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3swealth-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-social-tech",
+  "grade": 3,
+  "subject": "social",
+  "title": {
+   "en": "Technology and daily life",
+   "zh": "科技与日常生活"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Technology and daily life",
+   "sentences": [
+    "Technology is a tool or machine that people make to solve problems.",
+    "Long ago, people sent letters by horse or boat.",
+    "Today, we can send a message across the world in seconds.",
+    "Tractors help farmers work faster, and refrigerators keep food fresh.",
+    "Technology can help us learn, but it can also take time away from family and play.",
+    "New inventions can change jobs, because some tasks are now done by machines.",
+    "We should use technology safely and wisely."
+   ],
+   "summary": {
+    "zh": "科技是人们制造来解决问题的工具或机器。过去信件靠马或船，现在几秒传遍世界。拖拉机、冰箱改变生活，使用要安全明智。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is technology?",
+    "options": [
+     "a tool or machine that solves problems",
+     "a kind of weather",
+     "a type of animal",
+     "a holiday"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "解决问题的工具。"
+    },
+    "level": 1,
+    "id": "g3stech-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did people send letters long ago?",
+    "options": [
+     "by email",
+     "by horse or boat",
+     "by phone",
+     "by satellite"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "马或船。"
+    },
+    "level": 1,
+    "id": "g3stech-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence that says messages travel quickly now.",
+    "explain": {
+     "en": "Across the world in seconds.",
+     "zh": "几秒传遍世界。"
+    },
+    "level": 2,
+    "answer": 2,
+    "id": "g3stech-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does a refrigerator do?",
+    "options": [
+     "cuts grass",
+     "carries mail",
+     "plays music",
+     "keeps food fresh"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "保鲜。"
+    },
+    "level": 1,
+    "id": "g3stech-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How can technology change jobs?",
+    "options": [
+     "machines do some tasks",
+     "jobs disappear forever",
+     "nobody works",
+     "only farms exist"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sixth sentence.",
+     "zh": "机器代替部分工作。"
+    },
+    "level": 1,
+    "id": "g3stech-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should we do with technology?",
+    "options": [
+     "never use it",
+     "use it safely and wisely",
+     "use it all night",
+     "ignore rules"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "安全明智。"
+    },
+    "level": 1,
+    "id": "g3stech-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a downside of too much screen time?",
+    "options": [
+     "better sleep",
+     "more snow",
+     "less time for family and play",
+     "longer days"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "占用家人玩耍时间。"
+    },
+    "level": 2,
+    "id": "g3stech-7"
+   },
+   {
+    "type": "write",
+    "prompt": "How has technology changed daily life? Give one helpful and one harmful effect.",
+    "zh": {
+     "zh": "科技怎样改变生活？说一个好处一个坏处"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 40,
+     "minSentences": 3
+    },
+    "selfCheck": [
+     {
+      "en": "I used details from the passage.",
+      "zh": "用了文中的细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "写了完整句子"
+     },
+     {
+      "en": "I gave my own idea or example.",
+      "zh": "给了自己的想法或例子"
+     }
+    ],
+    "id": "g3stech-8"
+   }
+  ]
+ }
+]

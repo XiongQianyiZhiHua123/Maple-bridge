@@ -1,0 +1,293 @@
+[
+ {
+  "id": "g4-writing-describe",
+  "grade": 4,
+  "subject": "writing",
+  "title": {
+   "en": "Describing",
+   "zh": "描写文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence uses a sense detail?",
+    "options": [
+     "The soup smelled warm and salty.",
+     "The soup was good.",
+     "I ate soup.",
+     "Soup is a food."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Sense words help readers picture it.",
+     "zh": "感官细节。"
+    },
+    "level": 1,
+    "id": "g4wd-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a stronger choice than “nice”?",
+    "options": [
+     "good",
+     "cozy",
+     "okay",
+     "fine"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Specific words describe better.",
+     "zh": "更具体的词。"
+    },
+    "level": 1,
+    "id": "g4wd-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the describing steps in order.",
+    "tokens": [
+     "Choose a place.",
+     "List what you see, hear and smell.",
+     "Write sentences with strong words.",
+     "Check and fix your work."
+    ],
+    "explain": {
+     "en": "Plan before you write.",
+     "zh": "先计划再写。"
+    },
+    "level": 1,
+    "id": "g4wd-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Describe your favourite place. Use at least three of your senses.",
+    "zh": {
+     "zh": "描写最喜欢的地方，用上三种感官"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I used sight, sound or smell words.",
+      "zh": "用了感官词"
+     },
+     {
+      "en": "My sentences paint a clear picture.",
+      "zh": "画面清晰"
+     },
+     {
+      "en": "I started each sentence with a capital and ended with punctuation.",
+      "zh": "大写和标点"
+     }
+    ],
+    "id": "g4wd-4"
+   }
+  ]
+ },
+ {
+  "id": "g4-writing-narrative",
+  "grade": 4,
+  "subject": "writing",
+  "title": {
+   "en": "Telling a story",
+   "zh": "记叙文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence best starts a story?",
+    "options": [
+     "One snowy morning, Kofi found a map under his bed.",
+     "The end.",
+     "I like stories.",
+     "Stories have words."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Introduce the character and a hint of the problem.",
+     "zh": "开头交代人物和事件。"
+    },
+    "level": 1,
+    "id": "g4wn-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word shows time order?",
+    "options": [
+     "Because",
+     "Finally",
+     "However",
+     "For example"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It moves the story to the end.",
+     "zh": "时间顺序词。"
+    },
+    "level": 2,
+    "id": "g4wn-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the story parts in order.",
+    "tokens": [
+     "beginning",
+     "problem",
+     "solution",
+     "ending"
+    ],
+    "explain": {
+     "en": "Stories follow this shape.",
+     "zh": "故事结构。"
+    },
+    "level": 1,
+    "id": "g4wn-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write a story about a day something went wrong and how it was fixed.",
+    "zh": {
+     "zh": "写一个出了问题又解决的故事"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 60,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "There is a beginning, middle and end.",
+      "zh": "有开头中间结尾"
+     },
+     {
+      "en": "The problem is solved.",
+      "zh": "问题解决了"
+     },
+     {
+      "en": "I used time words like first, then, finally.",
+      "zh": "用了时间词"
+     }
+    ],
+    "id": "g4wn-4"
+   }
+  ]
+ },
+ {
+  "id": "g4-writing-explain",
+  "grade": 4,
+  "subject": "writing",
+  "title": {
+   "en": "Explaining and reporting",
+   "zh": "说明文"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "A good topic sentence…",
+    "options": [
+     "tells the main idea of the paragraph",
+     "gives the ending",
+     "lists spelling words",
+     "has no verb"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It tells readers what the paragraph is about.",
+     "zh": "主题句交代主旨。"
+    },
+    "level": 1,
+    "id": "g4we-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a fact you could use in a report?",
+    "options": [
+     "Lakes are boring.",
+     "Saskatchewan has more than 100,000 lakes.",
+     "I wish I lived by a lake.",
+     "Everyone loves lakes."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Facts can be checked.",
+     "zh": "事实可查证。"
+    },
+    "level": 3,
+    "id": "g4we-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the report steps in order.",
+    "tokens": [
+     "Pick a topic.",
+     "Find facts in books or websites.",
+     "Write in your own words.",
+     "Add a title and check your work."
+    ],
+    "explain": {
+     "en": "Never copy; use your own words.",
+     "zh": "用自己的话写。"
+    },
+    "level": 1,
+    "id": "g4we-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write a short report about an animal that lives in Canada. Include a title and three facts.",
+    "zh": {
+     "zh": "写关于加拿大动物的小报告，三个事实"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 50,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I have a title.",
+      "zh": "有标题"
+     },
+     {
+      "en": "I included three facts.",
+      "zh": "三个事实"
+     },
+     {
+      "en": "I used my own words.",
+      "zh": "自己的话"
+     }
+    ],
+    "id": "g4we-4"
+   },
+   {
+    "type": "write",
+    "prompt": "Write about your opinion: Should students have a snow day when it is very cold? Give two reasons.",
+    "zh": {
+     "zh": "观点：极寒天要不要放假？两个理由"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 45,
+     "minSentences": 4
+    },
+    "selfCheck": [
+     {
+      "en": "I stated my opinion clearly.",
+      "zh": "观点明确"
+     },
+     {
+      "en": "I gave two reasons.",
+      "zh": "两个理由"
+     },
+     {
+      "en": "I wrote a closing sentence.",
+      "zh": "有结尾句"
+     }
+    ],
+    "id": "g4we-5"
+   }
+  ]
+ }
+]

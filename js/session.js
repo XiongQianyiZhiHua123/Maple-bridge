@@ -9,9 +9,20 @@ import { renderFigure } from './figures.js';
 import { manualRunning } from './recorder.js';
 import { materialize } from './loader.js';
 import { TYPES, SELF } from './types/index.js';
+import { tappable, newPopup } from './glossary.js';
+
+// 问词义的题不开放点词，免得直接给出答案
+const canTap = item => !item.wordId && !/\bmeans?\b|defin|synonym|opposite|stands for/i.test(item.prompt);
+
+// 读题：把符号读成单词，选择题连选项一起读
+const say = item => {
+  const clean = x => String(x).replace(/_{2,}/g, 'blank').replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/[−–]/g, ' minus ').replace(/\+/g, ' plus ').replace(/=/g, ' equals ');
+  const opts = Array.isArray(item.options) && item.options.every(o => typeof o === 'string') ? '. ' + item.options.map(clean).join('. ') : '';
+  return clean(item.prompt) + (opts && /[?.:!]$/.test(item.prompt.trim()) ? ' ' + opts.slice(2) : opts);
+};
 
 // 文章：第一题展开，之后收起，可随时点开
-const passageView = (p, open) => p.listenOnly ? h('div', { class: 'passage' },
+const passageView = (p, open, popup) => p.listenOnly ? h('div', { class: 'passage' },
   h('strong', {}, '🎧 ' + p.title),
   h('div', { class: 'row' },
     h('button', { onclick: () => speak(p.sentences.join(' ')) }, '🔊 ' + t('listen')),
@@ -23,7 +34,7 @@ const passageView = (p, open) => p.listenOnly ? h('div', { class: 'passage' },
     h('button', { onclick: () => window.speechSynthesis?.cancel() }, '⏹ ' + t('stop'))),
   ...(p.paragraphs || [p.sentences.length]).map((n, i, all) => {
     const from = all.slice(0, i).reduce((a, b) => a + b, 0);
-    return h('p', {}, p.sentences.slice(from, from + n).join(' '));
+    return h('p', {}, tappable(p.sentences.slice(from, from + n).join(' '), popup));
   }),
   sub(p.summary) && h('details', { class: 'support' }, h('summary', {}, t('gist')), h('p', {}, sub(p.summary))));
 
@@ -44,6 +55,7 @@ export function runSession(root, unit, exit, again, only, finished) {
     tried.add(item.id);
     const feedback = h('div', { class: 'feedback', 'aria-live': 'polite' });
     const actions = h('div', { class: 'row actions' });
+    const popup = newPopup();
     let locked = false;
 
     const grade = (ok, given) => {
@@ -92,9 +104,12 @@ export function runSession(root, unit, exit, again, only, finished) {
       h('header', { class: 'bar' }, h('button', { class: 'quiet', onclick: exit }, '← ' + t('back')),
         h('progress', { max: total, value: done, 'aria-label': 'progress' }), h('span', {}, `${done}/${total}`)),
       ...[manualRunning() && h('p', { class: 'warn' }, t('manualOn')),
-      unit.passage && item.type !== 'evidence' && passageView(unit.passage, tried.size === 1),
+      unit.passage && item.type !== 'evidence' && passageView(unit.passage, tried.size === 1, popup),
       h('section', { class: 'card' },
-        h('h2', {}, item.prompt),
+        h('div', { class: 'qhead' },
+          h('h2', {}, canTap(item) ? tappable(item.prompt, popup) : item.prompt),
+          'speechSynthesis' in window && h('button', { class: 'speaker', 'aria-label': t('listen'), title: t('listen'), onclick: () => speak(say(item)) }, '🔊')),
+        popup,
         item.level === 3 && h('span', { class: 'badge' }, '★ ' + t('challenge')),
         sub(item.zh) && h('p', { class: 'support' }, sub(item.zh)),
         item.figure && renderFigure(item.figure),

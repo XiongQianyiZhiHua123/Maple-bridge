@@ -1,0 +1,280 @@
+[
+ {
+  "id": "g2-writing-sentences",
+  "grade": 2,
+  "subject": "writing",
+  "title": {
+   "en": "Writing sentences",
+   "zh": "写句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is written well?",
+    "options": [
+     "We play in the park.",
+     "we play in the park",
+     "We play in the park",
+     "we Play in the park."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Capital letter, period.",
+     "zh": "大写和句号。"
+    },
+    "level": 1,
+    "id": "g2wsn-1"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "tokens": [
+     "I",
+     "like",
+     "to",
+     "read."
+    ],
+    "explain": {
+     "en": "Make a sentence.",
+     "zh": "排成句子。"
+    },
+    "level": 1,
+    "id": "g2wsn-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word could finish: “The sky is ___.”",
+    "options": [
+     "run",
+     "blue",
+     "sing",
+     "eat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Describing word.",
+     "zh": "描写词。"
+    },
+    "level": 1,
+    "id": "g2wsn-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write six sentences about your favourite animal.",
+    "zh": {
+     "zh": "写六句话介绍最喜欢的动物"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 30,
+     "minSentences": 6
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote at least six sentences.",
+      "zh": "至少六句"
+     },
+     {
+      "en": "Each sentence starts with a capital.",
+      "zh": "大写开头"
+     },
+     {
+      "en": "Each sentence ends with a period.",
+      "zh": "句号结尾"
+     }
+    ],
+    "id": "g2wsn-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence has a verb?",
+    "options": [
+     "The big dog.",
+     "The dog runs.",
+     "A red hat.",
+     "In the park."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Runs is the verb.",
+     "zh": "runs 是动词。"
+    },
+    "level": 1,
+    "id": "g2-writing-sentences-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a question?",
+    "options": [
+     "My hat is red.",
+     "Put on your hat.",
+     "Where is my hat?",
+     "I like my hat."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Question mark.",
+     "zh": "问号。"
+    },
+    "level": 1,
+    "id": "g2-writing-sentences-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many sentences should you write in your assignment?",
+    "options": [
+     "one",
+     "two",
+     "none",
+     "six"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Six sentences.",
+     "zh": "六句。"
+    },
+    "level": 1,
+    "id": "g2-writing-sentences-p3"
+   }
+  ]
+ },
+ {
+  "id": "g2-writing-letter",
+  "grade": 2,
+  "subject": "writing",
+  "title": {
+   "en": "Friendly letter",
+   "zh": "友好的信"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "A friendly letter starts with…",
+    "options": [
+     "Dear Grandpa,",
+     "The End",
+     "Goodbye",
+     "Title"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Greeting.",
+     "zh": "问候。"
+    },
+    "level": 1,
+    "id": "g2wl-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "It can end with…",
+    "options": [
+     "Dear Mia",
+     "Love, Mia",
+     "Hello",
+     "Once upon a time"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Closing.",
+     "zh": "结束语。"
+    },
+    "level": 1,
+    "id": "g2wl-2"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the letter parts in order.",
+    "tokens": [
+     "Dear Grandpa,",
+     "I miss you.",
+     "Love,",
+     "Mia"
+    ],
+    "explain": {
+     "en": "Letter format.",
+     "zh": "信的格式。"
+    },
+    "level": 1,
+    "id": "g2wl-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write a friendly letter to someone you like. Tell them what you did this week.",
+    "zh": {
+     "zh": "给喜欢的人写信，说说这周做了什么"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 35,
+     "minSentences": 6
+    },
+    "selfCheck": [
+     {
+      "en": "It begins with Dear…",
+      "zh": "以 Dear 开头"
+     },
+     {
+      "en": "I wrote about my week.",
+      "zh": "写了这一周"
+     },
+     {
+      "en": "It ends with a closing and my name.",
+      "zh": "结尾署名"
+     }
+    ],
+    "id": "g2wl-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does the writer’s name go?",
+    "options": [
+     "at the top",
+     "at the end",
+     "in the middle",
+     "nowhere"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "After the closing.",
+     "zh": "结尾。"
+    },
+    "level": 1,
+    "id": "g2-writing-letter-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can you write about your week?",
+    "options": [
+     "a recipe",
+     "a map",
+     "what you did",
+     "a song title"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Tell news.",
+     "zh": "说近况。"
+    },
+    "level": 1,
+    "id": "g2-writing-letter-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a friendly closing?",
+    "options": [
+     "Dear friend,",
+     "Hello,",
+     "The End.",
+     "Your friend,"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Closing.",
+     "zh": "结束语。"
+    },
+    "level": 1,
+    "id": "g2-writing-letter-p3"
+   }
+  ]
+ }
+]

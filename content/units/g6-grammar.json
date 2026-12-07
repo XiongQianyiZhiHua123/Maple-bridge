@@ -179,6 +179,12 @@
      "zh": "现在完成时疑问句。"
     },
     "level": 3
+   },
+   {
+    "id": "grammar-tenses-x1",
+    "type": "gen",
+    "gen": "elaPast",
+    "level": 2
    }
   ]
  },
@@ -367,6 +373,12 @@
      "en": "They're = they are.",
      "zh": "缩写。"
     },
+    "level": 2
+   },
+   {
+    "id": "grammar-agreement-x1",
+    "type": "gen",
+    "gen": "elaAgree",
     "level": 2
    }
   ]
@@ -575,6 +587,12 @@
       "zh": "用了三个连接词"
      }
     ]
+   },
+   {
+    "id": "grammar-sentences-x1",
+    "type": "gen",
+    "gen": "elaHomophone",
+    "level": 3
    }
   ]
  },

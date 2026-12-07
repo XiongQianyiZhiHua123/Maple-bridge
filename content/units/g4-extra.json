@@ -1,0 +1,189 @@
+[
+ {
+  "id": "g4-math-money",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Money and good value",
+   "zh": "钱与性价比"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g4Money",
+    "level": 1,
+    "id": "g4mo-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g4Money",
+    "level": 1,
+    "id": "g4mo-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g4Money",
+    "level": 2,
+    "id": "g4mo-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a way to pay?",
+    "options": [
+     "cash, debit or credit card",
+     "a kite",
+     "a puzzle",
+     "a poster"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Payment methods.",
+     "zh": "支付方式。"
+    },
+    "level": 1,
+    "id": "g4mo-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is better value? 3 pens for $6 or 2 pens for $5",
+    "options": [
+     "2 pens for $5",
+     "3 pens for $6",
+     "they cost the same per pen"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "$2 each vs $2.50 each.",
+     "zh": "每支 $2 对 $2.5。"
+    },
+    "level": 2,
+    "id": "g4mo-5"
+   },
+   {
+    "type": "input",
+    "prompt": "A snack costs $3.50 and a drink costs $2.25. What is the total in dollars? (use a decimal point)",
+    "accept": [
+     "5.75"
+    ],
+    "explain": {
+     "en": "3.50 + 2.25 = 5.75.",
+     "zh": "3.50 + 2.25。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g4mo-6"
+   },
+   {
+    "type": "input",
+    "prompt": "You have $10 and buy a book for $6.40. How much is left? (decimal)",
+    "accept": [
+     "3.6"
+    ],
+    "explain": {
+     "en": "10 − 6.40 = 3.60.",
+     "zh": "10 − 6.40。"
+    },
+    "level": 3,
+    "mode": "number",
+    "id": "g4mo-7"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-coding",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Coding: loops and shapes",
+   "zh": "编程：循环与图形"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g4Repeat",
+    "level": 1,
+    "id": "g4cd-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g4Repeat",
+    "level": 2,
+    "id": "g4cd-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g4Repeat",
+    "level": 2,
+    "id": "g4cd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Code: repeat 4 times: forward 5, turn right 90°. What shape is drawn?",
+    "options": [
+     "square",
+     "triangle",
+     "circle",
+     "line"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "4 equal sides, 4 right angles.",
+     "zh": "正方形。"
+    },
+    "level": 1,
+    "id": "g4cd-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "To draw a rectangle you need turns of…",
+    "options": [
+     "45°",
+     "90°",
+     "180°",
+     "360°"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Right angles.",
+     "zh": "直角。"
+    },
+    "level": 1,
+    "id": "g4cd-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "An algorithm is…",
+    "options": [
+     "a drawing",
+     "a toy",
+     "a set of steps to solve a problem",
+     "a game score"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Steps.",
+     "zh": "算法。"
+    },
+    "level": 1,
+    "id": "g4cd-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Code: repeat 3 times: forward 4, turn right 120°. The path is a…",
+    "options": [
+     "square",
+     "triangle",
+     "hexagon",
+     "line"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "3 equal sides.",
+     "zh": "三角形。"
+    },
+    "level": 1,
+    "id": "g4cd-7"
+   }
+  ]
+ }
+]

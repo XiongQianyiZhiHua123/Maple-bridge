@@ -1,0 +1,477 @@
+[
+ {
+  "id": "g3-listening-class",
+  "grade": 3,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: In the classroom",
+   "zh": "听力：教室"
+  },
+  "passage": {
+   "title": "In the Classroom",
+   "sentences": [
+    "Good morning, class.",
+    "Please take out your reading books.",
+    "Open to page twelve.",
+    "We will read for ten minutes.",
+    "Then you may draw a picture about the story."
+   ],
+   "summary": {
+    "zh": "教室指令：拿出阅读书，翻到12页，读十分钟，再画故事图。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What should students take out?",
+    "options": [
+     "reading books",
+     "lunch boxes",
+     "coats",
+     "tablets"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "阅读书。"
+    },
+    "level": 1,
+    "id": "g3lc-1"
+   },
+   {
+    "type": "input",
+    "prompt": "Which page should they open? (type the number)",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "Page twelve.",
+     "zh": "第12页。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g3lc-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How long will they read?",
+    "options": [
+     "two minutes",
+     "ten minutes",
+     "an hour",
+     "one day"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "十分钟。"
+    },
+    "level": 1,
+    "id": "g3lc-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What will they do after reading?",
+    "options": [
+     "go home",
+     "play outside",
+     "draw a picture",
+     "sing"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "画画。"
+    },
+    "level": 1,
+    "id": "g3lc-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the speaker’s job?",
+    "options": [
+     "bus driver",
+     "teacher",
+     "farmer",
+     "doctor"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Class directions.",
+     "zh": "老师。"
+    },
+    "level": 1,
+    "id": "g3-listening-class-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students do after reading?",
+    "options": [
+     "go home",
+     "play a game",
+     "draw a picture about the story",
+     "clean"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "画画。"
+    },
+    "level": 1,
+    "id": "g3-listening-class-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the first thing the speaker says?",
+    "options": [
+     "Open your books.",
+     "Stop talking.",
+     "Line up.",
+     "Good morning, class."
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "问好。"
+    },
+    "level": 1,
+    "id": "g3-listening-class-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "How long will they read?",
+    "options": [
+     "ten minutes",
+     "two minutes",
+     "an hour",
+     "one day"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "十分钟。"
+    },
+    "level": 1,
+    "id": "g3-listening-class-p4"
+   }
+  ]
+ },
+ {
+  "id": "g3-listening-trip",
+  "grade": 3,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: Field trip",
+   "zh": "听力：校外参观"
+  },
+  "passage": {
+   "title": "Field Trip",
+   "sentences": [
+    "Next Tuesday our class is going to the museum.",
+    "The bus leaves at nine o’clock.",
+    "Please bring a lunch and a water bottle.",
+    "Wear comfortable shoes because we will walk a lot.",
+    "Return your permission slip by Friday."
+   ],
+   "summary": {
+    "zh": "下周二去博物馆，九点发车，带午饭水瓶，穿舒适鞋，周五前交同意书。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Where is the class going?",
+    "options": [
+     "to the museum",
+     "to the zoo",
+     "to the pool",
+     "to the farm"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "博物馆。"
+    },
+    "level": 1,
+    "id": "g3lt-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What time does the bus leave?",
+    "options": [
+     "eight o’clock",
+     "nine o’clock",
+     "noon",
+     "ten o’clock"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "九点。"
+    },
+    "level": 1,
+    "id": "g3lt-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students bring?",
+    "options": [
+     "toys",
+     "a tent",
+     "lunch and a water bottle",
+     "a bicycle"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "午饭和水瓶。"
+    },
+    "level": 1,
+    "id": "g3lt-3"
+   },
+   {
+    "type": "input",
+    "prompt": "By which day should the permission slip be returned?",
+    "accept": [
+     "friday"
+    ],
+    "explain": {
+     "en": "Return by Friday.",
+     "zh": "周五。"
+    },
+    "level": 2,
+    "id": "g3lt-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What day is the field trip?",
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Friday",
+     "Sunday"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "周二。"
+    },
+    "level": 1,
+    "id": "g3-listening-trip-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why wear comfortable shoes?",
+    "options": [
+     "it is cold",
+     "for a party",
+     "they will walk a lot",
+     "for a race"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "走很多路。"
+    },
+    "level": 1,
+    "id": "g3-listening-trip-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the field trip place?",
+    "options": [
+     "a farm",
+     "a pool",
+     "a zoo",
+     "the museum"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "博物馆。"
+    },
+    "level": 1,
+    "id": "g3-listening-trip-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What must be returned by Friday?",
+    "options": [
+     "a permission slip",
+     "a library book",
+     "a lunch",
+     "a coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "同意书。"
+    },
+    "level": 1,
+    "id": "g3-listening-trip-p4"
+   }
+  ]
+ },
+ {
+  "id": "g3-listening-story",
+  "grade": 3,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: A short story",
+   "zh": "听力：小故事"
+  },
+  "passage": {
+   "title": "The Red Boots",
+   "sentences": [
+    "Lena got new red boots for her birthday.",
+    "She wore them to school on a rainy day.",
+    "She jumped in every puddle she could find.",
+    "When she got home, her boots were muddy, and she was laughing."
+   ],
+   "summary": {
+    "zh": "Lena 生日得到红靴子，雨天穿去学校跳水坑，回家靴子脏了人却在笑。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What did Lena get for her birthday?",
+    "options": [
+     "red boots",
+     "a bike",
+     "a book",
+     "a hat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "红靴子。"
+    },
+    "level": 1,
+    "id": "g3ls-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What was the weather?",
+    "options": [
+     "sunny",
+     "rainy",
+     "snowy",
+     "windy only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "下雨。"
+    },
+    "level": 1,
+    "id": "g3ls-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What did Lena do?",
+    "options": [
+     "read a book",
+     "slept",
+     "jumped in puddles",
+     "cooked"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "跳水坑。"
+    },
+    "level": 1,
+    "id": "g3ls-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did Lena feel at the end?",
+    "options": [
+     "happy",
+     "sad",
+     "afraid",
+     "sleepy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "She was laughing.",
+     "zh": "开心。"
+    },
+    "level": 1,
+    "id": "g3ls-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour were Lena’s boots?",
+    "options": [
+     "blue",
+     "red",
+     "green",
+     "black"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "红色。"
+    },
+    "level": 1,
+    "id": "g3-listening-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where did she wear them?",
+    "options": [
+     "to a party",
+     "to bed",
+     "to school",
+     "to the store"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "学校。"
+    },
+    "level": 1,
+    "id": "g3-listening-story-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What state were the boots in at home?",
+    "options": [
+     "clean",
+     "new",
+     "lost",
+     "muddy"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "泥泞。"
+    },
+    "level": 1,
+    "id": "g3-listening-story-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What was the weather?",
+    "options": [
+     "rainy",
+     "sunny",
+     "snowy",
+     "hot"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "下雨。"
+    },
+    "level": 1,
+    "id": "g3-listening-story-p4"
+   }
+  ]
+ }
+]

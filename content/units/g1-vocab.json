@@ -1,0 +1,275 @@
+[
+ {
+  "id": "g1-vocab-school",
+  "grade": 1,
+  "subject": "vocab",
+  "title": {
+   "en": "Classroom words",
+   "zh": "教室词汇"
+  },
+  "words": [
+   {
+    "id": "g1vs-1",
+    "word": "book",
+    "zh": "书",
+    "def": "pages to read",
+    "example": "I read a ___.",
+    "zhExample": "我读一本书。"
+   },
+   {
+    "id": "g1vs-2",
+    "word": "pencil",
+    "zh": "铅笔",
+    "def": "you write with it",
+    "example": "I have a ___.",
+    "zhExample": "我有一支铅笔。"
+   },
+   {
+    "id": "g1vs-3",
+    "word": "desk",
+    "zh": "课桌",
+    "def": "a table at school",
+    "example": "I sit at my ___.",
+    "zhExample": "我坐在课桌前。"
+   },
+   {
+    "id": "g1vs-4",
+    "word": "bag",
+    "zh": "书包",
+    "def": "you carry things in it",
+    "example": "My ___ is red.",
+    "zhExample": "我的书包是红色的。"
+   },
+   {
+    "id": "g1vs-5",
+    "word": "chair",
+    "zh": "椅子",
+    "def": "you sit on it",
+    "example": "Sit on the ___.",
+    "zhExample": "坐在椅子上。"
+   },
+   {
+    "id": "g1vs-6",
+    "word": "teacher",
+    "zh": "老师",
+    "def": "a person who helps you learn",
+    "example": "My ___ is kind.",
+    "zhExample": "我的老师很和蔼。"
+   },
+   {
+    "id": "g1vs-7",
+    "word": "friend",
+    "zh": "朋友",
+    "def": "someone you like",
+    "example": "My ___ is nice.",
+    "zhExample": "我的朋友很好。"
+   },
+   {
+    "id": "g1vs-8",
+    "word": "door",
+    "zh": "门",
+    "def": "you open it to go out",
+    "example": "Open the ___.",
+    "zhExample": "打开门。"
+   },
+   {
+    "id": "g1vs-9",
+    "word": "crayon",
+    "zh": "蜡笔",
+    "def": "used to colour",
+    "example": "I use a blue ___.",
+    "zhExample": "我用蓝色蜡笔。"
+   },
+   {
+    "id": "g1vs-10",
+    "word": "paper",
+    "zh": "纸",
+    "def": "you draw on it",
+    "example": "I draw on ___.",
+    "zhExample": "我在纸上画画。"
+   }
+  ]
+ },
+ {
+  "id": "g1-vocab-body",
+  "grade": 1,
+  "subject": "vocab",
+  "title": {
+   "en": "Family and body",
+   "zh": "家人与身体"
+  },
+  "words": [
+   {
+    "id": "g1vf-1",
+    "word": "mom",
+    "zh": "妈妈",
+    "def": "a mother",
+    "example": "My ___ hugs me.",
+    "zhExample": "妈妈抱抱我。"
+   },
+   {
+    "id": "g1vf-2",
+    "word": "dad",
+    "zh": "爸爸",
+    "def": "a father",
+    "example": "My ___ cooks.",
+    "zhExample": "爸爸做饭。"
+   },
+   {
+    "id": "g1vf-3",
+    "word": "sister",
+    "zh": "姐妹",
+    "def": "a girl in your family",
+    "example": "My ___ is nice.",
+    "zhExample": "我的姐妹很友好。"
+   },
+   {
+    "id": "g1vf-4",
+    "word": "brother",
+    "zh": "兄弟",
+    "def": "a boy in your family",
+    "example": "My ___ plays ball.",
+    "zhExample": "我的兄弟打球。"
+   },
+   {
+    "id": "g1vf-5",
+    "word": "baby",
+    "zh": "婴儿",
+    "def": "a very young child",
+    "example": "The ___ is sleeping.",
+    "zhExample": "宝宝在睡觉。"
+   },
+   {
+    "id": "g1vf-6",
+    "word": "hand",
+    "zh": "手",
+    "def": "you use it to hold things",
+    "example": "Wash your ___.",
+    "zhExample": "洗手。"
+   },
+   {
+    "id": "g1vf-7",
+    "word": "eye",
+    "zh": "眼睛",
+    "def": "you see with it",
+    "example": "I close one ___.",
+    "zhExample": "我闭上一只眼睛。"
+   },
+   {
+    "id": "g1vf-8",
+    "word": "ear",
+    "zh": "耳朵",
+    "def": "you hear with it",
+    "example": "I have two ___.",
+    "zhExample": "我有两只耳朵。"
+   },
+   {
+    "id": "g1vf-9",
+    "word": "nose",
+    "zh": "鼻子",
+    "def": "you smell with it",
+    "example": "My ___ is cold.",
+    "zhExample": "我的鼻子很凉。"
+   },
+   {
+    "id": "g1vf-10",
+    "word": "mouth",
+    "zh": "嘴",
+    "def": "you eat with it",
+    "example": "Open your ___.",
+    "zhExample": "张开嘴。"
+   }
+  ]
+ },
+ {
+  "id": "g1-vocab-basics",
+  "grade": 1,
+  "subject": "vocab",
+  "title": {
+   "en": "Colours and numbers",
+   "zh": "颜色与数字"
+  },
+  "words": [
+   {
+    "id": "g1vc-1",
+    "word": "red",
+    "zh": "红色",
+    "def": "the colour of an apple",
+    "example": "The apple is ___.",
+    "zhExample": "苹果是红色的。"
+   },
+   {
+    "id": "g1vc-2",
+    "word": "blue",
+    "zh": "蓝色",
+    "def": "the colour of the sky",
+    "example": "The sky is ___.",
+    "zhExample": "天空是蓝色的。"
+   },
+   {
+    "id": "g1vc-3",
+    "word": "green",
+    "zh": "绿色",
+    "def": "the colour of grass",
+    "example": "The grass is ___.",
+    "zhExample": "草是绿色的。"
+   },
+   {
+    "id": "g1vc-4",
+    "word": "yellow",
+    "zh": "黄色",
+    "def": "the colour of the sun",
+    "example": "The sun is ___.",
+    "zhExample": "太阳是黄色的。"
+   },
+   {
+    "id": "g1vc-5",
+    "word": "one",
+    "zh": "一",
+    "def": "1",
+    "example": "I have ___ nose.",
+    "zhExample": "我有一个鼻子。"
+   },
+   {
+    "id": "g1vc-6",
+    "word": "two",
+    "zh": "二",
+    "def": "2",
+    "example": "I have ___ eyes.",
+    "zhExample": "我有两只眼睛。"
+   },
+   {
+    "id": "g1vc-7",
+    "word": "three",
+    "zh": "三",
+    "def": "3",
+    "example": "I see ___ birds.",
+    "zhExample": "我看到三只鸟。"
+   },
+   {
+    "id": "g1vc-8",
+    "word": "circle",
+    "zh": "圆形",
+    "def": "a round shape",
+    "example": "A ball is a ___.",
+    "zhExample": "球是圆形的。"
+   },
+   {
+    "id": "g1vc-9",
+    "word": "big",
+    "zh": "大的",
+    "def": "not small",
+    "example": "The bear is ___.",
+    "zhExample": "熊很大。"
+   },
+   {
+    "id": "g1vc-10",
+    "word": "small",
+    "zh": "小的",
+    "def": "not big",
+    "example": "The ant is ___.",
+    "zhExample": "蚂蚁很小。"
+   }
+  ]
+ }
+]

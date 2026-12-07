@@ -63,6 +63,35 @@ const DRAW = {
       s.append(poly(g.points.map(([a, b]) => [x + a * k, 50 + b * k])), text(step * (i + 0.5), 195, g.label));
     });
   },
+  // 指针钟面：h 时 m 分
+  clock: (s, f) => {
+    const cx = 180, cy = 110, r = 90, pol = (deg, len) => [cx + len * Math.sin(deg * Math.PI / 180), cy - len * Math.cos(deg * Math.PI / 180)];
+    s.append(el('circle', { cx, cy, r, class: 'shape' }));
+    for (let i = 1; i <= 12; i++) s.append(text(...pol(i * 30, r - 14).map((v, k) => (k ? v + 4 : v)), i));
+    s.append(line(cx, cy, ...pol(((f.h % 12) + f.m / 60) * 30, 40), 'ray'), el('line', { x1: cx, y1: cy, x2: pol(f.m * 6, 62)[0], y2: pol(f.m * 6, 62)[1], class: 'axis', 'stroke-width': 3 }), el('circle', { cx, cy, r: 4, class: 'bar-fill' }));
+  },
+  // 分数条：parts 等份，涂色 shaded 份
+  fracbar: (s, f) => {
+    const w = 300 / f.parts;
+    for (let i = 0; i < f.parts; i++) s.append(el('rect', { x: 30 + i * w, y: 80, width: w, height: 50, class: i < f.shaded ? 'bar-fill' : 'shape', style: 'stroke:var(--ink);stroke-width:2' }));
+  },
+  // 方格图：cells 是涂色格子的 [列, 行]
+  cells: (s, f) => {
+    const k = Math.min(300 / f.w, 170 / f.h), x0 = 180 - f.w * k / 2, y0 = 105 - f.h * k / 2;
+    for (let i = 0; i <= f.w; i++) s.append(line(x0 + i * k, y0, x0 + i * k, y0 + f.h * k, 'grid'));
+    for (let j = 0; j <= f.h; j++) s.append(line(x0, y0 + j * k, x0 + f.w * k, y0 + j * k, 'grid'));
+    for (const [c, r] of f.cells) s.append(el('rect', { x: x0 + c * k, y: y0 + r * k, width: k, height: k, class: 'bar-fill', style: 'stroke:var(--ink);stroke-width:1' }));
+  },
+  // 点阵：rows 行 cols 列
+  array: (s, f) => {
+    const k = Math.min(30, 300 / f.cols, 170 / f.rows), x0 = 180 - (f.cols - 1) * k / 2, y0 = 105 - (f.rows - 1) * k / 2;
+    for (let r = 0; r < f.rows; r++) for (let c = 0; c < f.cols; c++) s.append(el('circle', { cx: x0 + c * k, cy: y0 + r * k, r: k * 0.32, class: 'bar-fill' }));
+  },
+  // 对称图：points 在 100×100 内，axis 'v' 竖线 / 'h' 横线
+  sym: (s, f) => {
+    s.append(poly(f.points.map(([a, b]) => [130 + a * 1.0, 20 + b * 1.6])));
+    s.append(f.axis === 'h' ? line(110, 100, 250, 100, 'dash') : line(180, 10, 180, 190, 'dash'));
+  },
   line: (s, f) => {
     const a = axes(s, f.labels, f.values, f.title);
     s.append(el('polyline', { points: f.values.map((v, i) => `${a.x(i)},${a.y(v)}`).join(' '), class: 'ray' }));

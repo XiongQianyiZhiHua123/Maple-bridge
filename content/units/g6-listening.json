@@ -105,6 +105,57 @@
      "zh": "部分活动在户外。"
     },
     "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "Where is the field trip?",
+    "options": [
+     "the zoo",
+     "the heritage park",
+     "the museum",
+     "the lake"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "遗产公园。"
+    },
+    "level": 0,
+    "id": "listening-announcement-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What time does the bus leave?",
+    "options": [
+     "8:30",
+     "9:15",
+     "8:45",
+     "noon"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "8:45。"
+    },
+    "level": 0,
+    "id": "listening-announcement-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "When are permission forms due?",
+    "options": [
+     "Tuesday",
+     "Thursday",
+     "Monday",
+     "Friday"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "周二。"
+    },
+    "level": 0,
+    "id": "listening-announcement-b3"
    }
   ]
  },
@@ -213,6 +264,57 @@
      "zh": "按信号词排序。"
     },
     "level": 3
+   },
+   {
+    "type": "choice",
+    "prompt": "What do you do first?",
+    "options": [
+     "draw circles",
+     "fold your paper in half",
+     "write your name",
+     "colour blue"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "对折。"
+    },
+    "level": 0,
+    "id": "listening-directions-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do you write your name?",
+    "options": [
+     "bottom left",
+     "middle",
+     "top right corner",
+     "back of paper"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "右上角。"
+    },
+    "level": 0,
+    "id": "listening-directions-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which circle is coloured blue?",
+    "options": [
+     "the middle one",
+     "the first one",
+     "all of them",
+     "the last one"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "中间的。"
+    },
+    "level": 0,
+    "id": "listening-directions-b3"
    }
   ]
  },
@@ -342,6 +444,57 @@
     ],
     "level": 2,
     "frame": "I agree/disagree because… Another reason is…"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does the speaker want?",
+    "options": [
+     "shorter lunch",
+     "longer afternoon recess",
+     "more homework",
+     "no recess"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "延长课间。"
+    },
+    "level": 0,
+    "id": "listening-opinion-b1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What worry do some people have?",
+    "options": [
+     "too much noise",
+     "too much snow",
+     "losing class time",
+     "no friends"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "减少上课时间。"
+    },
+    "level": 0,
+    "id": "listening-opinion-b2"
+   },
+   {
+    "type": "choice",
+    "prompt": "The speaker’s final point is that…",
+    "options": [
+     "ten focused minutes can be better than twenty restless ones",
+     "recess is boring",
+     "teachers decide everything",
+     "students never listen"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "十分钟专注胜过二十分钟走神。"
+    },
+    "level": 0,
+    "id": "listening-opinion-b3"
    }
   ]
  }

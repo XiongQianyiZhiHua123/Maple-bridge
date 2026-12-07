@@ -1,0 +1,228 @@
+[
+ {
+  "id": "g1-writing-sentences",
+  "grade": 1,
+  "subject": "writing",
+  "title": {
+   "en": "Writing sentences",
+   "zh": "写句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is correct?",
+    "options": [
+     "I like my cat.",
+     "i like my cat",
+     "I like my cat",
+     "I like my Cat."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Capital letter and period.",
+     "zh": "大写和句号。"
+    },
+    "level": 1,
+    "id": "g1wsn-1"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "tokens": [
+     "I",
+     "see",
+     "a",
+     "bird."
+    ],
+    "explain": {
+     "en": "A sentence.",
+     "zh": "排句子。"
+    },
+    "level": 1,
+    "id": "g1wsn-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word fits: “I have a ___.”",
+    "options": [
+     "run",
+     "dog",
+     "blue",
+     "happy"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A thing.",
+     "zh": "名词。"
+    },
+    "level": 1,
+    "id": "g1wsn-3"
+   },
+   {
+    "type": "write",
+    "prompt": "Write five sentences about something you like.",
+    "zh": {
+     "zh": "写五句话介绍你喜欢的东西"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote five sentences.",
+      "zh": "写了五句"
+     },
+     {
+      "en": "I used capital letters.",
+      "zh": "用了大写"
+     },
+     {
+      "en": "I used periods.",
+      "zh": "用了句号"
+     }
+    ],
+    "id": "g1wsn-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "A sentence ends with…",
+    "options": [
+     "a number",
+     "a period",
+     "a colour",
+     "a space"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Period.",
+     "zh": "句号。"
+    },
+    "level": 1,
+    "id": "g1-writing-sentences-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word starts with a capital letter?",
+    "options": [
+     "mia",
+     "mIa",
+     "Mia",
+     "miA"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Names start with capitals.",
+     "zh": "人名大写。"
+    },
+    "level": 1,
+    "id": "g1-writing-sentences-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-writing-story",
+  "grade": 1,
+  "subject": "writing",
+  "title": {
+   "en": "My day",
+   "zh": "我的一天"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which word tells when?",
+    "options": [
+     "morning",
+     "happy",
+     "blue",
+     "big"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Time word.",
+     "zh": "时间词。"
+    },
+    "level": 1,
+    "id": "g1wd-1"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the sentences in order.",
+    "tokens": [
+     "I wake up.",
+     "I eat breakfast.",
+     "I go to school.",
+     "I go to bed."
+    ],
+    "explain": {
+     "en": "A day in order.",
+     "zh": "按顺序。"
+    },
+    "level": 1,
+    "id": "g1wd-2"
+   },
+   {
+    "type": "write",
+    "prompt": "Write five sentences about your day.",
+    "zh": {
+     "zh": "写五句话说说你的一天"
+    },
+    "level": 2,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 5
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote five sentences.",
+      "zh": "写了五句"
+     },
+     {
+      "en": "They are in order.",
+      "zh": "按顺序"
+     },
+     {
+      "en": "I used capitals and periods.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1wd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word comes first?",
+    "options": [
+     "last",
+     "first",
+     "then",
+     "finally"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First begins the story.",
+     "zh": "先。"
+    },
+    "level": 1,
+    "id": "g1-writing-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is in order? ",
+    "options": [
+     "I go to school. I wake up. I eat.",
+     "I eat. I go to school. I wake up.",
+     "I wake up. I eat. I go to school."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Morning order.",
+     "zh": "按晨间顺序。"
+    },
+    "level": 1,
+    "id": "g1-writing-story-p2"
+   }
+  ]
+ }
+]

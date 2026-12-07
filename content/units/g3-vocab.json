@@ -1,0 +1,366 @@
+[
+ {
+  "id": "g3-vocab-school",
+  "grade": 3,
+  "subject": "vocab",
+  "title": {
+   "en": "At school",
+   "zh": "在学校"
+  },
+  "words": [
+   {
+    "id": "g3vs-1",
+    "word": "teacher",
+    "zh": "老师",
+    "def": "a person who helps you learn",
+    "example": "My ___ reads us a story.",
+    "zhExample": "老师给我们读故事。"
+   },
+   {
+    "id": "g3vs-2",
+    "word": "classmate",
+    "zh": "同班同学",
+    "def": "a student in your class",
+    "example": "My ___ shared a pencil with me.",
+    "zhExample": "我的同学借给我一支铅笔。"
+   },
+   {
+    "id": "g3vs-3",
+    "word": "desk",
+    "zh": "课桌",
+    "def": "a table where you work at school",
+    "example": "I keep my book on my ___.",
+    "zhExample": "我把书放在课桌上。"
+   },
+   {
+    "id": "g3vs-4",
+    "word": "library",
+    "zh": "图书馆",
+    "def": "a place with many books to borrow",
+    "example": "We go to the ___ on Tuesday.",
+    "zhExample": "我们周二去图书馆。"
+   },
+   {
+    "id": "g3vs-5",
+    "word": "lunch",
+    "zh": "午饭",
+    "def": "the meal you eat in the middle of the day",
+    "example": "I eat ___ at noon.",
+    "zhExample": "我中午吃午饭。"
+   },
+   {
+    "id": "g3vs-6",
+    "word": "bus",
+    "zh": "公共汽车",
+    "def": "a big vehicle that carries many people",
+    "example": "The school ___ is yellow.",
+    "zhExample": "校车是黄色的。"
+   },
+   {
+    "id": "g3vs-7",
+    "word": "gym",
+    "zh": "体育馆",
+    "def": "a large room for sports",
+    "example": "We play games in the ___.",
+    "zhExample": "我们在体育馆玩游戏。"
+   },
+   {
+    "id": "g3vs-8",
+    "word": "playground",
+    "zh": "操场",
+    "def": "an outdoor place for play",
+    "example": "Children run on the ___.",
+    "zhExample": "孩子们在操场上跑。"
+   },
+   {
+    "id": "g3vs-9",
+    "word": "backpack",
+    "zh": "书包",
+    "def": "a bag you carry on your back",
+    "example": "I put my lunch in my ___.",
+    "zhExample": "我把午饭放进书包。"
+   },
+   {
+    "id": "g3vs-10",
+    "word": "lesson",
+    "zh": "课",
+    "def": "a time when you learn something",
+    "example": "Today’s ___ is about plants.",
+    "zhExample": "今天的课讲植物。"
+   }
+  ]
+ },
+ {
+  "id": "g3-vocab-community",
+  "grade": 3,
+  "subject": "vocab",
+  "title": {
+   "en": "In the community",
+   "zh": "在社区"
+  },
+  "words": [
+   {
+    "id": "g3vc-1",
+    "word": "neighbour",
+    "zh": "邻居",
+    "def": "a person who lives near you",
+    "example": "My ___ waves every morning.",
+    "zhExample": "我的邻居每天早上招手。"
+   },
+   {
+    "id": "g3vc-2",
+    "word": "store",
+    "zh": "商店",
+    "def": "a place where you buy things",
+    "example": "We bought milk at the ___.",
+    "zhExample": "我们在商店买了牛奶。"
+   },
+   {
+    "id": "g3vc-3",
+    "word": "hospital",
+    "zh": "医院",
+    "def": "a place where sick people get care",
+    "example": "The doctor works at the ___.",
+    "zhExample": "医生在医院工作。"
+   },
+   {
+    "id": "g3vc-4",
+    "word": "park",
+    "zh": "公园",
+    "def": "an outdoor place with grass and trees",
+    "example": "We had a picnic in the ___.",
+    "zhExample": "我们在公园野餐。"
+   },
+   {
+    "id": "g3vc-5",
+    "word": "street",
+    "zh": "街道",
+    "def": "a road in a town or city",
+    "example": "Look both ways before you cross the ___.",
+    "zhExample": "过街前要看两边。"
+   },
+   {
+    "id": "g3vc-6",
+    "word": "farm",
+    "zh": "农场",
+    "def": "land where people grow food or keep animals",
+    "example": "Cows live on the ___.",
+    "zhExample": "奶牛住在农场。"
+   },
+   {
+    "id": "g3vc-7",
+    "word": "market",
+    "zh": "市场",
+    "def": "a place where people buy and sell food",
+    "example": "We buy vegetables at the ___.",
+    "zhExample": "我们在市场买蔬菜。"
+   },
+   {
+    "id": "g3vc-8",
+    "word": "bridge",
+    "zh": "桥",
+    "def": "a structure that crosses a river",
+    "example": "The car crossed the ___.",
+    "zhExample": "车子过了桥。"
+   },
+   {
+    "id": "g3vc-9",
+    "word": "firefighter",
+    "zh": "消防员",
+    "def": "a person who puts out fires",
+    "example": "The ___ drove the red truck.",
+    "zhExample": "消防员开着红色的车。"
+   },
+   {
+    "id": "g3vc-10",
+    "word": "helper",
+    "zh": "帮手",
+    "def": "a person who helps others",
+    "example": "The class ___ hands out papers.",
+    "zhExample": "班级小帮手发作业纸。"
+   }
+  ]
+ },
+ {
+  "id": "g3-vocab-nature",
+  "grade": 3,
+  "subject": "vocab",
+  "title": {
+   "en": "Weather and nature",
+   "zh": "天气与自然"
+  },
+  "words": [
+   {
+    "id": "g3vn-1",
+    "word": "season",
+    "zh": "季节",
+    "def": "one of four parts of the year",
+    "example": "Winter is my favourite ___.",
+    "zhExample": "冬天是我最喜欢的季节。"
+   },
+   {
+    "id": "g3vn-2",
+    "word": "snow",
+    "zh": "雪",
+    "def": "white flakes that fall when it is cold",
+    "example": "The ___ covered the yard.",
+    "zhExample": "雪盖住了院子。"
+   },
+   {
+    "id": "g3vn-3",
+    "word": "rain",
+    "zh": "雨",
+    "def": "water that falls from clouds",
+    "example": "We stayed inside because of the ___.",
+    "zhExample": "因为下雨我们待在屋里。"
+   },
+   {
+    "id": "g3vn-4",
+    "word": "wind",
+    "zh": "风",
+    "def": "air that moves",
+    "example": "The ___ blew my hat off.",
+    "zhExample": "风把我的帽子吹掉了。"
+   },
+   {
+    "id": "g3vn-5",
+    "word": "cloud",
+    "zh": "云",
+    "def": "a white or grey shape in the sky",
+    "example": "A big ___ covered the sun.",
+    "zhExample": "一朵大云遮住了太阳。"
+   },
+   {
+    "id": "g3vn-6",
+    "word": "forest",
+    "zh": "森林",
+    "def": "a large area with many trees",
+    "example": "Deer live in the ___.",
+    "zhExample": "鹿住在森林里。"
+   },
+   {
+    "id": "g3vn-7",
+    "word": "river",
+    "zh": "河",
+    "def": "a long stream of water",
+    "example": "The ___ flows to the lake.",
+    "zhExample": "河水流向湖里。"
+   },
+   {
+    "id": "g3vn-8",
+    "word": "lake",
+    "zh": "湖",
+    "def": "a large area of water with land around it",
+    "example": "We swam in the ___.",
+    "zhExample": "我们在湖里游泳。"
+   },
+   {
+    "id": "g3vn-9",
+    "word": "bird",
+    "zh": "鸟",
+    "def": "an animal with feathers and wings",
+    "example": "A ___ sang in the tree.",
+    "zhExample": "一只鸟在树上唱歌。"
+   },
+   {
+    "id": "g3vn-10",
+    "word": "flower",
+    "zh": "花",
+    "def": "the colourful part of a plant",
+    "example": "She picked a yellow ___.",
+    "zhExample": "她摘了一朵黄花。"
+   }
+  ]
+ },
+ {
+  "id": "g3-vocab-reading",
+  "grade": 3,
+  "subject": "vocab",
+  "title": {
+   "en": "Reading and writing",
+   "zh": "读与写"
+  },
+  "words": [
+   {
+    "id": "g3vr-1",
+    "word": "story",
+    "zh": "故事",
+    "def": "a tale about people or animals",
+    "example": "Dad read me a ___ before bed.",
+    "zhExample": "爸爸睡前给我读故事。"
+   },
+   {
+    "id": "g3vr-2",
+    "word": "page",
+    "zh": "页",
+    "def": "one side of a sheet in a book",
+    "example": "Turn to the next ___.",
+    "zhExample": "翻到下一页。"
+   },
+   {
+    "id": "g3vr-3",
+    "word": "word",
+    "zh": "单词",
+    "def": "a sound or letters that mean something",
+    "example": "I learned a new ___.",
+    "zhExample": "我学了一个新单词。"
+   },
+   {
+    "id": "g3vr-4",
+    "word": "sentence",
+    "zh": "句子",
+    "def": "a group of words that tells a complete idea",
+    "example": "Start each ___ with a capital letter.",
+    "zhExample": "每个句子都以大写字母开头。"
+   },
+   {
+    "id": "g3vr-5",
+    "word": "picture",
+    "zh": "图画",
+    "def": "a drawing or photo",
+    "example": "The ___ shows a red barn.",
+    "zhExample": "图画里有一个红谷仓。"
+   },
+   {
+    "id": "g3vr-6",
+    "word": "letter",
+    "zh": "字母 / 信",
+    "def": "a symbol in a word; also a written message",
+    "example": "The first ___ of my name is M.",
+    "zhExample": "我名字的第一个字母是 M。"
+   },
+   {
+    "id": "g3vr-7",
+    "word": "spell",
+    "zh": "拼写",
+    "def": "to say or write the letters of a word",
+    "example": "Can you ___ your name?",
+    "zhExample": "你会拼你的名字吗？"
+   },
+   {
+    "id": "g3vr-8",
+    "word": "idea",
+    "zh": "想法",
+    "def": "a thought or plan",
+    "example": "I have a good ___ for my story.",
+    "zhExample": "我有个好故事点子。"
+   },
+   {
+    "id": "g3vr-9",
+    "word": "begin",
+    "zh": "开始",
+    "def": "to start",
+    "example": "Let us ___ the lesson.",
+    "zhExample": "我们开始上课吧。"
+   },
+   {
+    "id": "g3vr-10",
+    "word": "tell",
+    "zh": "告诉",
+    "def": "to say something to someone",
+    "example": "Please ___ me what happened.",
+    "zhExample": "请告诉我发生了什么。"
+   }
+  ]
+ }
+]

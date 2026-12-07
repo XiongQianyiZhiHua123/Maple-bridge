@@ -1,0 +1,153 @@
+[
+ {
+  "id": "g4-speaking-daily",
+  "grade": 4,
+  "subject": "speaking",
+  "title": {
+   "en": "Everyday talk",
+   "zh": "日常口语"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Introduce yourself to a new classmate and ask them one question.",
+    "zh": {
+     "zh": "向新同学自我介绍并提一个问题"
+    },
+    "selfCheck": [
+     {
+      "en": "I said my name and one fact.",
+      "zh": "说了名字和一件事"
+     },
+     {
+      "en": "I asked a question.",
+      "zh": "问了问题"
+     }
+    ],
+    "level": 1,
+    "id": "g4sd-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Ask your teacher to explain something again, politely.",
+    "zh": {
+     "zh": "礼貌请老师再讲一遍"
+    },
+    "selfCheck": [
+     {
+      "en": "I said “Excuse me” or “Could you…”.",
+      "zh": "用了礼貌用语"
+     }
+    ],
+    "level": 1,
+    "id": "g4sd-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell a friend what you did on the weekend. Use first, then and finally.",
+    "zh": {
+     "zh": "讲周末做了什么，用顺序词"
+    },
+    "selfCheck": [
+     {
+      "en": "I used order words.",
+      "zh": "用了顺序词"
+     },
+     {
+      "en": "I spoke in the past tense.",
+      "zh": "用了过去式"
+     }
+    ],
+    "level": 2,
+    "id": "g4sd-3"
+   },
+   {
+    "type": "speak",
+    "prompt": "Phone a friend and invite them to play. Say the day and the time.",
+    "zh": {
+     "zh": "打电话邀请朋友玩，说日期和时间"
+    },
+    "selfCheck": [
+     {
+      "en": "I greeted and said why I called.",
+      "zh": "问好并说明来意"
+     },
+     {
+      "en": "I gave a day and time.",
+      "zh": "说了日期时间"
+     }
+    ],
+    "level": 2,
+    "id": "g4sd-4"
+   }
+  ]
+ },
+ {
+  "id": "g4-speaking-present",
+  "grade": 4,
+  "subject": "speaking",
+  "title": {
+   "en": "Presenting",
+   "zh": "演讲与讲解"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Give a one-minute talk about your favourite animal. Say two facts.",
+    "zh": {
+     "zh": "一分钟讲最喜欢的动物，说两个事实"
+    },
+    "selfCheck": [
+     {
+      "en": "I had an opening and a closing.",
+      "zh": "有开头和结尾"
+     },
+     {
+      "en": "I spoke clearly and not too fast.",
+      "zh": "清楚、速度适中"
+     }
+    ],
+    "level": 2,
+    "id": "g4sp-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Show someone how to do something simple, like making a paper plane. Explain each step.",
+    "zh": {
+     "zh": "演示一个简单步骤，如折纸飞机"
+    },
+    "selfCheck": [
+     {
+      "en": "I used first, next and last.",
+      "zh": "用了顺序词"
+     },
+     {
+      "en": "My steps were in the right order.",
+      "zh": "步骤顺序正确"
+     }
+    ],
+    "level": 2,
+    "id": "g4sp-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell the class about a time you helped someone.",
+    "zh": {
+     "zh": "讲一次帮助别人的经历"
+    },
+    "selfCheck": [
+     {
+      "en": "I said who, where and what happened.",
+      "zh": "说了人物地点事件"
+     },
+     {
+      "en": "I said how I felt.",
+      "zh": "说了感受"
+     }
+    ],
+    "level": 3,
+    "id": "g4sp-3"
+   }
+  ]
+ }
+]

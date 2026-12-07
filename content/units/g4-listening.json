@@ -1,0 +1,481 @@
+[
+ {
+  "id": "g4-listening-bus",
+  "grade": 4,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: School bus rules",
+   "zh": "听力：校车规则"
+  },
+  "passage": {
+   "title": "School Bus Rules",
+   "sentences": [
+    "Good morning, everyone.",
+    "Please wait at the bus stop until the bus comes to a full stop.",
+    "Find a seat quickly and keep your backpack on your lap.",
+    "Use quiet voices so the driver can concentrate.",
+    "When you get off, wait for the driver’s signal before crossing the road."
+   ],
+   "summary": {
+    "zh": "校车规则：停稳再上车，背包放腿上，小声说话，下车等司机信号再过马路。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "When may students get on the bus?",
+    "options": [
+     "after it comes to a full stop",
+     "while it is moving",
+     "before it arrives",
+     "only in the afternoon"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Listen for “full stop”.",
+     "zh": "等车停稳。"
+    },
+    "level": 1,
+    "id": "g4lb-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where should backpacks go?",
+    "options": [
+     "in the aisle",
+     "on your lap",
+     "out the window",
+     "under the driver’s seat"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Keep them on your lap.",
+     "zh": "放腿上。"
+    },
+    "level": 1,
+    "id": "g4lb-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why should students use quiet voices?",
+    "options": [
+     "because it is bedtime",
+     "to save energy",
+     "so the driver can concentrate",
+     "so they can sleep"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The driver must concentrate.",
+     "zh": "让司机专心。"
+    },
+    "level": 2,
+    "id": "g4lb-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students wait for before crossing the road?",
+    "options": [
+     "the driver’s signal",
+     "a friend",
+     "a traffic cone",
+     "the next bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Wait for the signal.",
+     "zh": "司机的信号。"
+    },
+    "level": 1,
+    "id": "g4lb-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who should students listen to when crossing the road?",
+    "options": [
+     "the principal",
+     "the driver",
+     "a classmate",
+     "nobody"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The driver gives the signal.",
+     "zh": "司机。"
+    },
+    "level": 1,
+    "id": "g4lb-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the first rule about the bus stop?",
+    "options": [
+     "wait until the bus stops",
+     "run to the bus",
+     "stand on the road",
+     "bring a pet"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Wait until full stop.",
+     "zh": "等车停稳。"
+    },
+    "level": 2,
+    "id": "g4lb-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students keep on their lap?",
+    "options": [
+     "a pet",
+     "their backpack",
+     "a book on the floor",
+     "a snack"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "背包。"
+    },
+    "level": 1,
+    "id": "g4-listening-bus-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who is giving this talk?",
+    "options": [
+     "a cartoon",
+     "a bird",
+     "a school staff member",
+     "a baby"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Rules.",
+     "zh": "学校人员。"
+    },
+    "level": 1,
+    "id": "g4-listening-bus-p2"
+   }
+  ]
+ },
+ {
+  "id": "g4-listening-announce",
+  "grade": 4,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: Morning announcements",
+   "zh": "听力：晨间通知"
+  },
+  "passage": {
+   "title": "Morning Announcements",
+   "sentences": [
+    "Good morning, Grade 4 students.",
+    "Tomorrow is Picture Day, so please wear a clean shirt.",
+    "The book fair opens in the library on Wednesday at nine o’clock.",
+    "Hot lunch this Friday is pizza.",
+    "Please return your permission slip to your teacher by Thursday."
+   ],
+   "summary": {
+    "zh": "晨间通知：明天拍照，周三书展，周五披萨，周四前交同意书。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What is happening tomorrow?",
+    "options": [
+     "Picture Day",
+     "a field trip",
+     "a hockey game",
+     "a test"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Listen for tomorrow.",
+     "zh": "明天拍照日。"
+    },
+    "level": 1,
+    "id": "g4la-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where is the book fair?",
+    "options": [
+     "in the gym",
+     "in the library",
+     "on the bus",
+     "outside"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It opens in the library.",
+     "zh": "图书馆。"
+    },
+    "level": 2,
+    "id": "g4la-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is hot lunch on Friday?",
+    "options": [
+     "soup",
+     "pasta",
+     "pizza",
+     "sandwiches"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Pizza.",
+     "zh": "披萨。"
+    },
+    "level": 1,
+    "id": "g4la-3"
+   },
+   {
+    "type": "input",
+    "prompt": "By which day must the permission slip be returned?",
+    "accept": [
+     "thursday"
+    ],
+    "explain": {
+     "en": "The slip is due Thursday.",
+     "zh": "周四前交。"
+    },
+    "level": 2,
+    "id": "g4la-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students wear tomorrow?",
+    "options": [
+     "a clean shirt",
+     "a costume",
+     "a hat",
+     "a coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Picture Day.",
+     "zh": "干净衬衫。"
+    },
+    "level": 1,
+    "id": "g4la-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "When does the book fair open?",
+    "options": [
+     "Friday at noon",
+     "Monday morning",
+     "Wednesday at nine",
+     "Thursday at three"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Wednesday at nine o’clock.",
+     "zh": "周三九点。"
+    },
+    "level": 1,
+    "id": "g4la-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which grade is addressed?",
+    "options": [
+     "Grade 1",
+     "Grade 4",
+     "Grade 6",
+     "Kindergarten"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "四年级。"
+    },
+    "level": 1,
+    "id": "g4-listening-announce-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should students bring back by Thursday?",
+    "options": [
+     "a lunch",
+     "a coat",
+     "a permission slip",
+     "a book"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "同意书。"
+    },
+    "level": 1,
+    "id": "g4-listening-announce-p2"
+   }
+  ]
+ },
+ {
+  "id": "g4-listening-winter",
+  "grade": 4,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: Winter safety",
+   "zh": "听力：冬季安全"
+  },
+  "passage": {
+   "title": "Winter Safety",
+   "sentences": [
+    "When the temperature drops, dress in layers.",
+    "Wear a warm hat, mitts and a scarf to protect your face.",
+    "Do not stay outside too long when the wind is strong.",
+    "If your fingers feel numb, go inside and warm them slowly.",
+    "Always tell an adult where you are going."
+   ],
+   "summary": {
+    "zh": "冬季安全：穿多层，戴帽手套围巾，风大少待，手指发麻回屋慢慢暖，告诉大人去哪。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What should you wear when it is cold?",
+    "options": [
+     "layers of clothes",
+     "only a T-shirt",
+     "a swimsuit",
+     "sandals"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Dress in layers.",
+     "zh": "穿多层。"
+    },
+    "level": 1,
+    "id": "g4lw-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you do if your fingers feel numb?",
+    "options": [
+     "rub them with snow",
+     "go inside and warm them slowly",
+     "ignore it",
+     "run faster"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Warm them slowly.",
+     "zh": "回屋慢慢暖。"
+    },
+    "level": 1,
+    "id": "g4lw-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you tell an adult?",
+    "options": [
+     "your favourite colour",
+     "your lunch menu",
+     "where you are going",
+     "the time of the show"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Always tell where.",
+     "zh": "告诉去哪。"
+    },
+    "level": 2,
+    "id": "g4lw-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is the speaker’s main purpose?",
+    "options": [
+     "to teach how to stay safe in the cold",
+     "to sell coats",
+     "to tell a funny story",
+     "to announce a game"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It gives safety advice.",
+     "zh": "给安全建议。"
+    },
+    "level": 1,
+    "id": "g4lw-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should you wear to protect your face?",
+    "options": [
+     "sandals",
+     "a scarf",
+     "sunglasses",
+     "a swimsuit"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A scarf.",
+     "zh": "围巾。"
+    },
+    "level": 1,
+    "id": "g4lw-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "When should you NOT stay outside long?",
+    "options": [
+     "when the wind is strong",
+     "when it is sunny",
+     "at lunch",
+     "after supper"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Strong wind.",
+     "zh": "风大时。"
+    },
+    "level": 1,
+    "id": "g4lw-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "When should you go inside?",
+    "options": [
+     "when it is sunny",
+     "when your fingers feel numb",
+     "at lunch",
+     "at bedtime only"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "发麻。"
+    },
+    "level": 1,
+    "id": "g4-listening-winter-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What helps in cold weather?",
+    "options": [
+     "a swimsuit",
+     "sandals",
+     "a hat and mitts",
+     "sunglasses"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "帽子手套。"
+    },
+    "level": 1,
+    "id": "g4-listening-winter-p2"
+   }
+  ]
+ }
+]

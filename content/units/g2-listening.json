@@ -1,0 +1,324 @@
+[
+ {
+  "id": "g2-listening-directions",
+  "grade": 2,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: Directions",
+   "zh": "听力：指令"
+  },
+  "passage": {
+   "title": "Directions",
+   "sentences": [
+    "Listen carefully.",
+    "First, take out a piece of paper.",
+    "Next, write your name at the top.",
+    "Then draw a big sun.",
+    "Last, colour the sun yellow."
+   ],
+   "summary": {
+    "zh": "听指令：拿纸，写名字，画太阳，涂黄色。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do you take out first?",
+    "options": [
+     "a piece of paper",
+     "a ball",
+     "a book",
+     "a coat"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "纸。"
+    },
+    "level": 1,
+    "id": "g2ld-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where do you write your name?",
+    "options": [
+     "at the bottom",
+     "at the top",
+     "on the desk",
+     "on the wall"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "顶部。"
+    },
+    "level": 1,
+    "id": "g2ld-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do you draw?",
+    "options": [
+     "a moon",
+     "a tree",
+     "a sun",
+     "a cat"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "太阳。"
+    },
+    "level": 1,
+    "id": "g2ld-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour is the sun?",
+    "options": [
+     "yellow",
+     "blue",
+     "green",
+     "pink"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "黄色。"
+    },
+    "level": 1,
+    "id": "g2ld-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour is the sun?",
+    "options": [
+     "blue",
+     "yellow",
+     "green",
+     "purple"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "黄色。"
+    },
+    "level": 1,
+    "id": "g2-listening-directions-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do you do last?",
+    "options": [
+     "write your name",
+     "take out paper",
+     "colour the sun",
+     "draw a moon"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "涂色。"
+    },
+    "level": 1,
+    "id": "g2-listening-directions-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is used to write?",
+    "options": [
+     "a spoon",
+     "a shoe",
+     "a drum",
+     "a pencil"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Common sense.",
+     "zh": "铅笔。"
+    },
+    "level": 1,
+    "id": "g2-listening-directions-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many steps are there after “Listen carefully”?",
+    "options": [
+     "4",
+     "2",
+     "6",
+     "8"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Count the steps.",
+     "zh": "四步。"
+    },
+    "level": 1,
+    "id": "g2-listening-directions-p4"
+   }
+  ]
+ },
+ {
+  "id": "g2-listening-story",
+  "grade": 2,
+  "subject": "listening",
+  "title": {
+   "en": "Listening: A short story",
+   "zh": "听力：小故事"
+  },
+  "passage": {
+   "title": "The Little Duck",
+   "sentences": [
+    "A little duck lost her mother at the pond.",
+    "She quacked and quacked.",
+    "A kind frog heard her.",
+    "He showed her the way around the reeds.",
+    "Soon the duck saw her mother and swam to her."
+   ],
+   "summary": {
+    "zh": "小鸭在池塘走失，青蛙听到后带路，小鸭找到妈妈。"
+   },
+   "listenOnly": true
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Where was the little duck?",
+    "options": [
+     "at school",
+     "at the pond",
+     "in a car",
+     "in a house"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "池塘。"
+    },
+    "level": 1,
+    "id": "g2ls-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who helped the duck?",
+    "options": [
+     "a bear",
+     "a cow",
+     "a frog",
+     "a bird"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "青蛙。"
+    },
+    "level": 1,
+    "id": "g2ls-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "How did the frog help?",
+    "options": [
+     "he showed her the way",
+     "he gave her food",
+     "he ran away",
+     "he slept"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "指路。"
+    },
+    "level": 1,
+    "id": "g2ls-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What happened at the end?",
+    "options": [
+     "the duck got lost",
+     "the duck found her mother",
+     "the frog left",
+     "it rained"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "找到妈妈。"
+    },
+    "level": 1,
+    "id": "g2ls-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What sound does the duck make?",
+    "options": [
+     "moo",
+     "quack",
+     "woof",
+     "meow"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "呱呱。"
+    },
+    "level": 1,
+    "id": "g2-listening-story-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who is the little duck looking for?",
+    "options": [
+     "a frog",
+     "a fish",
+     "her mother",
+     "a friend"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "妈妈。"
+    },
+    "level": 1,
+    "id": "g2-listening-story-p2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does the duck swim at the end?",
+    "options": [
+     "to the shore",
+     "to the bus",
+     "to the school",
+     "to her mother"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "向妈妈。"
+    },
+    "level": 1,
+    "id": "g2-listening-story-p3"
+   },
+   {
+    "type": "choice",
+    "prompt": "The frog is…",
+    "options": [
+     "kind",
+     "unkind",
+     "angry",
+     "sleepy"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "He helps her.",
+     "zh": "友善。"
+    },
+    "level": 1,
+    "id": "g2-listening-story-p4"
+   }
+  ]
+ }
+]

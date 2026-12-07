@@ -77,3 +77,9 @@ iframe.tracker{height:calc(100vh - 110px - env(safe-area-inset-top) - env(safe-a
 @media (max-width:400px){body{font-size:16px}main{padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}button,.button{padding:8px 12px}.card,.passage{padding:14px}.bar-label{min-width:0;flex-basis:100%}}
 @media (min-width:700px) and (min-height:700px){body{font-size:19px}}
 @media (min-width:1000px){main{max-width:900px}main:has(.grid){max-width:1180px}}
+
+.qhead{display:flex;align-items:flex-start;gap:10px}.qhead h2{flex:1;margin:0 0 8px}
+.speaker{flex:none;min-width:48px;min-height:48px;font-size:1.4rem;border-radius:50%}
+.gw{border-bottom:2px dotted var(--accent,#2f6f4f);cursor:pointer}
+.gloss{background:#fff8dc;border:1px solid #e3d28a;border-radius:12px;padding:10px 12px;margin:6px 0}
+.gloss:empty{display:none}.gloss{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}.gloss>span:first-child{flex:1}.gloss button{flex:none;padding:2px 10px;min-height:0}

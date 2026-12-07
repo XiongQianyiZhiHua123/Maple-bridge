@@ -1,0 +1,1756 @@
+[
+ {
+  "id": "g4-math-placevalue",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Numbers to 10 000",
+   "zh": "一万以内的数"
+  },
+  "items": [
+   {
+    "id": "g4pv-1",
+    "type": "gen",
+    "gen": "g4Place",
+    "level": 1
+   },
+   {
+    "id": "g4pv-2",
+    "type": "gen",
+    "gen": "g4Place",
+    "level": 2
+   },
+   {
+    "id": "g4pv-3",
+    "type": "gen",
+    "gen": "g4Place",
+    "level": 2
+   },
+   {
+    "id": "g4pv-4",
+    "type": "gen",
+    "gen": "g4Place",
+    "level": 3
+   },
+   {
+    "id": "g4pv-5",
+    "type": "choice",
+    "prompt": "Which number is the greatest?",
+    "options": [
+     "4,038",
+     "4,308",
+     "3,840",
+     "4,083"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is 4,308.",
+     "zh": "先比千位，再比百位。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4pv-6",
+    "type": "choice",
+    "prompt": "Which number is “six thousand two hundred five”?",
+    "options": [
+     "6,250",
+     "6,025",
+     "6,205",
+     "625"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is 6,205.",
+     "zh": "六千二百零五。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4pv-7",
+    "type": "order",
+    "prompt": "Put these in order from least to greatest.",
+    "tokens": [
+     "1,205",
+     "1,502",
+     "2,015",
+     "2,150"
+    ],
+    "explain": {
+     "en": "Compare thousands first, then hundreds.",
+     "zh": "先比千位再比百位。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4pv-8",
+    "type": "input",
+    "mode": "number",
+    "prompt": "5,000 + 300 + 7 = ?",
+    "accept": [
+     "5307"
+    ],
+    "explain": {
+     "en": "Add the place values.",
+     "zh": "把各位上的数相加。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4pv-9",
+    "type": "input",
+    "mode": "number",
+    "prompt": "What is 1 000 more than 7 450?",
+    "accept": [
+     "8450"
+    ],
+    "explain": {
+     "en": "Only the thousands digit changes.",
+     "zh": "只有千位加 1。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-math-addsub",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Adding and subtracting",
+   "zh": "加法与减法"
+  },
+  "items": [
+   {
+    "id": "g4as-1",
+    "type": "gen",
+    "gen": "g4AddSub",
+    "level": 1
+   },
+   {
+    "id": "g4as-2",
+    "type": "gen",
+    "gen": "g4AddSub",
+    "level": 2
+   },
+   {
+    "id": "g4as-3",
+    "type": "gen",
+    "gen": "g4AddSub",
+    "level": 2
+   },
+   {
+    "id": "g4as-4",
+    "type": "gen",
+    "gen": "g4AddSub",
+    "level": 3
+   },
+   {
+    "id": "g4as-5",
+    "type": "choice",
+    "prompt": "Which is the best estimate of 498 + 305?",
+    "options": [
+     "700",
+     "800",
+     "900",
+     "1,000"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is 800.",
+     "zh": "约等于 500 + 300。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4as-6",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A school has 1,248 books and gets 365 more. How many books now?",
+    "accept": [
+     "1613"
+    ],
+    "explain": {
+     "en": "1,248 + 365.",
+     "zh": "1,248 + 365。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4as-7",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A store had 2,500 apples and sold 1,375. How many are left?",
+    "accept": [
+     "1125"
+    ],
+    "explain": {
+     "en": "2,500 − 1,375.",
+     "zh": "2,500 − 1,375。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g4as-8",
+    "type": "choice",
+    "prompt": "Which is the best estimate of 3,912 − 2,087?",
+    "options": [
+     "2,000",
+     "1,000",
+     "3,000",
+     "6,000"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 2,000.",
+     "zh": "约等于 4,000 − 2,000。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-math-multiply",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Multiplication",
+   "zh": "乘法"
+  },
+  "items": [
+   {
+    "id": "g4mu-1",
+    "type": "gen",
+    "gen": "g4Times",
+    "level": 1
+   },
+   {
+    "id": "g4mu-2",
+    "type": "gen",
+    "gen": "g4Times",
+    "level": 1
+   },
+   {
+    "id": "g4mu-3",
+    "type": "gen",
+    "gen": "g4Mult2",
+    "level": 2
+   },
+   {
+    "id": "g4mu-4",
+    "type": "gen",
+    "gen": "g4Mult2",
+    "level": 2
+   },
+   {
+    "id": "g4mu-5",
+    "type": "gen",
+    "gen": "g4Mult2",
+    "level": 3
+   },
+   {
+    "id": "g4mu-6",
+    "type": "choice",
+    "prompt": "What is any number multiplied by 0?",
+    "options": [
+     "0",
+     "the number itself",
+     "1"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 0.",
+     "zh": "任何数乘 0 得 0。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4mu-7",
+    "type": "choice",
+    "prompt": "What is any number multiplied by 1?",
+    "options": [
+     "0",
+     "the number itself",
+     "1"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is the number itself.",
+     "zh": "任何数乘 1 不变。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4mu-8",
+    "type": "input",
+    "mode": "number",
+    "prompt": "6 boxes each hold 24 pencils. How many pencils altogether?",
+    "accept": [
+     "144"
+    ],
+    "explain": {
+     "en": "6 × 24.",
+     "zh": "6 × 24。"
+    },
+    "level": 2
+   },
+   {
+    "type": "gen",
+    "gen": "g4ArrayCount",
+    "level": 1,
+    "id": "g4mu-9"
+   },
+   {
+    "type": "gen",
+    "gen": "g4ArrayCount",
+    "level": 2,
+    "id": "g4mu-10"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which multiplication matches 3 rows of 5 dots?",
+    "options": [
+     "3 + 5",
+     "5 − 3",
+     "3 × 5",
+     "8 × 1"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "3 rows of 5 is 3 × 5.",
+     "zh": "3 行每行 5 个。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "array",
+     "rows": 3,
+     "cols": 5
+    },
+    "id": "g4mu-11"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-divide",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Division",
+   "zh": "除法"
+  },
+  "items": [
+   {
+    "id": "g4dv-1",
+    "type": "gen",
+    "gen": "g4Div",
+    "level": 1
+   },
+   {
+    "id": "g4dv-2",
+    "type": "gen",
+    "gen": "g4Div",
+    "level": 2
+   },
+   {
+    "id": "g4dv-3",
+    "type": "gen",
+    "gen": "g4Div",
+    "level": 2
+   },
+   {
+    "id": "g4dv-4",
+    "type": "gen",
+    "gen": "g4DivWord",
+    "level": 2
+   },
+   {
+    "id": "g4dv-5",
+    "type": "gen",
+    "gen": "g4DivWord",
+    "level": 3
+   },
+   {
+    "id": "g4dv-6",
+    "type": "choice",
+    "prompt": "Which multiplication fact helps solve 36 ÷ 4?",
+    "options": [
+     "4 × 8 = 32",
+     "9 + 4 = 13",
+     "4 × 9 = 36",
+     "36 × 4 = 144"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is 4 × 9 = 36.",
+     "zh": "除法和乘法互为逆运算。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4dv-7",
+    "type": "input",
+    "mode": "number",
+    "prompt": "28 students make 4 equal teams. How many students are on each team?",
+    "accept": [
+     "7"
+    ],
+    "explain": {
+     "en": "28 ÷ 4.",
+     "zh": "28 ÷ 4。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-math-fractions",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Fractions",
+   "zh": "分数"
+  },
+  "items": [
+   {
+    "id": "g4fr-1",
+    "type": "gen",
+    "gen": "g4FracCompare",
+    "level": 1
+   },
+   {
+    "id": "g4fr-2",
+    "type": "gen",
+    "gen": "g4FracCompare",
+    "level": 2
+   },
+   {
+    "id": "g4fr-3",
+    "type": "gen",
+    "gen": "g4FracCompare",
+    "level": 2
+   },
+   {
+    "id": "g4fr-4",
+    "type": "choice",
+    "prompt": "Which fraction is equal to one whole?",
+    "options": [
+     "4/4",
+     "1/4",
+     "4/1 of a half",
+     "0/4"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 4/4.",
+     "zh": "分子分母相同就是 1。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4fr-5",
+    "type": "choice",
+    "prompt": "A small pizza and a large pizza are each cut in half. Are the halves the same amount?",
+    "options": [
+     "Yes, always",
+     "No, half of the small pizza is more",
+     "No, half of the large pizza is more"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is No, half of the large pizza is more.",
+     "zh": "整体不同，同样的分数大小可以不同。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4fr-6",
+    "type": "order",
+    "prompt": "Put these in order from least to greatest.",
+    "tokens": [
+     "1/8",
+     "1/4",
+     "1/2",
+     "3/4"
+    ],
+    "explain": {
+     "en": "More pieces means smaller pieces.",
+     "zh": "份数越多每份越小。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4fr-7",
+    "type": "input",
+    "mode": "number",
+    "prompt": "A whole is cut into 8 equal parts. What is the bottom number (denominator) of one part?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "Eight equal parts means eighths.",
+     "zh": "8 等份就是八分之几。"
+    },
+    "level": 1
+   },
+   {
+    "type": "input",
+    "prompt": "What fraction of the bar is shaded?",
+    "accept": [
+     "3/8"
+    ],
+    "explain": {
+     "en": "3 of the 8 equal parts are shaded.",
+     "zh": "8 份中涂了 3 份。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "fracbar",
+     "parts": 8,
+     "shaded": 3
+    },
+    "id": "g4fr-8"
+   },
+   {
+    "type": "input",
+    "prompt": "What fraction of the bar is shaded?",
+    "accept": [
+     "2/5"
+    ],
+    "explain": {
+     "en": "2 of 5 equal parts.",
+     "zh": "5 份中涂了 2 份。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "fracbar",
+     "parts": 5,
+     "shaded": 2
+    },
+    "id": "g4fr-9"
+   },
+   {
+    "type": "input",
+    "prompt": "What fraction of the bar is NOT shaded?",
+    "accept": [
+     "3/4"
+    ],
+    "explain": {
+     "en": "1 of 4 parts is shaded, so 3 of 4 are not.",
+     "zh": "4 份中 1 份涂色，其余 3 份没涂。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "fracbar",
+     "parts": 4,
+     "shaded": 1
+    },
+    "id": "g4fr-10"
+   },
+   {
+    "type": "choice",
+    "prompt": "The bar shows 3/4. Which fraction is smaller?",
+    "options": [
+     "3/4",
+     "3/6",
+     "They are equal"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourths are bigger pieces than sixths.",
+     "zh": "四等份比六等份每份更大。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "fracbar",
+     "parts": 4,
+     "shaded": 3
+    },
+    "id": "g4fr-11"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-decimals",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Tenths and hundredths",
+   "zh": "十分位与百分位"
+  },
+  "items": [
+   {
+    "id": "g4dc-1",
+    "type": "gen",
+    "gen": "g4Tenths",
+    "level": 1
+   },
+   {
+    "id": "g4dc-2",
+    "type": "gen",
+    "gen": "g4Tenths",
+    "level": 1
+   },
+   {
+    "id": "g4dc-3",
+    "type": "gen",
+    "gen": "g4Hundredths",
+    "level": 2
+   },
+   {
+    "id": "g4dc-4",
+    "type": "gen",
+    "gen": "g4Hundredths",
+    "level": 2
+   },
+   {
+    "id": "g4dc-5",
+    "type": "gen",
+    "gen": "g4DecAdd",
+    "level": 2
+   },
+   {
+    "id": "g4dc-6",
+    "type": "gen",
+    "gen": "g4DecAdd",
+    "level": 2
+   },
+   {
+    "id": "g4dc-7",
+    "type": "gen",
+    "gen": "g4DecAdd",
+    "level": 3
+   },
+   {
+    "id": "g4dc-8",
+    "type": "choice",
+    "prompt": "0.5 is the same as…",
+    "options": [
+     "5/10",
+     "5/100",
+     "1/5",
+     "50/10"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 5/10.",
+     "zh": "0.5 是十分之五。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4dc-9",
+    "type": "choice",
+    "prompt": "Which is greater?",
+    "options": [
+     "0.4",
+     "0.04",
+     "They are equal"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 0.4.",
+     "zh": "0.4 是十分之四，0.04 是百分之四。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-math-patterns",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Patterns and equations",
+   "zh": "规律与方程"
+  },
+  "items": [
+   {
+    "id": "g4pt-1",
+    "type": "gen",
+    "gen": "g4Equation",
+    "level": 1
+   },
+   {
+    "id": "g4pt-2",
+    "type": "gen",
+    "gen": "g4Equation",
+    "level": 2
+   },
+   {
+    "id": "g4pt-3",
+    "type": "gen",
+    "gen": "g4Equation",
+    "level": 2
+   },
+   {
+    "id": "g4pt-4",
+    "type": "gen",
+    "gen": "g4Equation",
+    "level": 3
+   },
+   {
+    "id": "g4pt-5",
+    "type": "choice",
+    "prompt": "What is the rule for 5, 10, 15, 20?",
+    "options": [
+     "add 10 each time",
+     "multiply by 5",
+     "add 5 each time"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is add 5 each time.",
+     "zh": "每次加 5。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4pt-6",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Look at the table. What is the output when the input is 5?",
+    "accept": [
+     "20"
+    ],
+    "explain": {
+     "en": "The output is 4 times the input.",
+     "zh": "输出是输入的 4 倍。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Input",
+       "1",
+       "2",
+       "3",
+       "5"
+      ],
+      [
+       "Output",
+       "4",
+       "8",
+       "12",
+       "?"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "g4pt-7",
+    "type": "choice",
+    "prompt": "Which pattern increases by 3 each time?",
+    "options": [
+     "2, 4, 8, 16",
+     "10, 8, 6, 4",
+     "1, 3, 6, 10",
+     "2, 5, 8, 11"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The answer is 2, 5, 8, 11.",
+     "zh": "差都是 3。"
+    },
+    "level": 2
+   }
+  ]
+ },
+ {
+  "id": "g4-math-time",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Time",
+   "zh": "时间"
+  },
+  "items": [
+   {
+    "id": "g4tm-1",
+    "type": "gen",
+    "gen": "g4Time24",
+    "level": 1
+   },
+   {
+    "id": "g4tm-2",
+    "type": "gen",
+    "gen": "g4Time24",
+    "level": 2
+   },
+   {
+    "id": "g4tm-3",
+    "type": "gen",
+    "gen": "g4Elapsed",
+    "level": 2
+   },
+   {
+    "id": "g4tm-4",
+    "type": "gen",
+    "gen": "g4Elapsed",
+    "level": 2
+   },
+   {
+    "id": "g4tm-5",
+    "type": "gen",
+    "gen": "g4Elapsed",
+    "level": 3
+   },
+   {
+    "id": "g4tm-6",
+    "type": "choice",
+    "prompt": "What is “quarter past 4”?",
+    "options": [
+     "4:45",
+     "3:45",
+     "4:15",
+     "4:30"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is 4:15.",
+     "zh": "过一刻钟。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4tm-7",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many minutes are in 2 hours?",
+    "accept": [
+     "120"
+    ],
+    "explain": {
+     "en": "2 × 60.",
+     "zh": "2 × 60。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4tm-8",
+    "type": "choice",
+    "prompt": "Which is midnight on a 24-hour clock?",
+    "options": [
+     "00:00",
+     "12:00",
+     "24:30",
+     "10:00"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is 00:00.",
+     "zh": "午夜是 00:00。"
+    },
+    "level": 2
+   },
+   {
+    "type": "gen",
+    "gen": "g4ClockRead",
+    "level": 1,
+    "id": "g4tm-9"
+   },
+   {
+    "type": "gen",
+    "gen": "g4ClockRead",
+    "level": 2,
+    "id": "g4tm-10"
+   },
+   {
+    "type": "gen",
+    "gen": "g4ClockRead",
+    "level": 2,
+    "id": "g4tm-11"
+   },
+   {
+    "type": "input",
+    "prompt": "What time does the clock show? Write it like 3:20.",
+    "accept": [
+     "6:30"
+    ],
+    "explain": {
+     "en": "The short hand is between 6 and 7; the long hand is on 6.",
+     "zh": "短针在 6 和 7 之间，长针指 6。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "clock",
+     "h": 6,
+     "m": 30
+    },
+    "id": "g4tm-12"
+   },
+   {
+    "type": "choice",
+    "prompt": "The calendar shows part of a month. What day of the week is the 11th?",
+    "options": [
+     "Wed",
+     "Mon",
+     "Fri",
+     "Sun"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Find 11 in the table and look at its column.",
+     "zh": "找到 11，看它所在的一列。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Sun",
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu",
+       "Fri",
+       "Sat"
+      ],
+      [
+       "",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13"
+      ],
+      [
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ]
+     ]
+    },
+    "id": "g4tm-13"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many days are there from the 3rd to the 10th (not counting the 3rd)?",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "10"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "10 − 3 = 7.",
+     "zh": "10 − 3 = 7。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Sun",
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu",
+       "Fri",
+       "Sat"
+      ],
+      [
+       "",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13"
+      ],
+      [
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ]
+     ]
+    },
+    "id": "g4tm-14"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-area",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Area of rectangles",
+   "zh": "长方形面积"
+  },
+  "items": [
+   {
+    "id": "g4ar-1",
+    "type": "gen",
+    "gen": "g4Area",
+    "level": 1
+   },
+   {
+    "id": "g4ar-2",
+    "type": "gen",
+    "gen": "g4Area",
+    "level": 2
+   },
+   {
+    "id": "g4ar-3",
+    "type": "gen",
+    "gen": "g4Area",
+    "level": 2
+   },
+   {
+    "id": "g4ar-4",
+    "type": "gen",
+    "gen": "g4Area",
+    "level": 3
+   },
+   {
+    "id": "g4ar-5",
+    "type": "choice",
+    "prompt": "Area is measured in…",
+    "options": [
+     "centimetres (cm)",
+     "square centimetres (cm²)",
+     "cubic centimetres (cm³)",
+     "kilograms"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is square centimetres (cm²).",
+     "zh": "面积用平方单位。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4ar-6",
+    "type": "choice",
+    "prompt": "“The distance around a shape” is called…",
+    "options": [
+     "perimeter",
+     "area",
+     "volume"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is perimeter.",
+     "zh": "周长。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4ar-7",
+    "type": "choice",
+    "prompt": "Which rectangle has an area of 12 cm²?",
+    "options": [
+     "2 cm by 5 cm",
+     "3 cm by 5 cm",
+     "4 cm by 4 cm",
+     "2 cm by 6 cm"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The answer is 2 cm by 6 cm.",
+     "zh": "2 × 6 = 12。"
+    },
+    "level": 2
+   },
+   {
+    "type": "input",
+    "prompt": "Count the shaded squares. What is the area in square units?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "Count each shaded square.",
+     "zh": "数涂色的方格。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "cells",
+     "w": 4,
+     "h": 3,
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    "id": "g4ar-8"
+   },
+   {
+    "type": "input",
+    "prompt": "This shape is made of squares. What is its area in square units?",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "Count the squares: 4 + 4 + 4.",
+     "zh": "数方格：4 + 4 + 4。"
+    },
+    "level": 2,
+    "mode": "number",
+    "figure": {
+     "type": "cells",
+     "w": 4,
+     "h": 4,
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    "id": "g4ar-9"
+   },
+   {
+    "type": "input",
+    "prompt": "A rectangle is 5 cm long and 3 cm wide. Another rectangle has the same area and is 15 cm long. How wide is it (cm)?",
+    "accept": [
+     "1"
+    ],
+    "explain": {
+     "en": "5 × 3 = 15 and 15 × 1 = 15.",
+     "zh": "5 × 3 = 15，15 × 1 = 15。"
+    },
+    "level": 3,
+    "mode": "number",
+    "id": "g4ar-10"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-shapes",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Prisms and symmetry",
+   "zh": "棱柱与对称"
+  },
+  "items": [
+   {
+    "id": "g4sh-1",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many faces does a rectangular prism have?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "Top, bottom and four sides.",
+     "zh": "上、下和四个侧面。"
+    },
+    "level": 1
+   },
+   {
+    "id": "g4sh-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many edges does a rectangular prism have?",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "4 on top, 4 on bottom, 4 going up.",
+     "zh": "上 4、下 4、竖 4。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sh-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many vertices (corners) does a rectangular prism have?",
+    "accept": [
+     "8"
+    ],
+    "explain": {
+     "en": "4 on top and 4 on the bottom.",
+     "zh": "上 4 个，下 4 个。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sh-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many faces does a triangular prism have?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "Two triangles and three rectangles.",
+     "zh": "两个三角形和三个长方形。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sh-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many lines of symmetry does a square have?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "Two across, two diagonal.",
+     "zh": "横竖各 1 条，对角 2 条。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sh-6",
+    "type": "choice",
+    "prompt": "How many lines of symmetry does a rectangle (not a square) have?",
+    "options": [
+     "1",
+     "4",
+     "2",
+     "0"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "The answer is 2.",
+     "zh": "一条横一条竖。"
+    },
+    "level": 2
+   },
+   {
+    "id": "g4sh-7",
+    "type": "choice",
+    "prompt": "How many lines of symmetry does an equilateral triangle have?",
+    "options": [
+     "1",
+     "2",
+     "6",
+     "3"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "The answer is 3.",
+     "zh": "三条。"
+    },
+    "level": 3
+   },
+   {
+    "id": "g4sh-8",
+    "type": "choice",
+    "prompt": "Which letter has a vertical line of symmetry?",
+    "options": [
+     "A",
+     "F",
+     "G",
+     "R"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "The answer is A.",
+     "zh": "A 左右对称。"
+    },
+    "level": 1
+   },
+   {
+    "type": "choice",
+    "prompt": "Is the dashed line a line of symmetry for this triangle?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Both halves match when folded.",
+     "zh": "沿虚线折叠两边重合。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "sym",
+     "points": [
+      [
+       50,
+       0
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "axis": "v"
+    },
+    "id": "g4sh-9"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is the dashed line a line of symmetry for this parallelogram?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The two halves do not match when folded.",
+     "zh": "折叠后两边不重合。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "sym",
+     "points": [
+      [
+       25,
+       0
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       75,
+       100
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "axis": "v"
+    },
+    "id": "g4sh-10"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is the dashed line a line of symmetry for this rectangle?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Both halves match.",
+     "zh": "两边重合。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "sym",
+     "points": [
+      [
+       0,
+       25
+      ],
+      [
+       100,
+       25
+      ],
+      [
+       100,
+       75
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "axis": "v"
+    },
+    "id": "g4sh-11"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is the dashed line a line of symmetry for this shape?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The two halves are different shapes.",
+     "zh": "两边形状不同。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "sym",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       50,
+       60
+      ],
+      [
+       100,
+       60
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "axis": "v"
+    },
+    "id": "g4sh-12"
+   },
+   {
+    "type": "choice",
+    "prompt": "A paper is folded along a line and both halves match exactly. The fold line is called a…",
+    "options": [
+     "line of symmetry",
+     "perimeter",
+     "vertex"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "That is what a line of symmetry means.",
+     "zh": "这就是对称轴。"
+    },
+    "level": 1,
+    "id": "g4sh-13"
+   }
+  ]
+ },
+ {
+  "id": "g4-math-data",
+  "grade": 4,
+  "subject": "math",
+  "title": {
+   "en": "Graphs and pictographs",
+   "zh": "条形图与象形图"
+  },
+  "items": [
+   {
+    "id": "g4da-1",
+    "type": "choice",
+    "prompt": "Which pet is the most popular?",
+    "options": [
+     "Dogs",
+     "Birds",
+     "Cats",
+     "Fish"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "The answer is Birds.",
+     "zh": "看最高的条。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "bar",
+     "title": "Pets in our class",
+     "labels": [
+      "Dogs",
+      "Cats",
+      "Fish",
+      "Birds"
+     ],
+     "values": [
+      8,
+      6,
+      4,
+      10
+     ],
+     "max": 10
+    }
+   },
+   {
+    "id": "g4da-2",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many more birds than fish are there?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "10 − 4.",
+     "zh": "10 − 4。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "bar",
+     "title": "Pets in our class",
+     "labels": [
+      "Dogs",
+      "Cats",
+      "Fish",
+      "Birds"
+     ],
+     "values": [
+      8,
+      6,
+      4,
+      10
+     ],
+     "max": 10
+    }
+   },
+   {
+    "id": "g4da-3",
+    "type": "input",
+    "mode": "number",
+    "prompt": "How many pets are there altogether?",
+    "accept": [
+     "28"
+    ],
+    "explain": {
+     "en": "8 + 6 + 4 + 10.",
+     "zh": "8 + 6 + 4 + 10。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "bar",
+     "title": "Pets in our class",
+     "labels": [
+      "Dogs",
+      "Cats",
+      "Fish",
+      "Birds"
+     ],
+     "values": [
+      8,
+      6,
+      4,
+      10
+     ],
+     "max": 10
+    }
+   },
+   {
+    "id": "g4da-4",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Each ★ stands for 2 students. How many students chose Pear?",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "6 stars × 2.",
+     "zh": "6 颗星 × 2。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Fruit",
+       "Students (★ = 2)"
+      ],
+      [
+       "Apple",
+       "★★★★"
+      ],
+      [
+       "Banana",
+       "★★"
+      ],
+      [
+       "Pear",
+       "★★★★★★"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "g4da-5",
+    "type": "input",
+    "mode": "number",
+    "prompt": "Each ★ stands for 2 students. How many more students chose Apple than Banana?",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "Apple 8, Banana 4.",
+     "zh": "苹果 8，香蕉 4。"
+    },
+    "level": 3,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Fruit",
+       "Students (★ = 2)"
+      ],
+      [
+       "Apple",
+       "★★★★"
+      ],
+      [
+       "Banana",
+       "★★"
+      ],
+      [
+       "Pear",
+       "★★★★★★"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "g4da-6",
+    "type": "bars",
+    "prompt": "Build a bar graph from the table.",
+    "title": "Favourite seasons",
+    "labels": [
+     "Winter",
+     "Spring",
+     "Summer",
+     "Fall"
+    ],
+    "values": [
+     3,
+     5,
+     9,
+     6
+    ],
+    "max": 10,
+    "explain": {
+     "en": "Make each bar as tall as its number.",
+     "zh": "条的高度等于对应的数。"
+    },
+    "level": 2
+   },
+   {
+    "type": "choice",
+    "prompt": "Which graph is best for comparing amounts?",
+    "options": [
+     "clock",
+     "bar graph",
+     "ruler",
+     "map key"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Bars compare.",
+     "zh": "条形图。"
+    },
+    "level": 1,
+    "id": "g4-math-data-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What does each ★ stand for in a pictograph?",
+    "options": [
+     "a colour",
+     "a day",
+     "a number given in the key",
+     "a place"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Check the key.",
+     "zh": "看图例。"
+    },
+    "level": 1,
+    "id": "g4-math-data-p2"
+   }
+  ]
+ }
+]

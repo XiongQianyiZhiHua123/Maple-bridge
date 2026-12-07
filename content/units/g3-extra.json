@@ -1,0 +1,242 @@
+[
+ {
+  "id": "g3-math-money",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Money and change",
+   "zh": "钱与找零"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Change",
+    "level": 1,
+    "id": "g3mo-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Change",
+    "level": 1,
+    "id": "g3mo-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Change",
+    "level": 2,
+    "id": "g3mo-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which makes $2?",
+    "options": [
+     "1 toonie",
+     "1 loonie",
+     "1 quarter"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Toonie = $2.",
+     "zh": "2 元硬币。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g3mo-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many quarters make $1?",
+    "options": [
+     "2",
+     "4",
+     "10"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "4 × 25¢ = 100¢.",
+     "zh": "4 × 25¢。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g3mo-5"
+   },
+   {
+    "type": "input",
+    "prompt": "You buy a snack for 65¢ and pay $1 (100¢). How many cents of change?",
+    "accept": [
+     "35"
+    ],
+    "explain": {
+     "en": "100 − 65 = 35.",
+     "zh": "100 − 65。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3mo-6"
+   },
+   {
+    "type": "input",
+    "prompt": "3 stickers cost $2 each. What is the total in dollars?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "3 × 2 = 6.",
+     "zh": "3 × 2 = 6。"
+    },
+    "level": 2,
+    "mode": "number",
+    "id": "g3mo-7"
+   }
+  ]
+ },
+ {
+  "id": "g3-math-coding",
+  "grade": 3,
+  "subject": "math",
+  "title": {
+   "en": "Coding: repeat and patterns",
+   "zh": "编程：重复与规律"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g3Repeat",
+    "level": 1,
+    "id": "g3cd-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Repeat",
+    "level": 2,
+    "id": "g3cd-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g3Repeat",
+    "level": 2,
+    "id": "g3cd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Code: start at 0, repeat: add 3. What are the first three numbers?",
+    "options": [
+     "3, 6, 9",
+     "3, 4, 5",
+     "0, 3, 5",
+     "6, 9, 12"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Add 3 each time.",
+     "zh": "每次加 3。"
+    },
+    "level": 1,
+    "id": "g3cd-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "A loop is useful because it…",
+    "options": [
+     "makes code longer",
+     "repeats steps so you write less code",
+     "stops the program",
+     "deletes steps"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Repeat.",
+     "zh": "重复。"
+    },
+    "level": 1,
+    "id": "g3cd-5"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the code in order to draw a square.",
+    "tokens": [
+     "Move forward",
+     "Turn 90°",
+     "Repeat 4 times",
+     "End"
+    ],
+    "explain": {
+     "en": "Square has 4 sides.",
+     "zh": "四条边。"
+    },
+    "level": 2,
+    "id": "g3cd-6"
+   },
+   {
+    "type": "input",
+    "prompt": "Code: start at 20, repeat 4 times: subtract 5. What number do you end at?",
+    "accept": [
+     "0"
+    ],
+    "explain": {
+     "en": "20 − 4 × 5 = 0.",
+     "zh": "20 − 20 = 0。"
+    },
+    "level": 3,
+    "mode": "number",
+    "id": "g3cd-7"
+   }
+  ]
+ }
+]

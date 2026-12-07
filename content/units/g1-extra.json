@@ -1,0 +1,1086 @@
+[
+ {
+  "id": "g1-math-money",
+  "grade": 1,
+  "subject": "math",
+  "title": {
+   "en": "Canadian coins",
+   "zh": "加拿大硬币"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g1Coins",
+    "level": 1,
+    "id": "g1mo-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g1Coins",
+    "level": 1,
+    "id": "g1mo-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g1Coins",
+    "level": 2,
+    "id": "g1mo-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which coin is worth the most?",
+    "options": [
+     "nickel",
+     "dime",
+     "quarter"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Quarter = 25¢.",
+     "zh": "25 分最大。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g1mo-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which coin is worth 10¢?",
+    "options": [
+     "dime",
+     "nickel",
+     "quarter"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Dime = 10¢.",
+     "zh": "10 分硬币。"
+    },
+    "level": 1,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g1mo-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "How many nickels make 10¢?",
+    "options": [
+     "1",
+     "2",
+     "5"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "5¢ + 5¢ = 10¢.",
+     "zh": "5 + 5 = 10。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g1mo-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is worth more: a loonie or a dime?",
+    "options": [
+     "a loonie",
+     "a dime",
+     "they are the same"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "$1 is 100¢.",
+     "zh": "$1 = 100¢。"
+    },
+    "level": 2,
+    "figure": {
+     "type": "table",
+     "rows": [
+      [
+       "Coin",
+       "Value"
+      ],
+      [
+       "nickel",
+       "5¢"
+      ],
+      [
+       "dime",
+       "10¢"
+      ],
+      [
+       "quarter",
+       "25¢"
+      ],
+      [
+       "loonie",
+       "$1"
+      ],
+      [
+       "toonie",
+       "$2"
+      ]
+     ]
+    },
+    "id": "g1mo-7"
+   }
+  ]
+ },
+ {
+  "id": "g1-math-coding",
+  "grade": 1,
+  "subject": "math",
+  "title": {
+   "en": "Coding: steps in order",
+   "zh": "编程：按顺序执行"
+  },
+  "items": [
+   {
+    "type": "order",
+    "prompt": "Put the steps in order to brush your teeth.",
+    "tokens": [
+     "Get your toothbrush.",
+     "Put on toothpaste.",
+     "Brush your teeth.",
+     "Rinse your mouth."
+    ],
+    "explain": {
+     "en": "Steps must be in order.",
+     "zh": "步骤要有顺序。"
+    },
+    "level": 1,
+    "id": "g1cd-1"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the robot code in order to make toast.",
+    "tokens": [
+     "Put bread in the toaster.",
+     "Push the lever down.",
+     "Wait for the toast.",
+     "Take out the toast."
+    ],
+    "explain": {
+     "en": "Order matters.",
+     "zh": "顺序重要。"
+    },
+    "level": 1,
+    "id": "g1cd-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "A robot code says: step, step, turn. What does the robot do first?",
+    "options": [
+     "step",
+     "turn",
+     "stop",
+     "jump"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Read from left to right.",
+     "zh": "从左到右。"
+    },
+    "level": 1,
+    "id": "g1cd-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Code: clap, clap, stomp. How many claps?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Count claps.",
+     "zh": "数拍手。"
+    },
+    "level": 1,
+    "id": "g1cd-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Code: jump, jump, jump. What is the pattern?",
+    "options": [
+     "three different moves",
+     "no moves",
+     "the same move three times"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Same command repeated.",
+     "zh": "重复相同动作。"
+    },
+    "level": 1,
+    "id": "g1cd-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A code is…",
+    "options": [
+     "a list of steps for a computer or robot",
+     "a kind of food",
+     "a drawing",
+     "a song only"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Instructions.",
+     "zh": "指令。"
+    },
+    "level": 1,
+    "id": "g1cd-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "If a step is missing, the robot might…",
+    "options": [
+     "do it perfectly",
+     "not do the job right",
+     "fly",
+     "sleep"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Every step counts.",
+     "zh": "缺一步就不对。"
+    },
+    "level": 1,
+    "id": "g1cd-7"
+   }
+  ]
+ },
+ {
+  "id": "g1-math-fractions",
+  "grade": 1,
+  "subject": "math",
+  "title": {
+   "en": "Halves and fourths",
+   "zh": "二分之一和四分之一"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "g1Frac",
+    "level": 1,
+    "id": "g1fr-1"
+   },
+   {
+    "type": "gen",
+    "gen": "g1Frac",
+    "level": 1,
+    "id": "g1fr-2"
+   },
+   {
+    "type": "gen",
+    "gen": "g1Frac",
+    "level": 2,
+    "id": "g1fr-3"
+   },
+   {
+    "type": "input",
+    "prompt": "Half of 8 is ___.",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "Share 8 equally in 2 groups.",
+     "zh": "8 平分 2 份。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g1fr-4"
+   },
+   {
+    "type": "input",
+    "prompt": "Half of 10 is ___.",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "10 ÷ 2.",
+     "zh": "10 ÷ 2。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g1fr-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Cut a pizza into 4 equal pieces. Each piece is…",
+    "options": [
+     "one half",
+     "one third",
+     "one fourth"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "4 equal parts.",
+     "zh": "四等份。"
+    },
+    "level": 1,
+    "id": "g1fr-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which shows halves?",
+    "options": [
+     "two equal parts",
+     "two unequal parts",
+     "three parts"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Equal parts.",
+     "zh": "等份。"
+    },
+    "level": 1,
+    "id": "g1fr-7"
+   }
+  ]
+ },
+ {
+  "id": "g1-math-groups",
+  "grade": 1,
+  "subject": "math",
+  "title": {
+   "en": "Equal groups",
+   "zh": "相等的组"
+  },
+  "items": [
+   {
+    "type": "input",
+    "prompt": "There are 2 groups of 5 dots. How many dots in all?",
+    "accept": [
+     "10"
+    ],
+    "explain": {
+     "en": "5 + 5 = 10.",
+     "zh": "5 + 5 = 10。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "array",
+     "rows": 2,
+     "cols": 5
+    },
+    "id": "g1gr-1"
+   },
+   {
+    "type": "input",
+    "prompt": "There are 3 groups of 2 dots. How many in all?",
+    "accept": [
+     "6"
+    ],
+    "explain": {
+     "en": "2 + 2 + 2 = 6.",
+     "zh": "2 + 2 + 2 = 6。"
+    },
+    "level": 1,
+    "mode": "number",
+    "figure": {
+     "type": "array",
+     "rows": 3,
+     "cols": 2
+    },
+    "id": "g1gr-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which makes 12?",
+    "options": [
+     "3 groups of 4",
+     "2 groups of 5",
+     "3 groups of 3"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "4 + 4 + 4 = 12.",
+     "zh": "4 + 4 + 4。"
+    },
+    "level": 1,
+    "id": "g1gr-3"
+   },
+   {
+    "type": "input",
+    "prompt": "10 cookies are shared by 2 children equally. How many does each get?",
+    "accept": [
+     "5"
+    ],
+    "explain": {
+     "en": "10 ÷ 2 = 5.",
+     "zh": "10 ÷ 2。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g1gr-4"
+   },
+   {
+    "type": "input",
+    "prompt": "How many tens and ones? 14 = 1 ten and ___ ones.",
+    "accept": [
+     "4"
+    ],
+    "explain": {
+     "en": "14 = 10 + 4.",
+     "zh": "14 = 10 + 4。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g1gr-5"
+   },
+   {
+    "type": "input",
+    "prompt": "12 + 0 = ___",
+    "accept": [
+     "12"
+    ],
+    "explain": {
+     "en": "Adding 0 changes nothing.",
+     "zh": "加 0 不变。"
+    },
+    "level": 1,
+    "mode": "number",
+    "id": "g1gr-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is double 4?",
+    "options": [
+     "6",
+     "10",
+     "8",
+     "44"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "4 + 4 = 8.",
+     "zh": "4 + 4。"
+    },
+    "level": 1,
+    "id": "g1gr-7"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-past",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Family stories",
+   "zh": "家庭故事"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Family stories",
+   "sentences": [
+    "Every family has stories from the past.",
+    "Grandparents tell stories about when they were young.",
+    "We look at old photos to see how people lived.",
+    "Some stories are about moving to a new place.",
+    "Stories help us know who we are.",
+    "We can share our own stories too."
+   ],
+   "summary": {
+    "zh": "每个家庭都有过去的故事：祖父母讲年轻时，老照片，搬家的故事。故事帮助我们认识自己，也可以分享自己的故事。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who tells stories about when they were young?",
+    "options": [
+     "grandparents",
+     "a dog",
+     "a chair",
+     "a bus"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "祖父母。"
+    },
+    "level": 1,
+    "id": "g1spa-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we look at to see how people lived?",
+    "options": [
+     "the weather",
+     "old photos",
+     "a toy",
+     "a snack"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "老照片。"
+    },
+    "level": 1,
+    "id": "g1spa-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about moving to a new place.",
+    "explain": {
+     "en": "Some stories.",
+     "zh": "搬家。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1spa-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Stories help us know…",
+    "options": [
+     "nothing",
+     "the time",
+     "the price",
+     "who we are"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "认识自己。"
+    },
+    "level": 1,
+    "id": "g1spa-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Can we share our own stories?",
+    "options": [
+     "yes",
+     "no"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "可以。"
+    },
+    "level": 1,
+    "id": "g1spa-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "A family’s past is…",
+    "options": [
+     "tomorrow",
+     "long ago, before now",
+     "a toy",
+     "a place"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Past.",
+     "zh": "过去。"
+    },
+    "level": 1,
+    "id": "g1spa-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one story about your family.",
+    "zh": {
+     "zh": "写一个关于你家的故事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I used details.",
+      "zh": "用了细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "完整句子"
+     }
+    ],
+    "id": "g1spa-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Old photos show…",
+    "options": [
+     "tomorrow",
+     "how people lived",
+     "a recipe",
+     "a song"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "过去的生活。"
+    },
+    "level": 1,
+    "id": "g1-social-past-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "A story from the past is about…",
+    "options": [
+     "tomorrow",
+     "right now only",
+     "long ago",
+     "a toy"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Past.",
+     "zh": "很久以前。"
+    },
+    "level": 1,
+    "id": "g1-social-past-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-places",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Special places and times",
+   "zh": "特别的地方和时间"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Special places and times",
+   "sentences": [
+    "Some places are special to us.",
+    "Our home, school and park are places we know well.",
+    "We remember special times, like a birthday or the first day of school.",
+    "We can say where and when it happened.",
+    "A calendar shows the days and months.",
+    "A map shows where places are."
+   ],
+   "summary": {
+    "zh": "有些地方对我们很特别：家、学校、公园。我们记得特别的时刻，能说出在哪里和什么时候。日历显示日期，地图显示地点。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which place do we know well?",
+    "options": [
+     "home, school and park",
+     "only the moon",
+     "only a desert",
+     "only the sea"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "家学校公园。"
+    },
+    "level": 1,
+    "id": "g1spl-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a special time?",
+    "options": [
+     "a normal nap",
+     "a birthday",
+     "a lost sock",
+     "a wet towel"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "生日。"
+    },
+    "level": 1,
+    "id": "g1spl-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about saying where and when.",
+    "explain": {
+     "en": "Where and when.",
+     "zh": "时间地点。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1spl-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What shows days and months?",
+    "options": [
+     "a map",
+     "a clock only",
+     "a ruler",
+     "a calendar"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "日历。"
+    },
+    "level": 1,
+    "id": "g1spl-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What shows where places are?",
+    "options": [
+     "a map",
+     "a calendar",
+     "a song",
+     "a plate"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "地图。"
+    },
+    "level": 1,
+    "id": "g1spl-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "“Where” asks about…",
+    "options": [
+     "a time",
+     "a place",
+     "a person",
+     "a colour"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Where = place.",
+     "zh": "地点。"
+    },
+    "level": 1,
+    "id": "g1spl-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write about a special place you have been.",
+    "zh": {
+     "zh": "写一个你去过的特别的地方"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I used details.",
+      "zh": "用了细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "完整句子"
+     }
+    ],
+    "id": "g1spl-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "A birthday is…",
+    "options": [
+     "a place",
+     "a special time",
+     "a colour",
+     "a food"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "特别的时刻。"
+    },
+    "level": 1,
+    "id": "g1-social-places-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "When asks about…",
+    "options": [
+     "place",
+     "colour",
+     "time",
+     "size"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "When = time.",
+     "zh": "时间。"
+    },
+    "level": 1,
+    "id": "g1-social-places-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-kinship",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Family and relatives",
+   "zh": "家人与亲戚"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Family and relatives",
+   "sentences": [
+    "A family can have a mom, a dad, grandparents, aunts, uncles and cousins.",
+    "These people are our relatives.",
+    "We call this a family tree when we draw it.",
+    "Some communities also think of close friends as family.",
+    "Elders are older people who teach and guide us.",
+    "We show respect to our relatives and Elders."
+   ],
+   "summary": {
+    "zh": "家庭有父母、祖父母、阿姨叔叔、堂表兄弟，是亲戚，画出来叫家谱。长者教导我们，我们尊敬亲戚和长者。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Who are relatives?",
+    "options": [
+     "people in our family",
+     "only teachers",
+     "only pets",
+     "only strangers"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "亲戚。"
+    },
+    "level": 1,
+    "id": "g1ski-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a drawing of a family called?",
+    "options": [
+     "a family car",
+     "a family tree",
+     "a family cake",
+     "a family bell"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "家谱。"
+    },
+    "level": 1,
+    "id": "g1ski-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about Elders.",
+    "explain": {
+     "en": "Elders teach and guide.",
+     "zh": "长者。"
+    },
+    "level": 1,
+    "answer": 4,
+    "id": "g1ski-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who are cousins?",
+    "options": [
+     "our teachers",
+     "our pets",
+     "our neighbours only",
+     "children of our aunts and uncles"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Relatives.",
+     "zh": "堂表亲。"
+    },
+    "level": 1,
+    "id": "g1ski-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "How should we treat Elders?",
+    "options": [
+     "with respect",
+     "with anger",
+     "by ignoring them",
+     "by laughing at them"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "尊敬。"
+    },
+    "level": 1,
+    "id": "g1ski-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who might be in a family?",
+    "options": [
+     "the moon",
+     "grandparents",
+     "a cloud",
+     "a bus"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "祖父母。"
+    },
+    "level": 1,
+    "id": "g1ski-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write the names of two people in your family.",
+    "zh": {
+     "zh": "写你家里两个人的名字"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I used details.",
+      "zh": "用了细节"
+     },
+     {
+      "en": "I wrote full sentences.",
+      "zh": "完整句子"
+     }
+    ],
+    "id": "g1ski-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "A grandmother is…",
+    "options": [
+     "a stranger",
+     "a relative",
+     "a toy",
+     "a bus"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Relatives.",
+     "zh": "亲戚。"
+    },
+    "level": 1,
+    "id": "g1-social-kinship-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is in a family tree?",
+    "options": [
+     "clouds",
+     "buses",
+     "grandparents and parents",
+     "stones"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Family members.",
+     "zh": "家人。"
+    },
+    "level": 1,
+    "id": "g1-social-kinship-p2"
+   }
+  ]
+ }
+]

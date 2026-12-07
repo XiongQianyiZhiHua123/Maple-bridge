@@ -1,0 +1,244 @@
+[
+ {
+  "id": "g2-grammar-sentences",
+  "grade": 2,
+  "subject": "grammar",
+  "title": {
+   "en": "Sentences",
+   "zh": "句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is correct?",
+    "options": [
+     "I have a red ball.",
+     "i have a red ball",
+     "I have a red ball",
+     "I Have a red ball."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Start with a capital letter and end with a period.",
+     "zh": "大写开头、句号结尾。"
+    },
+    "level": 1,
+    "id": "g2gs-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a question?",
+    "options": [
+     "I like apples.",
+     "Do you like apples?",
+     "Apples are red.",
+     "Eat the apple."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It asks something.",
+     "zh": "问句。"
+    },
+    "level": 1,
+    "id": "g2gs-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word needs a capital letter? “my name is ben.”",
+    "options": [
+     "name",
+     "is",
+     "ben",
+     "none"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Names start with a capital.",
+     "zh": "人名大写。"
+    },
+    "level": 1,
+    "id": "g2gs-3"
+   },
+   {
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "tokens": [
+     "The",
+     "dog",
+     "runs",
+     "fast."
+    ],
+    "explain": {
+     "en": "A sentence tells who and what.",
+     "zh": "谁做什么。"
+    },
+    "level": 1,
+    "id": "g2gs-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the end mark: “Can I play”",
+    "options": [
+     "?",
+     ".",
+     "!",
+     ","
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Question mark.",
+     "zh": "问号。"
+    },
+    "level": 1,
+    "id": "g2gs-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a whole sentence?",
+    "options": [
+     "Birds.",
+     "Birds can fly.",
+     "Can fly.",
+     "In the sky."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Who + what.",
+     "zh": "主语+谓语。"
+    },
+    "level": 1,
+    "id": "g2gs-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence uses a comma in a list correctly?",
+    "options": [
+     "I see a cat a dog, and a bird.",
+     "I see, a cat a dog and a bird.",
+     "I see a cat, a dog and a bird.",
+     "I see a cat a dog and, a bird."
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Commas separate list items.",
+     "zh": "列举加逗号。"
+    },
+    "level": 1,
+    "id": "g2gs-7"
+   }
+  ]
+ },
+ {
+  "id": "g2-grammar-words",
+  "grade": 2,
+  "subject": "grammar",
+  "title": {
+   "en": "Words",
+   "zh": "词语"
+  },
+  "items": [
+   {
+    "type": "input",
+    "prompt": "Write the plural of “cat”.",
+    "accept": [
+     "cats"
+    ],
+    "explain": {
+     "en": "Add -s.",
+     "zh": "加 s。"
+    },
+    "level": 1,
+    "id": "g2gw-1"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the plural of “dog”.",
+    "accept": [
+     "dogs"
+    ],
+    "explain": {
+     "en": "Add -s.",
+     "zh": "加 s。"
+    },
+    "level": 1,
+    "id": "g2gw-2"
+   },
+   {
+    "type": "input",
+    "prompt": "Write the plural of “box”.",
+    "accept": [
+     "boxes"
+    ],
+    "explain": {
+     "en": "Add -es.",
+     "zh": "加 es。"
+    },
+    "level": 2,
+    "id": "g2gw-3"
+   },
+   {
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1,
+    "id": "g2gw-4"
+   },
+   {
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1,
+    "id": "g2gw-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a verb?",
+    "options": [
+     "jump",
+     "red",
+     "table",
+     "soft"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A verb shows action.",
+     "zh": "动词。"
+    },
+    "level": 1,
+    "id": "g2gw-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a noun?",
+    "options": [
+     "run",
+     "apple",
+     "happy",
+     "slowly"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "A noun names a thing.",
+     "zh": "名词。"
+    },
+    "level": 1,
+    "id": "g2gw-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is the opposite of “up”?",
+    "options": [
+     "over",
+     "high",
+     "down",
+     "top"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Antonym.",
+     "zh": "反义词。"
+    },
+    "level": 1,
+    "id": "g2gw-8"
+   }
+  ]
+ }
+]

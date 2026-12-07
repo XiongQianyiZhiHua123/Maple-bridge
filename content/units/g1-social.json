@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "g1-social-traditions",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Celebrations and traditions",
+   "zh": "节日与传统"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Celebrations and traditions",
+   "sentences": [
+    "Families have special days.",
+    "We celebrate birthdays and holidays.",
+    "We may eat special food and sing songs.",
+    "Our classmates have different traditions.",
+    "It is fun to learn about them.",
+    "We say thank you and are kind."
+   ],
+   "summary": {
+    "zh": "家庭有特别的日子，庆祝生日和节日，吃特别的食物唱歌。同学传统不同，学习很有趣，要说谢谢和友善。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do families have?",
+    "options": [
+     "special days",
+     "no days",
+     "only rain",
+     "only snow"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "特别日子。"
+    },
+    "level": 1,
+    "id": "g1straditions-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do we celebrate?",
+    "options": [
+     "only Mondays",
+     "birthdays and holidays",
+     "homework",
+     "traffic"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "生日节日。"
+    },
+    "level": 1,
+    "id": "g1straditions-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about food and songs.",
+    "explain": {
+     "en": "Special food and songs.",
+     "zh": "食物歌曲。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g1straditions-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Are all traditions the same?",
+    "options": [
+     "yes, always",
+     "no, they are different"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "不同。"
+    },
+    "level": 1,
+    "id": "g1straditions-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Is learning about traditions fun?",
+    "options": [
+     "yes",
+     "no"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "有趣。"
+    },
+    "level": 1,
+    "id": "g1straditions-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What should we say?",
+    "options": [
+     "go away",
+     "thank you",
+     "no way",
+     "be quiet"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "谢谢。"
+    },
+    "level": 1,
+    "id": "g1straditions-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one thing your family does on a special day.",
+    "zh": {
+     "zh": "写你家特别日子做的一件事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1straditions-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a celebration?",
+    "options": [
+     "a rain cloud",
+     "a birthday",
+     "a pencil",
+     "a chair"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "We celebrate birthdays.",
+     "zh": "庆祝生日。"
+    },
+    "level": 1,
+    "id": "g1-social-traditions-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we do on special days?",
+    "options": [
+     "stay silent",
+     "break rules",
+     "sing songs and share food",
+     "hide"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "唱歌吃饭。"
+    },
+    "level": 1,
+    "id": "g1-social-traditions-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-family",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Families and helping",
+   "zh": "家人与互相帮助"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Families and helping",
+   "sentences": [
+    "Families come in many sizes.",
+    "Some families have a mom and a dad. Some have grandparents, aunts or uncles.",
+    "Family members love and help each other.",
+    "They give food, a home and care.",
+    "Friends and teachers also help us.",
+    "We help others too."
+   ],
+   "summary": {
+    "zh": "家庭大小不同，家人互相爱护帮忙，提供食物家和关爱，朋友老师也帮助我们，我们也帮助别人。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Are all families the same size?",
+    "options": [
+     "no",
+     "yes"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "不一样。"
+    },
+    "level": 1,
+    "id": "g1sfamily-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who may be in a family?",
+    "options": [
+     "only robots",
+     "grandparents, aunts or uncles",
+     "only toys",
+     "only pets"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "亲人。"
+    },
+    "level": 1,
+    "id": "g1sfamily-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about what family gives us.",
+    "explain": {
+     "en": "Food, a home and care.",
+     "zh": "食物家关爱。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1sfamily-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who else helps us?",
+    "options": [
+     "strangers only",
+     "nobody",
+     "clouds",
+     "friends and teachers"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "朋友老师。"
+    },
+    "level": 1,
+    "id": "g1sfamily-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we do for others?",
+    "options": [
+     "help them",
+     "ignore them",
+     "hurt them",
+     "hide"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "帮助。"
+    },
+    "level": 1,
+    "id": "g1sfamily-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Family members…",
+    "options": [
+     "never talk",
+     "love and help each other",
+     "fight all day",
+     "stay away"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "相爱互助。"
+    },
+    "level": 1,
+    "id": "g1sfamily-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write who is in your family.",
+    "zh": {
+     "zh": "写你的家人有谁"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1sfamily-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which helps us?",
+    "options": [
+     "only toys",
+     "family members",
+     "the moon",
+     "a puddle"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "They love and help.",
+     "zh": "家人。"
+    },
+    "level": 1,
+    "id": "g1-social-family-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Families give us…",
+    "options": [
+     "only games",
+     "only snow",
+     "a home and care",
+     "only toys"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "家和关爱。"
+    },
+    "level": 1,
+    "id": "g1-social-family-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-rules",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Peace and rules",
+   "zh": "和平与规则"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Peace and rules",
+   "sentences": [
+    "Rules help us stay safe.",
+    "At home, we may take off our shoes.",
+    "In class, we put up our hands to talk.",
+    "On the playground, we take turns.",
+    "If we feel upset, we can use kind words.",
+    "Being kind helps us get along."
+   ],
+   "summary": {
+    "zh": "规则帮助我们安全：在家脱鞋，在班级举手，在操场轮流。生气时用友善的话，友善让我们好好相处。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do rules help us do?",
+    "options": [
+     "stay safe",
+     "be loud",
+     "break toys",
+     "run away"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "安全。"
+    },
+    "level": 1,
+    "id": "g1srules-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do we do in class to talk?",
+    "options": [
+     "shout",
+     "put up our hands",
+     "hide",
+     "sleep"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "举手。"
+    },
+    "level": 1,
+    "id": "g1srules-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about the playground.",
+    "explain": {
+     "en": "Take turns.",
+     "zh": "操场。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1srules-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What can we use if we feel upset?",
+    "options": [
+     "mean words",
+     "loud shouting",
+     "hitting",
+     "kind words"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "友善的话。"
+    },
+    "level": 1,
+    "id": "g1srules-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Taking turns is…",
+    "options": [
+     "fair",
+     "unfair",
+     "scary",
+     "wrong"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fair.",
+     "zh": "公平。"
+    },
+    "level": 1,
+    "id": "g1srules-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Being kind helps us…",
+    "options": [
+     "fight",
+     "get along",
+     "quit",
+     "hide"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "相处。"
+    },
+    "level": 1,
+    "id": "g1srules-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one rule at your school.",
+    "zh": {
+     "zh": "写一条学校规则"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1srules-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a rule?",
+    "options": [
+     "shout out",
+     "raise your hand to talk",
+     "run in halls",
+     "grab things"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "举手。"
+    },
+    "level": 1,
+    "id": "g1-social-rules-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Why do we have rules?",
+    "options": [
+     "to be sad",
+     "to make noise",
+     "to be safe and fair",
+     "to lose things"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "安全公平。"
+    },
+    "level": 1,
+    "id": "g1-social-rules-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-needs",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Needs and work",
+   "zh": "需要与工作"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Needs and work",
+   "sentences": [
+    "We need food, water, a home and clothes.",
+    "We also like to play and have friends.",
+    "Family members share jobs at home.",
+    "One person may cook and another may clean.",
+    "At school, everyone helps keep the class tidy.",
+    "Many hands make the work easy."
+   ],
+   "summary": {
+    "zh": "我们需要食物水家和衣服，也喜欢玩耍和朋友。家里分工合作，学校也一起保持整洁。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do we need?",
+    "options": [
+     "food, water, a home and clothes",
+     "only toys",
+     "only candy",
+     "only games"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "需要。"
+    },
+    "level": 1,
+    "id": "g1sneeds-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do we also like?",
+    "options": [
+     "to be alone always",
+     "to play and have friends",
+     "to be hungry",
+     "to fight"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "玩耍朋友。"
+    },
+    "level": 1,
+    "id": "g1sneeds-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about jobs at home.",
+    "explain": {
+     "en": "Share jobs.",
+     "zh": "分工。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g1sneeds-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who helps keep the class tidy?",
+    "options": [
+     "no one",
+     "only the teacher",
+     "only one child",
+     "everyone"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "大家。"
+    },
+    "level": 1,
+    "id": "g1sneeds-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Many hands make the work…",
+    "options": [
+     "easy",
+     "hard",
+     "long",
+     "sad"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "轻松。"
+    },
+    "level": 1,
+    "id": "g1sneeds-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Water is a…",
+    "options": [
+     "toy",
+     "need",
+     "game",
+     "pet"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Need.",
+     "zh": "需要。"
+    },
+    "level": 1,
+    "id": "g1sneeds-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one job you do at home.",
+    "zh": {
+     "zh": "写你在家做的一件事"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1sneeds-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a want?",
+    "options": [
+     "food",
+     "a new toy",
+     "water",
+     "a home"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "We can live without it.",
+     "zh": "没有也能活。"
+    },
+    "level": 1,
+    "id": "g1-social-needs-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Who shares jobs at home?",
+    "options": [
+     "only the cat",
+     "nobody",
+     "family members",
+     "a stranger"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Third sentence.",
+     "zh": "家人。"
+    },
+    "level": 1,
+    "id": "g1-social-needs-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-maps",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Land, water and maps",
+   "zh": "陆地、水和地图"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Land, water and maps",
+   "sentences": [
+    "The Earth has land and water.",
+    "A globe is a model of the Earth.",
+    "A map is a flat picture of a place.",
+    "On many maps, blue is water and green or brown is land.",
+    "We can find our country, Canada, on a map.",
+    "Saskatchewan is a province in Canada."
+   ],
+   "summary": {
+    "zh": "地球有陆地和水，地球仪是模型，地图是平面图，蓝色是水，绿色或棕色是陆地。可以在地图上找到加拿大和萨斯喀彻温省。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What does the Earth have?",
+    "options": [
+     "land and water",
+     "only land",
+     "only ice",
+     "only sand"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "陆地和水。"
+    },
+    "level": 1,
+    "id": "g1smaps-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is a globe?",
+    "options": [
+     "a ball game",
+     "a model of the Earth",
+     "a map of a room",
+     "a book"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "地球模型。"
+    },
+    "level": 1,
+    "id": "g1smaps-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about colours on a map.",
+    "explain": {
+     "en": "Blue is water.",
+     "zh": "颜色。"
+    },
+    "level": 1,
+    "answer": 3,
+    "id": "g1smaps-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What colour often shows water?",
+    "options": [
+     "red",
+     "pink",
+     "black",
+     "blue"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "蓝色。"
+    },
+    "level": 1,
+    "id": "g1smaps-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "What country do we live in?",
+    "options": [
+     "Canada",
+     "Egypt",
+     "Mars",
+     "Peru"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "加拿大。"
+    },
+    "level": 1,
+    "id": "g1smaps-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "What is Saskatchewan?",
+    "options": [
+     "a country",
+     "a province",
+     "a city",
+     "an ocean"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "省。"
+    },
+    "level": 1,
+    "id": "g1smaps-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one place you can find on a map.",
+    "zh": {
+     "zh": "写地图上能找到的一个地方"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1smaps-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "A globe is…",
+    "options": [
+     "flat",
+     "round",
+     "square",
+     "a book"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Model of Earth.",
+     "zh": "圆的。"
+    },
+    "level": 1,
+    "id": "g1-social-maps-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Land on a map is often…",
+    "options": [
+     "blue",
+     "pink",
+     "green or brown",
+     "white only"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "绿或棕。"
+    },
+    "level": 1,
+    "id": "g1-social-maps-p2"
+   }
+  ]
+ },
+ {
+  "id": "g1-social-nature",
+  "grade": 1,
+  "subject": "social",
+  "title": {
+   "en": "Using nature",
+   "zh": "依靠自然"
+  },
+  "focus": "Canada",
+  "passage": {
+   "title": "Using nature",
+   "sentences": [
+    "People use nature to get what they need.",
+    "Farmers use soil and rain to grow food.",
+    "Water from rivers and lakes helps us drink and wash.",
+    "Trees give wood for homes.",
+    "In cold places, people wear thick coats.",
+    "We should take care of nature."
+   ],
+   "summary": {
+    "zh": "人们用自然得到所需：土壤雨水种粮，河湖水喝和洗，树木造房，寒冷地区穿厚衣，我们要爱护自然。"
+   }
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "What do farmers use to grow food?",
+    "options": [
+     "soil and rain",
+     "snow only",
+     "toys",
+     "paper"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "土和雨。"
+    },
+    "level": 1,
+    "id": "g1snature-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do trees give us?",
+    "options": [
+     "milk",
+     "wood for homes",
+     "shoes",
+     "cars"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "木材。"
+    },
+    "level": 1,
+    "id": "g1snature-2"
+   },
+   {
+    "type": "evidence",
+    "prompt": "Tap the sentence about water.",
+    "explain": {
+     "en": "Rivers and lakes.",
+     "zh": "水。"
+    },
+    "level": 1,
+    "answer": 2,
+    "id": "g1snature-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "What do people wear in cold places?",
+    "options": [
+     "swimsuits",
+     "shorts",
+     "sandals",
+     "thick coats"
+    ],
+    "answer": 3,
+    "explain": {
+     "en": "Fifth sentence.",
+     "zh": "厚外套。"
+    },
+    "level": 1,
+    "id": "g1snature-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "We should…",
+    "options": [
+     "take care of nature",
+     "waste nature",
+     "break nature",
+     "ignore nature"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Last sentence.",
+     "zh": "爱护。"
+    },
+    "level": 1,
+    "id": "g1snature-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "People use nature to…",
+    "options": [
+     "lose things",
+     "get what they need",
+     "hide",
+     "sleep"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "First sentence.",
+     "zh": "获得所需。"
+    },
+    "level": 1,
+    "id": "g1snature-6"
+   },
+   {
+    "type": "write",
+    "prompt": "Write one way to take care of nature.",
+    "zh": {
+     "zh": "写一个爱护自然的方法"
+    },
+    "level": 3,
+    "checks": {
+     "minWords": 15,
+     "minSentences": 2
+    },
+    "selfCheck": [
+     {
+      "en": "I wrote a sentence.",
+      "zh": "写了句子"
+     },
+     {
+      "en": "I used a capital letter and a period.",
+      "zh": "大写和句号"
+     }
+    ],
+    "id": "g1snature-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Where does food grow?",
+    "options": [
+     "in a TV",
+     "in soil",
+     "in a phone",
+     "in a cup"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Second sentence.",
+     "zh": "土里。"
+    },
+    "level": 1,
+    "id": "g1-social-nature-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "What gives us wood?",
+    "options": [
+     "clouds",
+     "rivers",
+     "trees",
+     "stones"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Fourth sentence.",
+     "zh": "树。"
+    },
+    "level": 1,
+    "id": "g1-social-nature-p2"
+   }
+  ]
+ }
+]

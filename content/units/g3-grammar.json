@@ -1,0 +1,343 @@
+[
+ {
+  "id": "g3-grammar-sentences",
+  "grade": 3,
+  "subject": "grammar",
+  "title": {
+   "en": "Sentences",
+   "zh": "句子"
+  },
+  "items": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is written correctly?",
+    "options": [
+     "The cat sleeps on the sofa.",
+     "the cat sleeps on the sofa",
+     "The cat sleeps on the sofa",
+     "the Cat sleeps on the sofa."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Start with a capital, end with a period.",
+     "zh": "首字母大写、句号结尾。"
+    },
+    "level": 1,
+    "id": "g3gs-1"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence is a question?",
+    "options": [
+     "My coat is red.",
+     "Where is my coat?",
+     "Put on your coat.",
+     "What a big coat!"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It asks something and ends with ?.",
+     "zh": "疑问句。"
+    },
+    "level": 1,
+    "id": "g3gs-2"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct end mark: “What a great day”",
+    "options": [
+     ".",
+     "?",
+     "!",
+     ","
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "It shows strong feeling.",
+     "zh": "感叹号。"
+    },
+    "level": 1,
+    "id": "g3gs-3"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which has the correct commas? “I like apples, pears and plums.”",
+    "options": [
+     "I like apples, pears and plums.",
+     "I like, apples pears and plums.",
+     "I like apples pears, and, plums.",
+     "I like apples pears and plums,."
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use commas to separate items in a list.",
+     "zh": "列举用逗号。"
+    },
+    "level": 1,
+    "id": "g3gs-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a complete sentence?",
+    "options": [
+     "The bird.",
+     "The bird sings.",
+     "Sings loudly.",
+     "In the tree."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It has who and what happens.",
+     "zh": "主语+谓语。"
+    },
+    "level": 2,
+    "id": "g3gs-5"
+   },
+   {
+    "type": "input",
+    "prompt": "Which word needs a capital letter? “we visited regina.” Type one of them.",
+    "accept": [
+     "we",
+     "regina",
+     "We",
+     "Regina"
+    ],
+    "explain": {
+     "en": "First word and names get capitals.",
+     "zh": "句首和地名大写。"
+    },
+    "level": 2,
+    "id": "g3gs-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a command?",
+    "options": [
+     "I sit down.",
+     "Please sit down.",
+     "Do you sit?",
+     "Sitting is fun."
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It tells someone to do something.",
+     "zh": "命令句。"
+    },
+    "level": 1,
+    "id": "g3gs-7"
+   },
+   {
+    "type": "gen",
+    "gen": "elaHomophone",
+    "level": 2,
+    "id": "g3gs-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-grammar-verbs",
+  "grade": 3,
+  "subject": "grammar",
+  "title": {
+   "en": "Verbs",
+   "zh": "动词"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "elaPast",
+    "level": 1,
+    "id": "g3gv-1"
+   },
+   {
+    "type": "gen",
+    "gen": "elaPast",
+    "level": 1,
+    "id": "g3gv-2"
+   },
+   {
+    "type": "gen",
+    "gen": "elaAgree",
+    "level": 1,
+    "id": "g3gv-3"
+   },
+   {
+    "type": "gen",
+    "gen": "elaAgree",
+    "level": 2,
+    "id": "g3gv-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct word: “She ___ a nice girl.”",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use is with she.",
+     "zh": "she 用 is。"
+    },
+    "level": 1,
+    "id": "g3gv-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct word: “They ___ at school.”",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "Use are with they.",
+     "zh": "they 用 are。"
+    },
+    "level": 1,
+    "id": "g3gv-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose the correct word: “Yesterday I ___ happy.”",
+    "options": [
+     "was",
+     "is",
+     "were",
+     "am"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Past of am is was.",
+     "zh": "am 的过去式是 was。"
+    },
+    "level": 2,
+    "id": "g3gv-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word is a verb?",
+    "options": [
+     "happy",
+     "blue",
+     "jump",
+     "table"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "A verb shows action.",
+     "zh": "动词表示动作。"
+    },
+    "level": 1,
+    "id": "g3gv-8"
+   }
+  ]
+ },
+ {
+  "id": "g3-grammar-words",
+  "grade": 3,
+  "subject": "grammar",
+  "title": {
+   "en": "Nouns, adjectives and words",
+   "zh": "名词、形容词与单词"
+  },
+  "items": [
+   {
+    "type": "gen",
+    "gen": "elaPlural",
+    "level": 1,
+    "id": "g3gw-1"
+   },
+   {
+    "type": "gen",
+    "gen": "elaPlural",
+    "level": 1,
+    "id": "g3gw-2"
+   },
+   {
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1,
+    "id": "g3gw-3"
+   },
+   {
+    "type": "gen",
+    "gen": "elaOpposite",
+    "level": 1,
+    "id": "g3gw-4"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which is a noun?",
+    "options": [
+     "dog",
+     "run",
+     "quick",
+     "softly"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "A noun names a person, place or thing.",
+     "zh": "名词。"
+    },
+    "level": 1,
+    "id": "g3gw-5"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word describes? “a red ball”",
+    "options": [
+     "a",
+     "red",
+     "ball",
+     "none"
+    ],
+    "answer": 1,
+    "explain": {
+     "en": "It is an adjective.",
+     "zh": "形容词。"
+    },
+    "level": 1,
+    "id": "g3gw-6"
+   },
+   {
+    "type": "choice",
+    "prompt": "Which makes a compound word? sun + ___",
+    "options": [
+     "run",
+     "big",
+     "flower",
+     "very"
+    ],
+    "answer": 2,
+    "explain": {
+     "en": "Sunflower.",
+     "zh": "sunflower。"
+    },
+    "level": 1,
+    "id": "g3gw-7"
+   },
+   {
+    "type": "choice",
+    "prompt": "Choose a or an: “___ apple”",
+    "options": [
+     "an",
+     "a",
+     "the",
+     "some"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "Use an before a vowel sound.",
+     "zh": "元音前用 an。"
+    },
+    "level": 1,
+    "id": "g3gw-8"
+   }
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "g2-speaking-daily",
+  "grade": 2,
+  "subject": "speaking",
+  "title": {
+   "en": "Everyday talk",
+   "zh": "日常口语"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Say good morning and ask a friend how they are.",
+    "zh": {
+     "zh": "向朋友问早并问好"
+    },
+    "selfCheck": [
+     {
+      "en": "I said good morning.",
+      "zh": "说了早上好"
+     },
+     {
+      "en": "I asked a question.",
+      "zh": "问了问题"
+     }
+    ],
+    "level": 1,
+    "id": "g2sd-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Ask the teacher for help. Say please.",
+    "zh": {
+     "zh": "请老师帮忙，说 please"
+    },
+    "selfCheck": [
+     {
+      "en": "I said please.",
+      "zh": "说了 please"
+     }
+    ],
+    "level": 1,
+    "id": "g2sd-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell two things you did today.",
+    "zh": {
+     "zh": "说说今天做的两件事"
+    },
+    "selfCheck": [
+     {
+      "en": "I said two things.",
+      "zh": "说了两件事"
+     },
+     {
+      "en": "I spoke clearly.",
+      "zh": "说得清楚"
+     }
+    ],
+    "level": 2,
+    "id": "g2sd-3"
+   }
+  ]
+ },
+ {
+  "id": "g2-speaking-present",
+  "grade": 2,
+  "subject": "speaking",
+  "title": {
+   "en": "Show and tell",
+   "zh": "展示与讲述"
+  },
+  "items": [
+   {
+    "type": "speak",
+    "prompt": "Show a toy and tell three things about it.",
+    "zh": {
+     "zh": "展示玩具并说三点"
+    },
+    "selfCheck": [
+     {
+      "en": "I told three things.",
+      "zh": "说了三点"
+     }
+    ],
+    "level": 1,
+    "id": "g2sp-1"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell about your favourite food. Say why.",
+    "zh": {
+     "zh": "说最爱的食物及原因"
+    },
+    "selfCheck": [
+     {
+      "en": "I gave a reason.",
+      "zh": "给了原因"
+     }
+    ],
+    "level": 2,
+    "id": "g2sp-2"
+   },
+   {
+    "type": "speak",
+    "prompt": "Tell a short story in order: first, then, last.",
+    "zh": {
+     "zh": "按顺序讲短故事"
+    },
+    "selfCheck": [
+     {
+      "en": "I used first, then, last.",
+      "zh": "用了顺序词"
+     }
+    ],
+    "level": 3,
+    "id": "g2sp-3"
+   }
+  ]
+ }
+]

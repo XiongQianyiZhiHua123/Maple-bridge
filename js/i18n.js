@@ -4,6 +4,7 @@ let dict = {};
 let showSupport = () => true;
 export let lang = 'zh';
 export let languages = [];
+export const supportOn = () => showSupport();
 
 const get = async f => (await fetch(`content/lang/${f}.json`, { cache: 'no-cache' })).json();
 export async function initI18n(code, isOn) {

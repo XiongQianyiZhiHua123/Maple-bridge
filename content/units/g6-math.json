@@ -160,6 +160,18 @@
     "type": "gen",
     "gen": "placeValue",
     "level": 2
+   },
+   {
+    "id": "math-placevalue-x1",
+    "type": "gen",
+    "gen": "placeValue",
+    "level": 1
+   },
+   {
+    "id": "math-placevalue-x2",
+    "type": "gen",
+    "gen": "placeValue",
+    "level": 2
    }
   ]
  },
@@ -290,6 +302,18 @@
     },
     "id": "mfm-8",
     "level": 3
+   },
+   {
+    "id": "math-factors-x1",
+    "type": "gen",
+    "gen": "gcf",
+    "level": 1
+   },
+   {
+    "id": "math-factors-x2",
+    "type": "gen",
+    "gen": "lcm",
+    "level": 2
    }
   ]
  },
@@ -451,6 +475,18 @@
     "type": "gen",
     "gen": "integerCompare",
     "level": 3
+   },
+   {
+    "id": "math-integers-x1",
+    "type": "gen",
+    "gen": "integerAdd",
+    "level": 1
+   },
+   {
+    "id": "math-integers-x2",
+    "type": "gen",
+    "gen": "integerCompare",
+    "level": 2
    }
   ]
  },
@@ -631,6 +667,24 @@
     "id": "mfg-2",
     "type": "gen",
     "gen": "improper",
+    "level": 2
+   },
+   {
+    "id": "math-fractions-x1",
+    "type": "gen",
+    "gen": "fractionSimplify",
+    "level": 1
+   },
+   {
+    "id": "math-fractions-x2",
+    "type": "gen",
+    "gen": "fractionAddUnlike",
+    "level": 2
+   },
+   {
+    "id": "math-fractions-x3",
+    "type": "gen",
+    "gen": "fracOfNumber",
     "level": 2
    }
   ]
@@ -841,6 +895,18 @@
     "type": "gen",
     "gen": "decimalDivideMoney",
     "level": 3
+   },
+   {
+    "id": "math-decimals-x1",
+    "type": "gen",
+    "gen": "decimalAddSub",
+    "level": 1
+   },
+   {
+    "id": "math-decimals-x2",
+    "type": "gen",
+    "gen": "decimalTimesWhole",
+    "level": 2
    }
   ]
  },
@@ -968,6 +1034,24 @@
     },
     "id": "mpc-8",
     "level": 1
+   },
+   {
+    "id": "math-percents-x1",
+    "type": "gen",
+    "gen": "percentOf",
+    "level": 1
+   },
+   {
+    "id": "math-percents-x2",
+    "type": "gen",
+    "gen": "percentDiscount",
+    "level": 2
+   },
+   {
+    "id": "math-percents-x3",
+    "type": "gen",
+    "gen": "percentDiscount",
+    "level": 2
    }
   ]
  },
@@ -1103,6 +1187,24 @@
     },
     "id": "mrt-8",
     "level": 1
+   },
+   {
+    "id": "math-ratios-x1",
+    "type": "gen",
+    "gen": "ratioMissing",
+    "level": 1
+   },
+   {
+    "id": "math-ratios-x2",
+    "type": "gen",
+    "gen": "ratioMissing",
+    "level": 2
+   },
+   {
+    "id": "math-ratios-x3",
+    "type": "gen",
+    "gen": "ratioMissing",
+    "level": 2
    }
   ]
  },
@@ -1380,6 +1482,18 @@
     "type": "gen",
     "gen": "nextTerm",
     "level": 3
+   },
+   {
+    "id": "math-algebra-x1",
+    "type": "gen",
+    "gen": "solveAdd",
+    "level": 1
+   },
+   {
+    "id": "math-algebra-x2",
+    "type": "gen",
+    "gen": "solveTimes",
+    "level": 2
    }
   ]
  },
@@ -1688,6 +1802,18 @@
      "en": "Count from 0° on the right side.",
      "zh": "从右侧 0° 起数。"
     }
+   },
+   {
+    "id": "math-geometry-x1",
+    "type": "gen",
+    "gen": "triangleMissingAngle",
+    "level": 1
+   },
+   {
+    "id": "math-geometry-x2",
+    "type": "gen",
+    "gen": "triangleMissingAngle",
+    "level": 2
    }
   ]
  },
@@ -1849,6 +1975,24 @@
      "zh": "体积除以底面积。"
     },
     "level": 3
+   },
+   {
+    "id": "math-measurement-x1",
+    "type": "gen",
+    "gen": "unitConvert",
+    "level": 1
+   },
+   {
+    "id": "math-measurement-x2",
+    "type": "gen",
+    "gen": "unitConvert",
+    "level": 2
+   },
+   {
+    "id": "math-measurement-x3",
+    "type": "gen",
+    "gen": "triangleArea",
+    "level": 2
    }
   ]
  },
@@ -2639,6 +2783,18 @@
       "zh": "比较了结果"
      }
     ]
+   },
+   {
+    "id": "math-data-x1",
+    "type": "gen",
+    "gen": "mean",
+    "level": 1
+   },
+   {
+    "id": "math-data-x2",
+    "type": "gen",
+    "gen": "readBar",
+    "level": 2
    }
   ]
  },
@@ -2722,6 +2878,18 @@
       "zh": "说了来源"
      }
     ],
+    "level": 2
+   },
+   {
+    "id": "math-quantity-x1",
+    "type": "gen",
+    "gen": "fracOfNumber",
+    "level": 1
+   },
+   {
+    "id": "math-quantity-x2",
+    "type": "gen",
+    "gen": "fracOfNumber",
     "level": 2
    }
   ]
@@ -2830,6 +2998,36 @@
      "zh": "先比价看预算。"
     },
     "level": 1
+   },
+   {
+    "id": "math-money-x1",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 1
+   },
+   {
+    "id": "math-money-x2",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 2
+   },
+   {
+    "id": "math-money-x3",
+    "type": "gen",
+    "gen": "moneyChange",
+    "level": 2
+   },
+   {
+    "id": "math-money-x4",
+    "type": "gen",
+    "gen": "percentDiscount",
+    "level": 3
+   },
+   {
+    "id": "math-money-x5",
+    "type": "gen",
+    "gen": "percentDiscount",
+    "level": 1
    }
   ]
  },
@@ -2917,6 +3115,37 @@
      "zh": "调试：改次数。"
     },
     "level": 2
+   },
+   {
+    "type": "input",
+    "prompt": "n = 2. Repeat 4 times: double n. What is n?",
+    "accept": [
+     "32"
+    ],
+    "mode": "number",
+    "explain": {
+     "en": "2 → 4 → 8 → 16 → 32.",
+     "zh": "2 → 4 → 8 → 16 → 32。"
+    },
+    "level": 2,
+    "id": "math-coding-p1"
+   },
+   {
+    "type": "choice",
+    "prompt": "A loop that never ends is called…",
+    "options": [
+     "an infinite loop",
+     "a short loop",
+     "a square",
+     "a variable"
+    ],
+    "answer": 0,
+    "explain": {
+     "en": "It repeats forever.",
+     "zh": "无限循环。"
+    },
+    "level": 2,
+    "id": "math-coding-p2"
    }
   ]
  },
@@ -2987,6 +3216,30 @@
      "zh": "割补成长方形。"
     },
     "level": 2
+   },
+   {
+    "id": "math-area-quads-x1",
+    "type": "gen",
+    "gen": "parallelogramArea",
+    "level": 1
+   },
+   {
+    "id": "math-area-quads-x2",
+    "type": "gen",
+    "gen": "parallelogramArea",
+    "level": 2
+   },
+   {
+    "id": "math-area-quads-x3",
+    "type": "gen",
+    "gen": "trapezoidArea",
+    "level": 2
+   },
+   {
+    "id": "math-area-quads-x4",
+    "type": "gen",
+    "gen": "trapezoidArea",
+    "level": 3
    }
   ]
  }

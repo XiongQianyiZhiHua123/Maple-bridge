@@ -2,6 +2,7 @@
 import * as store from './storage.js';
 import { initI18n, addTranslations, setLanguage } from './i18n.js';
 import { loadContent } from './loader.js';
+import { loadGlossary } from './glossary.js';
 import { runSession } from './session.js';
 import { home } from './views/home.js';
 import { parent } from './views/parent.js';
@@ -24,6 +25,7 @@ try {
   document.documentElement.lang = 'en';
   const content = await loadContent();
   await addTranslations(content);
+  await loadGlossary(content.units);
   const chooseLanguage = async code => {
     const now = store.get().settings;
     now.zh = code !== 'en';
