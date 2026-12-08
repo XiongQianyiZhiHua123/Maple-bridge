@@ -1,0 +1,795 @@
+{
+ "1": [
+  {
+   "title": "Elephant & Piggie series",
+   "by": "Mo Willems",
+   "why": "Two best friends, big feelings, speech bubbles. Very few words per page.",
+   "zh": "两个好朋友，对话气泡，每页字很少，非常适合刚开始自己读。",
+   "tags": [
+    "funny",
+    "graphic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Frog and Toad Are Friends",
+   "by": "Arnold Lobel",
+   "why": "Gentle short stories about two friends. A classic first chapter book.",
+   "zh": "温柔的短篇小故事，经典的入门章节书。",
+   "tags": [
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Narwhal: Unicorn of the Sea",
+   "by": "Ben Clanton",
+   "why": "A cheerful narwhal and a jellyfish learn about the sea. Comic-style and funny.",
+   "zh": "开朗的独角鲸和水母学海洋知识，漫画风格，很搞笑。",
+   "tags": [
+    "funny",
+    "graphic",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Paper Bag Princess",
+   "by": "Robert Munsch",
+   "why": "A princess outsmarts a dragon. A Canadian favourite for reading aloud.",
+   "zh": "公主用智慧战胜了龙。加拿大作家的经典，适合亲子共读。",
+   "tags": [
+    "canada",
+    "funny"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Stella, Queen of the Snow",
+   "by": "Marie-Louise Gay",
+   "why": "Stella answers her little brother's big questions about snow. Winter fun.",
+   "zh": "Stella 回答弟弟关于雪的各种问题，很有加拿大冬天的感觉。",
+   "tags": [
+    "canada",
+    "nature"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Big Red Lollipop",
+   "by": "Rukhsana Khan",
+   "why": "A girl from an immigrant family is embarrassed when her mother makes her take her little sister to a party. A warm, funny story about family (author is Pakistani-Canadian).",
+   "zh": "移民家庭的小女孩和妹妹的故事，讲家人之间的关系。",
+   "tags": [
+    "newcomer",
+    "canada"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "The Snowy Day",
+   "by": "Ezra Jack Keats",
+   "why": "A boy explores a snowy city. Simple words, lovely pictures.",
+   "zh": "小男孩在雪天里探索，文字简单，画很美。",
+   "tags": [
+    "classic",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Gruffalo",
+   "by": "Julia Donaldson",
+   "why": "A clever mouse invents a monster. Rhyming text that is fun to read aloud.",
+   "zh": "聪明的小老鼠编出一个怪物，押韵，适合朗读。",
+   "tags": [
+    "funny",
+    "classic"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Pete the Cat: I Love My White Shoes",
+   "by": "Eric Litwin",
+   "why": "A cool cat keeps walking even when his shoes change colour. Repeating song-like text.",
+   "zh": "酷猫 Pete 的鞋子变了颜色也不在意，重复的句子像歌一样好记。",
+   "tags": [
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Henry and Mudge: The First Book",
+   "by": "Cynthia Rylant",
+   "why": "A boy and his big dog. Short chapters to build reading stamina.",
+   "zh": "男孩和他的大狗，章节很短，适合练习连续读。",
+   "tags": [
+    "animals",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Arrival",
+   "by": "Shaun Tan",
+   "why": "A wordless book about a man who moves to a new country. Good for talking about new places.",
+   "zh": "无字绘本，讲一个人移居新国家的故事，适合聊“到新地方”的感受。",
+   "tags": [
+    "newcomer"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "The Orange Shirt Story",
+   "by": "Phyllis Webstad",
+   "why": "A true, gentle telling of why we wear orange on September 30.",
+   "zh": "作者亲述为什么 9 月 30 日要穿橙色衣服（寄宿学校的历史），语言简单。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "together"
+  }
+ ],
+ "2": [
+  {
+   "title": "Mercy Watson to the Rescue",
+   "by": "Kate DiCamillo",
+   "why": "A pig who loves buttered toast saves the day. Big pictures and funny chapters.",
+   "zh": "爱吃黄油吐司的猪猪救了大家，插图多，章节好笑。",
+   "tags": [
+    "funny",
+    "animals"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Fly Guy series",
+   "by": "Tedd Arnold",
+   "why": "A boy and his pet fly. Short, silly, and easy to read alone.",
+   "zh": "男孩和他的宠物苍蝇，短小搞笑，适合自己读。",
+   "tags": [
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Ivy + Bean",
+   "by": "Annie Barrows",
+   "why": "Two very different girls become best friends and get into trouble.",
+   "zh": "两个性格完全不同的女孩成为好朋友，一起闯祸。",
+   "tags": [
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Mr. Putter & Tabby series",
+   "by": "Cynthia Rylant",
+   "why": "An older man and his cat. Calm, kind stories.",
+   "zh": "老爷爷和他的猫，平静温暖的小故事。",
+   "tags": [
+    "animals",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Bad Guys",
+   "by": "Aaron Blabey",
+   "why": "Bad guys try to be good. Comic-style, very popular with reluctant readers.",
+   "zh": "一群“坏蛋”想当好人，漫画风格，不爱读书的孩子也爱看。",
+   "tags": [
+    "funny",
+    "graphic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Dragon Masters: Rise of the Earth Dragon",
+   "by": "Tracey West",
+   "why": "Kids train dragons. Short chapters with pictures.",
+   "zh": "孩子们训练龙，短章节加插图。",
+   "tags": [
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "When We Were Alone",
+   "by": "David A. Robertson",
+   "why": "A Cree grandmother tells why she wears bright colours. Gentle story about residential schools.",
+   "zh": "克里族奶奶讲述自己为什么穿鲜艳衣服，轻柔地讲到寄宿学校的历史。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Sweetest Kulu",
+   "by": "Celina Kalluk",
+   "why": "An Inuit poem-like welcome to a new baby from the animals and nature.",
+   "zh": "因纽特作者写给新生儿的诗一样的祝福，动物和大自然都来祝贺。",
+   "tags": [
+    "indigenous",
+    "canada",
+    "nature"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Last Stop on Market Street",
+   "by": "Matt de la Peña",
+   "why": "A boy and his grandma ride the bus and find beauty in the city.",
+   "zh": "男孩和奶奶坐公交，在城市里发现美好。",
+   "tags": [
+    "newcomer"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Elephant & Piggie: We Are in a Book!",
+   "by": "Mo Willems",
+   "why": "The two friends find out they are in a book. Very funny.",
+   "zh": "两个朋友发现自己在一本书里，非常好笑。",
+   "tags": [
+    "funny",
+    "graphic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Hockey Sweater",
+   "by": "Roch Carrier",
+   "why": "A boy in Quebec gets the wrong team sweater. A Canadian classic.",
+   "zh": "魁北克男孩收到了“错误”球队的球衣，加拿大经典故事。",
+   "tags": [
+    "canada",
+    "classic"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Frog and Toad Together",
+   "by": "Arnold Lobel",
+   "why": "More gentle stories about friendship and patience.",
+   "zh": "更多关于友谊和耐心的温柔小故事。",
+   "tags": [
+    "classic"
+   ],
+   "mode": "first"
+  }
+ ],
+ "3": [
+  {
+   "title": "Magic Tree House #1: Dinosaurs Before Dark",
+   "by": "Mary Pope Osborne",
+   "why": "Two kids find a magic tree house that travels in time. Easy adventure series.",
+   "zh": "两个孩子找到会时空旅行的树屋，入门冒险系列。",
+   "tags": [
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Dog Man",
+   "by": "Dav Pilkey",
+   "why": "A police officer with a dog's head fights crime. Comic-style and silly.",
+   "zh": "狗头警察抓坏人，漫画风格，非常搞笑。",
+   "tags": [
+    "funny",
+    "graphic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Flat Stanley",
+   "by": "Jeff Brown",
+   "why": "A boy is flattened by a bulletin board and can travel in an envelope.",
+   "zh": "男孩被公告板压扁，可以装进信封旅行。",
+   "tags": [
+    "funny",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Boxcar Children",
+   "by": "Gertrude Chandler Warner",
+   "why": "Four orphans make a home in an old boxcar. Gentle mystery series.",
+   "zh": "四个孤儿在旧火车车厢里安家，温和的悬疑系列。",
+   "tags": [
+    "classic",
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Mercy Watson series",
+   "by": "Kate DiCamillo",
+   "why": "More silly adventures of the pig who loves toast.",
+   "zh": "爱吃吐司的猪猪的更多搞笑故事。",
+   "tags": [
+    "funny",
+    "animals"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Franklin the Turtle series",
+   "by": "Paulette Bourgeois",
+   "why": "Franklin learns about friends, sharing and being brave. Written by a Canadian author.",
+   "zh": "小乌龟 Franklin 学习交朋友、分享、勇敢。加拿大作家。",
+   "tags": [
+    "canada",
+    "animals"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Shi-shi-etko",
+   "by": "Nicola Campbell",
+   "why": "A girl spends her last days at home before being sent to residential school.",
+   "zh": "女孩在被送去寄宿学校前，珍惜在家的最后几天，语言简洁。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "When I Was Eight",
+   "by": "Christy Jordan-Fenton and Margaret Pokiak-Fenton",
+   "why": "A young Inuvialuit girl is determined to learn to read at residential school. Picture-book version of the true story Fatty Legs.",
+   "zh": "因纽特女孩坚持要学会读书，真实故事的绘本版。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Narwhal and Jelly series",
+   "by": "Ben Clanton",
+   "why": "Friendship, waffles and ocean facts in comic form.",
+   "zh": "友谊、华夫饼和海洋小知识，漫画形式。",
+   "tags": [
+    "funny",
+    "graphic",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Wild Robot",
+   "by": "Peter Brown",
+   "why": "A robot learns to survive on an island with animals. Short chapters; good for reading with an adult at first.",
+   "zh": "机器人流落荒岛，学着和动物生活。章节短，开始可以和家长一起读。",
+   "tags": [
+    "adventure",
+    "nature"
+   ],
+   "mode": "together"
+  },
+  {
+   "title": "Ruby Lu, Brave and True",
+   "by": "Lenore Look",
+   "why": "A funny, warm story about a Chinese-American girl, her family and her school life.",
+   "zh": "华裔女孩的家庭和学校生活，轻松有趣。",
+   "tags": [
+    "newcomer",
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Tale of Despereaux",
+   "by": "Kate DiCamillo",
+   "why": "A small mouse with big ears becomes a hero. Beautiful language; good as a read-aloud.",
+   "zh": "大耳朵小老鼠成为英雄，语言很美，适合共读。",
+   "tags": [
+    "adventure",
+    "classic"
+   ],
+   "mode": "together"
+  }
+ ],
+ "4": [
+  {
+   "title": "Charlotte's Web",
+   "by": "E. B. White",
+   "why": "A pig, a spider and a barn full of friends. A classic about kindness.",
+   "zh": "小猪、蜘蛛和农场里的朋友们，关于善良的经典。",
+   "tags": [
+    "classic",
+    "animals"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Because of Winn-Dixie",
+   "by": "Kate DiCamillo",
+   "why": "A girl moves to a new town and finds a friend in a stray dog.",
+   "zh": "搬到新小镇的女孩和流浪狗成为朋友。",
+   "tags": [
+    "animals",
+    "newcomer"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The One and Only Ivan",
+   "by": "Katherine Applegate",
+   "why": "A gorilla in a mall tells his own story. Short pages, big heart.",
+   "zh": "商场里的大猩猩讲自己的故事，页面短，感情深。",
+   "tags": [
+    "animals"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Front Desk",
+   "by": "Kelly Yang",
+   "why": "A girl and her immigrant family run a motel. Funny and honest.",
+   "zh": "移民家庭经营汽车旅馆，幽默又真实，很多新移民孩子有共鸣。",
+   "tags": [
+    "newcomer",
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Frindle",
+   "by": "Andrew Clements",
+   "why": "A boy invents a new word and the whole town joins in.",
+   "zh": "男孩发明了一个新词，全镇都跟着用。",
+   "tags": [
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Barren Grounds",
+   "by": "David A. Robertson",
+   "why": "Two Indigenous foster kids enter a world through a school library. First book of a fantasy series by a Canadian author.",
+   "zh": "两个原住民寄养孩子通过学校图书馆进入另一个世界，加拿大作家的奇幻系列第一本。",
+   "tags": [
+    "indigenous",
+    "canada",
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Fatty Legs",
+   "by": "Christy Jordan-Fenton and Margaret Pokiak-Fenton",
+   "why": "The true story of an Inuvialuit girl at residential school. Longer than the picture-book version.",
+   "zh": "因纽特女孩在寄宿学校的真实故事，比绘本版更长更深。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Smile",
+   "by": "Raina Telgemeier",
+   "why": "A graphic memoir about braces, friends and growing up.",
+   "zh": "关于戴牙套、朋友和成长的漫画自传。",
+   "tags": [
+    "graphic",
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Dog Man series",
+   "by": "Dav Pilkey",
+   "why": "More silly comics for building reading stamina.",
+   "zh": "更多搞笑漫画，用来培养阅读耐力。",
+   "tags": [
+    "funny",
+    "graphic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Tales of a Fourth Grade Nothing",
+   "by": "Judy Blume",
+   "why": "Peter's little brother Fudge makes everything a mess. Very funny.",
+   "zh": "弟弟 Fudge 把一切搞得一团糟，很好笑。",
+   "tags": [
+    "funny",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Wild Robot",
+   "by": "Peter Brown",
+   "why": "A robot, an island and a surprising family. Fast and moving.",
+   "zh": "机器人、荒岛和一个意想不到的家。节奏快，也很感人。",
+   "tags": [
+    "adventure",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Harry Potter and the Sorcerer's Stone",
+   "by": "J. K. Rowling",
+   "why": "A boy discovers he is a wizard. Long, but many kids at this age can read it with support.",
+   "zh": "男孩发现自己是巫师。篇幅长，不过这个年龄段的孩子在支持下可以读。",
+   "tags": [
+    "adventure"
+   ],
+   "mode": "together"
+  }
+ ],
+ "5": [
+  {
+   "title": "Wonder",
+   "by": "R. J. Palacio",
+   "why": "A boy with a facial difference starts school. About kindness and being different.",
+   "zh": "面部有差异的男孩第一次上学，讲善良和“与众不同”。",
+   "tags": [
+    "newcomer",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Holes",
+   "by": "Louis Sachar",
+   "why": "Boys dig holes at a camp in the desert and uncover secrets. Clever and exciting.",
+   "zh": "男孩们在沙漠营地挖洞，揭开秘密，情节巧妙。",
+   "tags": [
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Anne of Green Gables",
+   "by": "L. M. Montgomery",
+   "why": "An imaginative orphan arrives on Prince Edward Island. A Canadian classic.",
+   "zh": "爱幻想的孤女来到爱德华王子岛，加拿大经典。",
+   "tags": [
+    "canada",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Other Words for Home",
+   "by": "Jasmine Warga",
+   "why": "A girl leaves Syria for the United States. Told in short poems.",
+   "zh": "叙利亚女孩移居美国，用短诗形式讲述。",
+   "tags": [
+    "newcomer"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Inside Out and Back Again",
+   "by": "Thanhha Lai",
+   "why": "A Vietnamese girl starts over in a new country. Short verse chapters.",
+   "zh": "越南女孩在新国家重新开始，短诗章节。",
+   "tags": [
+    "newcomer"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Percy Jackson: The Lightning Thief",
+   "by": "Rick Riordan",
+   "why": "A boy finds out he is the son of a Greek god. Fast-moving adventure.",
+   "zh": "男孩发现自己是希腊神的儿子，快节奏冒险。",
+   "tags": [
+    "adventure",
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "I Am Not a Number",
+   "by": "Jenny Kay Dupuis and Kathy Kacer",
+   "why": "A girl is taken to residential school and holds on to her name. Based on a true story.",
+   "zh": "女孩被带去寄宿学校，坚守自己的名字，根据真实故事改编。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Number the Stars",
+   "by": "Lois Lowry",
+   "why": "A Danish girl helps her Jewish friend escape the Nazis.",
+   "zh": "丹麦女孩帮助犹太朋友逃离纳粹。",
+   "tags": [
+    "classic",
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "New Kid",
+   "by": "Jerry Craft",
+   "why": "A boy navigates a new private school. Graphic novel.",
+   "zh": "男孩适应新学校的生活，漫画小说。",
+   "tags": [
+    "graphic",
+    "newcomer"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Wild Robot Escapes",
+   "by": "Peter Brown",
+   "why": "Roz the robot leaves the island to find her way home.",
+   "zh": "机器人 Roz 离开荒岛，想办法回家。",
+   "tags": [
+    "adventure",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Dear Canada series (e.g. Alone in an Untamed Land)",
+   "by": "Various authors (Scholastic Canada)",
+   "why": "Fictional diaries of girls living through events in Canadian history.",
+   "zh": "以日记形式写加拿大历史上的女孩们，了解历史很好的入口。",
+   "tags": [
+    "canada",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Roller Girl",
+   "by": "Victoria Jamieson",
+   "why": "A girl joins roller derby and learns about friendship. Graphic novel.",
+   "zh": "女孩加入轮滑赛，学会了友谊的意义，漫画小说。",
+   "tags": [
+    "graphic",
+    "funny"
+   ],
+   "mode": "first"
+  }
+ ],
+ "6": [
+  {
+   "title": "Hatchet",
+   "by": "Gary Paulsen",
+   "why": "A boy survives alone in the wilderness after a plane crash.",
+   "zh": "男孩在飞机失事后独自在荒野求生。",
+   "tags": [
+    "adventure",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Esperanza Rising",
+   "by": "Pam Muñoz Ryan",
+   "why": "A wealthy girl must start over as a farm worker in California.",
+   "zh": "富家女孩来到加州做农场工人，重新开始生活。",
+   "tags": [
+    "newcomer",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Breadwinner",
+   "by": "Deborah Ellis",
+   "why": "A girl in Kabul disguises herself as a boy to support her family. By a Canadian author. Serious themes.",
+   "zh": "喀布尔的女孩假扮成男孩养家。加拿大作家，主题较沉重。",
+   "tags": [
+    "canada",
+    "newcomer"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "A Wrinkle in Time",
+   "by": "Madeleine L'Engle",
+   "why": "Meg travels through space and time to rescue her father.",
+   "zh": "Meg 穿越时空去救爸爸，经典科幻。",
+   "tags": [
+    "adventure",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Lost in the Barrens",
+   "by": "Farley Mowat",
+   "why": "Two boys are stranded in the Canadian north. A Canadian adventure classic.",
+   "zh": "两个男孩困在加拿大北方荒原，加拿大冒险经典。",
+   "tags": [
+    "canada",
+    "adventure",
+    "nature"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Anne of Green Gables",
+   "by": "L. M. Montgomery",
+   "why": "The full classic. Rich language, good practice for stronger readers.",
+   "zh": "经典全本，语言丰富，适合想挑战的读者。",
+   "tags": [
+    "canada",
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Front Desk (series)",
+   "by": "Kelly Yang",
+   "why": "Follow Mia through the sequels as she grows up and speaks up.",
+   "zh": "继续看 Mia 在后续故事里成长、勇敢表达。",
+   "tags": [
+    "newcomer",
+    "funny"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Barren Grounds series",
+   "by": "David A. Robertson",
+   "why": "Continue the Misewa Saga: Cree stories, friendship and courage.",
+   "zh": "继续读 Misewa 系列：克里族故事、友谊和勇气。",
+   "tags": [
+    "indigenous",
+    "canada",
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Harry Potter series",
+   "by": "J. K. Rowling",
+   "why": "A long series that can build stamina for readers who enjoy fantasy.",
+   "zh": "长篇奇幻系列，可以培养阅读耐力。",
+   "tags": [
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Bridge to Terabithia",
+   "by": "Katherine Paterson",
+   "why": "Two friends invent a magical kingdom. A moving story about friendship and loss.",
+   "zh": "两个朋友创造了一个魔法王国，关于友谊与失去，很感人。",
+   "tags": [
+    "classic"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "The Giver",
+   "by": "Lois Lowry",
+   "why": "A boy lives in a world with no pain, and finds out the cost. Thought-provoking; good for discussion.",
+   "zh": "男孩生活在没有痛苦的世界，发现了代价。适合讨论。",
+   "tags": [
+    "classic",
+    "adventure"
+   ],
+   "mode": "first"
+  },
+  {
+   "title": "Fatty Legs / A Stranger at Home",
+   "by": "Christy Jordan-Fenton and Margaret Pokiak-Fenton",
+   "why": "True stories of an Inuvialuit girl's time at residential school and her return home.",
+   "zh": "因纽特女孩寄宿学校经历和回家后的真实故事。",
+   "tags": [
+    "indigenous",
+    "canada"
+   ],
+   "mode": "first"
+  }
+ ]
+}

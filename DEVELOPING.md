@@ -97,3 +97,7 @@ A small study app for elementary students in Canada. No account, no AI, no serve
 ## 读题喇叭与点词释义
 - 每道题右上角有 🔊（js/session.js 的 `say()`）：读题干，选择题连选项一起读，符号读成英文单词。浏览器不支持语音时自动隐藏。
 - 点词释义（js/glossary.js）：词表 = `content/glossary.json`（课程关键词，格式 `词: {def, zh}`）+ 各单元单词表。文章和题干里命中的词带虚线下划线，点开显示英文释义；中文只在开启「中文辅助」时出现。问词义的题（含 means/synonym/opposite 或单词题）不开放点词，避免泄露答案。新增词只需往 glossary.json 加一行。
+- 内置词典：`content/dict.json`（WordNet 3.0 常用词，每词最多 2 条释义，约 1.2MB，首次点词才下载）。点词顺序：课程词表（`glossary.json`，有简化释义和中文）→ 内置词典（英文，措辞偏成人）→ 提示用 iPad「查询」。人名地名（如 Regina）不在词典里。WordNet 许可为宽松的 Princeton 许可，需保留版权声明（见 NOTICE）。
+
+## 推荐故事书
+`content/books.json`：`{"年级": [{title, by, why(英文简介), zh(中文简介), tags[], mode:"first"|"together"}]}`，首页「📚 Reading list」打开（js/views/books.js）。标签：funny/canada/newcomer/indigenous/adventure/animals/nature/graphic/classic。年级是估计值，未标注 Lexile；新增书请先联网核对书名、作者、出版信息。

@@ -62,6 +62,7 @@ export function home(root, content, go) {
     h('div', { class: 'row' },
       h('button', { class: 'primary', onclick: go.tracker }, '⏱ ' + t('tracker')),
       h('button', { onclick: go.report }, '📊 ' + t('report')),
+      h('button', { onclick: go.books }, '📚 ' + t('readingList')),
       h('span', {}, t('todayMin', todayMinutes())),
       h('label', { class: 'level' }, t('level'), ' ', h('select', { onchange: e => { state.settings.level = e.target.value; store.save(); go.home(); } },
         Object.keys(LEVELS).map(k => h('option', { value: k, selected: (state.settings.level || 'standard') === k }, t('level_' + k)))))),

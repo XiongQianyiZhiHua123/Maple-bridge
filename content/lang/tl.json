@@ -97,7 +97,8 @@
   "asTable": "Ipakita bilang talahanayan",
   "resources": "Basahin at panoorin",
   "resourcesNote": "Opsiyonal at nasa labas ng app. Mga magulang, tingnan muna. Kailangan ng internet at may link na maaaring hindi gumana sa ibang lugar.",
-  "fullscreen": "Buong screen"
+  "fullscreen": "Buong screen",
+  "readingList": "Listahan ng babasahin"
  },
  "subjects": {
   "math": "Math",

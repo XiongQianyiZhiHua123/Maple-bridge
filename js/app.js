@@ -9,6 +9,7 @@ import { parent } from './views/parent.js';
 import { tracker } from './views/tracker.js';
 import * as recorder from './recorder.js';
 import { report } from './views/report.js';
+import { books } from './views/books.js';
 
 const root = document.getElementById('app');
 try {
@@ -43,6 +44,7 @@ try {
     home: () => { recorder.stop(); home(root, content, go); },
     parent: () => { recorder.stop(); parent(root, content, go); window.scrollTo(0, 0); },
     tracker: () => { recorder.stop(); tracker(root, go); window.scrollTo(0, 0); },
+    books: () => { recorder.stop(); books(root, content, go); window.scrollTo(0, 0); },
     report: () => { recorder.stop(); report(root, content, go); window.scrollTo(0, 0); },
     mistakes: (u, only) => practise(u, only),
     unit: u => practise(u),

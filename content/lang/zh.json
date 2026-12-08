@@ -390,5 +390,9 @@
  "fullscreen": {
   "en": "Full screen",
   "sub": "全屏"
+ },
+ "readingList": {
+  "en": "Reading list",
+  "sub": "推荐故事书"
  }
 }

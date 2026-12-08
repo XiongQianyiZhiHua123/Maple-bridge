@@ -97,7 +97,8 @@
   "asTable": "Ver como tabla",
   "resources": "Leer y ver",
   "resourcesNote": "Opcional y fuera de la aplicación. Adultos: revisen primero. Los enlaces requieren internet y algunos pueden no funcionar en todas partes.",
-  "fullscreen": "Pantalla completa"
+  "fullscreen": "Pantalla completa",
+  "readingList": "Lista de lectura"
  },
  "subjects": {
   "math": "Matemáticas",
