@@ -95,7 +95,7 @@ A small study app for elementary students in Canada. No account, no AI, no serve
 `elaPast`, `elaPlural`, `elaOpposite`, `elaPrefix`, `elaAgree`, `elaHomophone` give endless grammar practice. Reference them from a grammar unit as `{"id":"<unit>-xN","type":"gen","gen":"elaPast","level":2}`. Figures added for Grades 3–4: `clock`, `fracbar`, `cells`, `array`, `sym`.
 
 ## 读题喇叭与点词释义
-- 每道题右上角有 🔊（js/session.js 的 `say()`）：读题干，选择题连选项一起读，符号读成英文单词。浏览器不支持语音时自动隐藏。
+- 每道题右上角有 🔊（正常速度）和 🐢（慢速）：只读题干，符号读成英文单词。选择题每个选项旁有自己的 🔊，默认不发声，点了才读（js/types/choice.js）。浏览器不支持语音时自动隐藏。
 - 点词释义（js/glossary.js）：词表 = `content/glossary.json`（课程关键词，格式 `词: {def, zh}`）+ 各单元单词表。文章和题干里命中的词带虚线下划线，点开显示英文释义；中文只在开启「中文辅助」时出现。问词义的题（含 means/synonym/opposite 或单词题）不开放点词，避免泄露答案。新增词只需往 glossary.json 加一行。
 - 内置词典：`content/dict.json`（WordNet 3.0 常用词，每词最多 2 条释义，约 1.2MB，首次点词才下载）。点词顺序：课程词表（`glossary.json`，有简化释义和中文）→ 内置词典（英文，措辞偏成人）→ 提示用 iPad「查询」。人名地名（如 Regina）不在词典里。WordNet 许可为宽松的 Princeton 许可，需保留版权声明（见 NOTICE）。
 

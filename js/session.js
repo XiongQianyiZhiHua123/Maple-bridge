@@ -1,5 +1,5 @@
 // 一轮练习的流程：出题 → 判分 → 反馈 → 下一题
-import { h, speak } from './dom.js';
+import { h, speak, readable, canSpeak } from './dom.js';
 import { t, sub } from './i18n.js';
 import { judge } from './judge.js';
 import * as store from './storage.js';
@@ -14,12 +14,8 @@ import { tappable, newPopup } from './glossary.js';
 // 问词义的题不开放点词，免得直接给出答案
 const canTap = item => !item.wordId && !/\bmeans?\b|defin|synonym|opposite|stands for/i.test(item.prompt);
 
-// 读题：把符号读成单词，选择题连选项一起读
-const say = item => {
-  const clean = x => String(x).replace(/_{2,}/g, 'blank').replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/[−–]/g, ' minus ').replace(/\+/g, ' plus ').replace(/=/g, ' equals ');
-  const opts = Array.isArray(item.options) && item.options.every(o => typeof o === 'string') ? '. ' + item.options.map(clean).join('. ') : '';
-  return clean(item.prompt) + (opts && /[?.:!]$/.test(item.prompt.trim()) ? ' ' + opts.slice(2) : opts);
-};
+// 读题只读题干；选项各有自己的喇叭，默认不发声
+const say = item => readable(item.prompt);
 
 // 文章：第一题展开，之后收起，可随时点开
 const passageView = (p, open, popup) => p.listenOnly ? h('div', { class: 'passage' },
@@ -108,7 +104,9 @@ export function runSession(root, unit, exit, again, only, finished) {
       h('section', { class: 'card' },
         h('div', { class: 'qhead' },
           h('h2', {}, canTap(item) ? tappable(item.prompt, popup) : item.prompt),
-          'speechSynthesis' in window && h('button', { class: 'speaker', 'aria-label': t('listen'), title: t('listen'), onclick: () => speak(say(item)) }, '🔊')),
+          canSpeak && h('div', { class: 'speakers' },
+            h('button', { class: 'speaker', 'aria-label': t('listen'), title: t('listen'), onclick: () => speak(say(item)) }, '🔊'),
+            h('button', { class: 'speaker', 'aria-label': t('slow'), title: t('slow'), onclick: () => speak(say(item), 0.5) }, '🐢'))),
         popup,
         item.level === 3 && h('span', { class: 'badge' }, '★ ' + t('challenge')),
         sub(item.zh) && h('p', { class: 'support' }, sub(item.zh)),

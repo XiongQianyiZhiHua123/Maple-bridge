@@ -85,3 +85,6 @@ iframe.tracker{height:calc(100vh - 110px - env(safe-area-inset-top) - env(safe-a
 .gloss:empty{display:none}.gloss{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}.gloss>span:first-child{flex:1}.gloss button{flex:none;padding:2px 10px;min-height:0}
 .gx{cursor:pointer}.gx:active{background:#fff3b0}
 .booklist{display:grid;gap:10px;margin-top:10px}.book{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.book p{margin:6px 0 0}
+.speakers{display:flex;gap:6px;flex:none}
+.optrow{display:flex;gap:8px;align-items:stretch}.optrow .option{flex:1}
+.speaker.small{min-width:44px;font-size:1.1rem}
